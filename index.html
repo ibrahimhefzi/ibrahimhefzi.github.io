@@ -2129,15 +2129,16 @@
       b.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
     if (currentIdx >= 0 && vmodal.classList.contains('open')) openVideo(currentIdx, true);
-    try { localStorage.setItem('ibrahim-lang', lang); } catch (err) {}
     input.dispatchEvent(new Event('input'));
   }
   qa('.lang-toggle button').forEach(function(b){
     b.addEventListener('click', function(){ applyLang(b.getAttribute('data-lang')); });
   });
-  var savedLang = null;
-  try { savedLang = localStorage.getItem('ibrahim-lang'); } catch (err) {}
-  applyLang(savedLang === 'ar' ? 'ar' : 'en');
+  /* English is always the first language on every page load; any
+     previously saved preference is cleared and ignored. The عربي
+     toggle still switches to Arabic for the current visit only. */
+  try { localStorage.removeItem('ibrahim-lang'); } catch (err) {}
+  applyLang('en');
 })();
 </script>
 </body>
