@@ -1,12 +1,1829 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<!doctype html>
+<html lang="en" dir="ltr">
 <head>
-<meta charset="utf-8">
-<title>إبراهيم حفظي — موقع شخصي وسلاسل تعليمية</title>
-<meta http-equiv="refresh" content="0; url=https://muse.ai/s/mwq-shkhsy-wslsl-t-lymy-xnxa7ixzxv9yaxbh/E2RRuKunV9bTXbdaQNdJUFUHLroO_W2T3nAHuEibp7g">
-<script>window.location.replace("https://muse.ai/s/mwq-shkhsy-wslsl-t-lymy-xnxa7ixzxv9yaxbh/E2RRuKunV9bTXbdaQNdJUFUHLroO_W2T3nAHuEibp7g");</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Ibrahim Hefzi — LV electrical supervisor (220/380V), light current, fiber optics and CCTV. Practical learning series on electrical work and safety." />
+<link rel="icon" href="data:," />
+<title>Ibrahim Hefzi — LV Electrical &amp; Learning Series</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a0a0a; --bg2:#0e0e0e;
+    --card:#141414; --card2:#1c1c1c;
+    --yellow:#FFD400; --yellow2:#ffe14d;
+    --yellow-soft:rgba(255,212,0,.10);
+    --ink:#ffffff; --muted:#bcbcbc; --line:rgba(255,255,255,.14);
+    --green:#25d366;
+    --radius:14px;
+    --shadow:0 18px 44px rgba(0,0,0,.55);
+    --hazard:repeating-linear-gradient(45deg,var(--yellow) 0 14px,#0a0a0a 14px 28px);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+    line-height:1.75; font-size:17px;
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  }
+  ::selection{background:var(--yellow);color:#0a0a0a}
+  h1,h2,h3,.brand,.btn,.chip{font-family:"Cairo","IBM Plex Sans Arabic",sans-serif}
+  a{color:inherit}
+  button{font:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+  .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+  @media(max-width:560px){.wrap{width:calc(100% - 32px)} body{font-size:16px}}
+
+  /* ===== Nav ===== */
+  .nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(10,10,10,.94);
+    backdrop-filter:blur(12px);
+    color:#fff;
+  }
+  .nav::after{content:"";position:absolute;inset-inline:0;bottom:0;height:5px;background:var(--hazard)}
+  .nav-in{display:flex;align-items:center;gap:18px;min-height:68px;padding-bottom:5px}
+  .brand{display:flex;align-items:center;gap:11px;font-weight:900;font-size:1.14rem;text-decoration:none;white-space:nowrap}
+  .brand .bolt{
+    width:40px;height:40px;border-radius:8px;display:grid;place-items:center;flex:none;
+    background:var(--yellow);color:#0a0a0a;
+    box-shadow:0 6px 20px rgba(255,212,0,.35);
+  }
+  .brand small{display:block;font-size:.68rem;font-weight:700;color:var(--yellow);line-height:1.3}
+  .nav-links{display:flex;gap:4px;margin-inline-start:auto}
+  .nav-links a{
+    text-decoration:none;font-weight:700;font-size:.96rem;color:#e8e8e8;
+    padding:10px 14px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center;
+  }
+  .nav-links a:hover{background:var(--yellow-soft);color:var(--yellow)}
+  .nav-cta{
+    text-decoration:none;font-weight:800;font-size:.92rem;white-space:nowrap;
+    background:var(--green);color:#06280f;padding:10px 18px;border-radius:8px;min-height:44px;
+    display:inline-flex;align-items:center;gap:7px;
+  }
+  .nav-cta:hover{filter:brightness(1.08)}
+  .burger{display:none;margin-inline-start:auto;background:none;border:1px solid rgba(255,212,0,.6);color:var(--yellow);border-radius:8px;width:44px;height:44px;font-size:1.25rem;line-height:1}
+  @media(max-width:820px){
+    .burger{display:block}
+    .nav-cta{display:none}
+    .nav-links{
+      display:none;position:absolute;top:100%;inset-inline:0;flex-direction:column;gap:0;
+      background:#111111;padding:10px 16px 16px;border-bottom:2px solid var(--yellow);
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:13px 10px;border-bottom:1px solid rgba(255,255,255,.08);border-radius:0}
+  }
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:
+      radial-gradient(720px 420px at 12% -10%, rgba(255,212,0,.13), transparent 60%),
+      linear-gradient(165deg,#141414 0%, #0a0a0a 58%, #050505 100%);
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:
+      linear-gradient(rgba(255,212,0,.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,212,0,.05) 1px, transparent 1px);
+    background-size:44px 44px;
+    mask-image:linear-gradient(180deg,#000 55%,transparent);
+    -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);
+  }
+  .hero::after{content:"";position:absolute;inset-inline:0;bottom:0;height:8px;background:var(--hazard)}
+  .hero-in{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;padding:68px 0 66px}
+  @media(max-width:900px){.hero-in{grid-template-columns:1fr;padding:46px 0 48px;gap:34px}}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.88rem;
+    color:var(--yellow);background:rgba(255,212,0,.08);border:1px solid rgba(255,212,0,.55);
+    padding:6px 14px;border-radius:6px;
+  }
+  .eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(37,211,102,.2)}
+  .hero h1{font-size:clamp(2.7rem,7vw,4.4rem);line-height:1.12;margin:18px 0 6px;font-weight:900}
+  .hero h1 .amber{color:var(--yellow)}
+  .hero .role{font-size:clamp(1.05rem,2.6vw,1.35rem);font-weight:700;color:#f0f0f0;line-height:1.7;margin:0}
+  .hero .role b{color:var(--yellow)}
+  .hero p.lead{color:var(--muted);max-width:34em;margin:16px 0 26px;font-size:1.05rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;
+    padding:13px 24px;border-radius:9px;min-height:52px;font-size:1rem;border:1px solid transparent;
+    transition:transform .15s ease, filter .15s ease, border-color .15s ease, color .15s ease;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn-amber{background:var(--yellow);color:#0a0a0a;box-shadow:0 10px 28px rgba(255,212,0,.28)}
+  .btn-amber:hover{background:var(--yellow2)}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+  .btn-ghost:hover{border-color:var(--yellow);color:var(--yellow)}
+  .btn-green{background:var(--green);color:#06280f}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
+  @media(max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:#141414;border:1px solid var(--line);border-top:3px solid var(--yellow);border-radius:10px;padding:14px 16px}
+  .stat .num{font-family:"Cairo",sans-serif;font-weight:900;font-size:1.55rem;color:var(--yellow);line-height:1.25;direction:ltr;text-align:right}
+  .stat .lbl{font-size:.85rem;color:var(--muted);font-weight:600}
+
+  .panel-art{position:relative}
+  .panel-card{
+    background:linear-gradient(165deg,#1a1a1a,#101010);
+    border:1px solid rgba(255,212,0,.4);border-radius:16px;padding:22px;
+    box-shadow:var(--shadow);
+  }
+  .panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+  .panel-head .t{font-family:"Cairo",sans-serif;font-weight:800;color:#fff}
+  .panel-head .live{font-size:.8rem;font-weight:800;color:#5eeaa0;display:inline-flex;gap:6px;align-items:center}
+  .panel-head .live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green)}
+  .breakers{display:grid;grid-template-columns:repeat(6,1fr);gap:9px}
+  .breaker{background:#0a0a0a;border:1px solid #2c2c2c;border-radius:8px;padding:9px 4px 8px;text-align:center}
+  .breaker .sw{width:16px;height:26px;margin:0 auto 6px;border-radius:3px;background:linear-gradient(180deg,#3d3d3d,#222222);position:relative}
+  .breaker .sw::after{content:"";position:absolute;inset-inline:3px;top:3px;height:9px;border-radius:2px;background:var(--yellow)}
+  .breaker.off .sw::after{top:auto;bottom:3px;background:#5c5c5c}
+  .breaker span{font-size:.66rem;color:#9a9a9a;font-weight:700;direction:ltr;display:block}
+  .panel-rows{margin-top:16px;display:grid;gap:9px}
+  .prow{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#0d0d0d;border:1px solid var(--line);border-radius:9px;padding:9px 14px;font-size:.92rem}
+  .prow .k{color:var(--muted);font-weight:600;flex:none}
+  .prow .v{font-weight:800;color:#fff;text-align:end}
+  .prow .v.amber{color:var(--yellow)}
+  .panel-quote{margin-top:16px;text-align:center;font-family:"Cairo",sans-serif;font-weight:900;color:var(--yellow);font-size:1.05rem}
+
+  /* ===== Sections ===== */
+  section{padding:70px 0}
+  @media(max-width:560px){section{padding:50px 0}}
+  .sec-head{max-width:44em;margin-bottom:34px}
+  .sec-head .tag{
+    display:inline-block;background:var(--yellow);color:#0a0a0a;font-weight:800;
+    font-family:"Cairo",sans-serif;font-size:.88rem;padding:2px 14px;border-radius:4px;
+  }
+  .sec-head h2{font-size:clamp(1.8rem,4.6vw,2.5rem);margin:12px 0 8px;font-weight:900;line-height:1.3}
+  .sec-head p{color:var(--muted);margin:0}
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:start}
+  @media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+  .about-text p{margin:0 0 16px;color:var(--muted);font-size:1.06rem}
+  .about-text p strong{color:#fff}
+  .fact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:8px 22px;box-shadow:var(--shadow)}
+  .fact{display:flex;gap:12px;padding:15px 0;border-bottom:1px dashed var(--line);align-items:flex-start}
+  .fact:last-child{border-bottom:none}
+  .fact .ic{flex:none;width:40px;height:40px;border-radius:8px;background:var(--yellow);display:grid;place-items:center;color:#0a0a0a}
+  .fact .k{font-size:.83rem;color:var(--muted);font-weight:700;line-height:1.4}
+  .fact .v{font-weight:700;line-height:1.55}
+
+  /* Services */
+  .services{background:var(--bg2);border-block:1px solid var(--line)}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:920px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:580px){.svc-grid{grid-template-columns:1fr}}
+  .svc{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:24px;transition:transform .18s ease,border-color .18s ease;
+  }
+  .svc:hover{transform:translateY(-4px);border-color:rgba(255,212,0,.65)}
+  .svc .ic{width:52px;height:52px;border-radius:10px;display:grid;place-items:center;margin-bottom:14px;
+    background:var(--yellow);color:#0a0a0a}
+  .svc h3{margin:0 0 7px;font-size:1.18rem;font-weight:800;color:var(--yellow)}
+  .svc p{margin:0;color:var(--muted);font-size:.97rem}
+  .svc .en{font-size:.78rem;font-weight:700;color:#8f8f8f;letter-spacing:.04em;direction:ltr;display:inline-block;margin-top:8px}
+
+  /* Series */
+  .series-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:26px}
+  .search{flex:1 1 260px;position:relative}
+  .search input{
+    width:100%;min-height:52px;border-radius:9px;border:1px solid #383838;
+    background:var(--card);color:#fff;padding:11px 16px;padding-inline-start:44px;padding-inline-end:16px;font:inherit;font-size:.98rem;
+  }
+  .search input::placeholder{color:#8a8a8a}
+  .search input:focus{outline:2px solid var(--yellow);outline-offset:1px;border-color:var(--yellow)}
+  .search svg{position:absolute;inset-inline-start:14px;top:50%;transform:translateY(-50%);color:var(--yellow);pointer-events:none}
+  .count-note{color:var(--yellow);font-weight:800;font-size:.94rem;font-family:"Cairo",sans-serif}
+  .series-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  @media(max-width:860px){.series-grid{grid-template-columns:1fr}}
+  .series{
+    background:var(--card);border:1px solid #2a2a2a;border-radius:16px;overflow:hidden;
+    display:flex;flex-direction:column;box-shadow:var(--shadow);
+  }
+  .series[hidden]{display:none}
+  .series-top{
+    position:relative;padding:24px 24px 26px;color:#fff;overflow:hidden;
+    background:
+      repeating-linear-gradient(45deg,rgba(255,212,0,.045) 0 12px,transparent 12px 24px),
+      linear-gradient(150deg,#1d1d1d,#101010);
+  }
+  .series-top::after{
+    content:"";position:absolute;inset-inline:0;bottom:0;height:6px;background:var(--hazard);
+  }
+  .series-num{
+    position:absolute;inset-inline-end:18px;top:10px;font-family:"Cairo",sans-serif;font-weight:900;
+    font-size:3.6rem;line-height:1;color:rgba(255,212,0,.16);direction:ltr;
+  }
+  .series-top .ic{width:50px;height:50px;border-radius:10px;background:var(--yellow);display:grid;place-items:center;color:#0a0a0a;margin-bottom:12px;position:relative}
+  .series-top h3{margin:0;font-size:1.45rem;font-weight:900;color:var(--yellow);position:relative}
+  .series-top .sub{color:var(--muted);font-size:.93rem;margin:3px 0 0;position:relative}
+  .lessons{list-style:none;margin:0;padding:10px 24px 6px;counter-reset:lesson;flex:1}
+  .lessons li{
+    counter-increment:lesson;display:flex;gap:12px;align-items:baseline;
+    padding:10px 0;border-bottom:1px dashed var(--line);font-weight:600;
+  }
+  .lessons li:last-child{border-bottom:none}
+  .lessons li::before{
+    content:counter(lesson);flex:none;width:27px;height:27px;border-radius:7px;align-self:center;
+    display:grid;place-items:center;font-family:"Cairo",sans-serif;font-weight:900;font-size:.86rem;
+    background:var(--yellow);color:#0a0a0a;
+  }
+  .lessons li .en{color:var(--muted);font-weight:500;font-size:.88rem}
+  .series-foot{padding:14px 24px 22px}
+  .closing{
+    display:flex;gap:10px;align-items:center;background:var(--yellow);color:#0a0a0a;
+    border-radius:9px;padding:11px 15px;
+    font-family:"Cairo",sans-serif;font-weight:900;font-size:1rem;
+  }
+  .closing svg{flex:none;color:#0a0a0a}
+  .no-results{display:none;text-align:center;color:var(--muted);padding:44px 20px;border:1px dashed rgba(255,212,0,.5);border-radius:var(--radius);font-weight:600}
+  .no-results.show{display:block}
+
+  /* Video list */
+  .vlist{list-style:none;margin:0;padding:12px 16px 8px;flex:1;display:grid;gap:4px;align-content:start}
+  .vrow{
+    display:flex;align-items:center;gap:13px;width:100%;text-align:start;
+    background:none;border:1px solid transparent;border-radius:12px;
+    padding:8px 10px;color:#fff;min-height:56px;
+    transition:background .15s ease,border-color .15s ease;
+  }
+  .vrow:hover{background:var(--yellow-soft);border-color:rgba(255,212,0,.5)}
+  .vrow:focus-visible{outline:2px solid var(--yellow);outline-offset:1px}
+  .vrow .thumb{
+    position:relative;flex:none;width:42px;height:74px;border-radius:8px;overflow:hidden;
+    background:linear-gradient(165deg,#242424,#0d0d0d);color:#fff;
+    display:grid;place-items:center;border:1px solid rgba(255,212,0,.45);
+  }
+  .vrow .thumb::before{
+    content:"";position:absolute;inset:0;
+    background-image:linear-gradient(rgba(255,212,0,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(255,212,0,.09) 1px,transparent 1px);
+    background-size:11px 11px;
+  }
+  .vrow .thumb::after{
+    content:"";position:absolute;inset-inline-end:-16px;top:-16px;width:44px;height:44px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,212,0,.4),transparent 68%);
+  }
+  .vrow .thumb .tnum{
+    position:relative;z-index:1;font-family:"Cairo",sans-serif;font-weight:900;
+    font-size:1.3rem;line-height:1;color:var(--yellow);direction:ltr;padding-bottom:14px;
+  }
+  .vrow .thumb .dur{
+    position:absolute;bottom:0;inset-inline:0;text-align:center;z-index:1;
+    background:var(--yellow);padding:2px 0 3px;
+    color:#0a0a0a;font-size:.66rem;font-weight:900;font-family:"Cairo",sans-serif;direction:ltr;
+  }
+  .vrow .vkind .ts{color:var(--yellow);font-weight:800;direction:ltr;unicode-bidi:embed}
+  .vrow .vmeta{flex:1;min-width:0}
+  .vrow .vtitle{display:block;font-weight:700;line-height:1.5;font-size:.99rem}
+  .vrow .vkind{display:block;color:var(--muted);font-size:.82rem;font-weight:600}
+  .vrow .play{
+    flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
+    background:var(--yellow);color:#0a0a0a;
+    box-shadow:0 6px 16px rgba(255,212,0,.3);
+  }
+  .vrow:hover .play{background:var(--yellow2)}
+
+  .live-badge{
+    display:inline-flex;align-items:center;gap:7px;margin-top:12px;position:relative;
+    font-family:"Cairo",sans-serif;font-weight:800;font-size:.86rem;
+    padding:5px 14px;border-radius:6px;
+    color:var(--yellow);background:rgba(255,212,0,.08);border:1px solid rgba(255,212,0,.55);
+  }
+  .live-badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green)}
+
+  /* Video modal — near full-screen 9:16 stage with our own slim player
+     controls (no third-party UI on top of the video) */
+  .vmodal{
+    position:fixed;inset:0;z-index:100;display:none;
+    background:rgba(0,0,0,.96);backdrop-filter:blur(6px);
+    align-items:center;justify-content:center;
+    padding:6px 4px calc(6px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  }
+  .vmodal.open{display:flex}
+  /* Box width follows the 9:16 stage height, so the title bar, video and
+     control bar all share the exact same edges */
+  .vmodal-box{
+    width:min(520px,100%,calc((100dvh - 148px - max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px))) * 9 / 16));
+    height:100%;display:flex;flex-direction:column;justify-content:center;gap:7px;
+  }
+  /* One coordinated chrome family: semi-transparent black bars, yellow
+     border, same radius — top bar carries the title, bottom bar the buttons */
+  .vbar{
+    background:rgba(16,16,16,.92);backdrop-filter:blur(10px);
+    border:1px solid rgba(255,212,0,.55);border-radius:16px;
+    box-shadow:0 14px 34px rgba(0,0,0,.5);
+  }
+  .vbar-top{padding:8px 16px 9px;text-align:center;color:#fff}
+  .vbar-top .series-name{
+    color:var(--yellow);font-weight:800;font-size:.74rem;line-height:1.35;
+    font-family:"Cairo",sans-serif;letter-spacing:.02em;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .vbar-top h3{
+    margin:0;font-size:1rem;font-weight:800;line-height:1.35;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .vstage{
+    position:relative;width:100%;
+    aspect-ratio:9/16;background:#000;border-radius:14px;overflow:hidden;
+    border:2px solid var(--yellow);box-shadow:0 24px 60px rgba(0,0,0,.6);
+  }
+  .vstage video{width:100%;height:100%;display:block;background:#000;object-fit:contain}
+  .vstage:fullscreen{border:0;border-radius:0;aspect-ratio:auto}
+  .vstage:fullscreen video{object-fit:contain}
+  /* Big centred play/pause tap target */
+  .vbig{
+    position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:3;
+    width:76px;height:76px;border-radius:50%;display:grid;place-items:center;
+    background:rgba(10,10,10,.62);border:2px solid var(--yellow);color:var(--yellow);
+    backdrop-filter:blur(4px);box-shadow:0 12px 32px rgba(0,0,0,.55);
+    transition:opacity .25s ease,transform .15s ease;
+  }
+  .vbig:active{transform:translate(-50%,-50%) scale(.94)}
+  .vbig .icon-pause{display:none}
+  .vstage.is-playing .vbig .icon-play{display:none}
+  .vstage.is-playing .vbig .icon-pause{display:block}
+  /* Slim bottom control bar inside the stage */
+  .vcontrols{
+    position:absolute;inset-inline:0;bottom:0;z-index:4;
+    display:flex;align-items:center;gap:4px;
+    padding:18px 8px 8px;
+    background:linear-gradient(180deg,transparent,rgba(0,0,0,.72) 42%,rgba(0,0,0,.88));
+    transition:opacity .25s ease;
+    direction:ltr;
+  }
+  .vc-btn{
+    flex:none;width:40px;height:40px;border-radius:10px;display:grid;place-items:center;
+    background:none;border:0;color:#fff;padding:0;
+  }
+  .vc-btn:hover,.vc-btn:focus-visible{color:var(--yellow)}
+  .vc-btn .icon-pause,.vc-btn .icon-muted{display:none}
+  .vstage.is-playing .vc-btn .icon-play{display:none}
+  .vstage.is-playing .vc-btn .icon-pause{display:block}
+  .vstage.is-muted .vc-btn .icon-vol{display:none}
+  .vstage.is-muted .vc-btn .icon-muted{display:block}
+  .vc-time{
+    flex:none;color:#fff;font-family:"Cairo",sans-serif;font-weight:700;
+    font-size:.78rem;line-height:1;min-width:30px;text-align:center;
+    font-variant-numeric:tabular-nums;
+  }
+  .vseek-wrap{position:relative;flex:1;min-width:0;height:28px;display:flex;align-items:center}
+  .vseek-track{
+    position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);
+    height:5px;border-radius:99px;background:rgba(255,255,255,.28);overflow:hidden;pointer-events:none;
+  }
+  .vseek-buffered{position:absolute;inset:0 auto 0 0;width:0;background:rgba(255,255,255,.45)}
+  .vseek-played{position:absolute;inset:0 auto 0 0;width:0;background:var(--yellow)}
+  .vseek{
+    position:relative;z-index:1;width:100%;height:28px;margin:0;padding:0;
+    -webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;
+  }
+  .vseek::-webkit-slider-runnable-track{height:28px;background:transparent}
+  .vseek::-webkit-slider-thumb{
+    -webkit-appearance:none;appearance:none;width:15px;height:15px;border-radius:50%;
+    background:var(--yellow);border:2px solid #0a0a0a;margin-top:6.5px;
+    box-shadow:0 2px 8px rgba(0,0,0,.5);
+  }
+  .vseek::-moz-range-track{height:28px;background:transparent}
+  .vseek::-moz-range-thumb{
+    width:11px;height:11px;border-radius:50%;background:var(--yellow);
+    border:2px solid #0a0a0a;box-shadow:0 2px 8px rgba(0,0,0,.5);
+  }
+  /* Auto-hide while playing; tap the video to bring controls back */
+  .vstage.controls-hidden .vcontrols,
+  .vstage.controls-hidden .vbig{opacity:0;pointer-events:none}
+  .vstage.controls-hidden{cursor:none}
+  /* Loading spinner */
+  .vspin{
+    position:absolute;top:50%;left:50%;z-index:2;width:52px;height:52px;margin:-26px 0 0 -26px;
+    border-radius:50%;border:4px solid rgba(255,212,0,.25);border-top-color:var(--yellow);
+    animation:vspin .8s linear infinite;pointer-events:none;
+  }
+  .vspin[hidden]{display:none}
+  @keyframes vspin{to{transform:rotate(360deg)}}
+  /* Fallback if direct streaming fails */
+  .verror{
+    position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:14px;text-align:center;
+    padding:24px;background:rgba(5,5,5,.92);color:#fff;
+  }
+  .verror[hidden]{display:none}
+  .vstage.has-error .vbig,.vstage.has-error .vcontrols{opacity:0;pointer-events:none}
+  .verror p{margin:0;color:var(--muted);font-weight:600;max-width:26em}
+  .verror a{
+    display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+    background:var(--yellow);color:#0a0a0a;font-family:"Cairo",sans-serif;font-weight:800;
+    padding:12px 20px;border-radius:10px;min-height:48px;
+  }
+  .verror a:hover{background:var(--yellow2)}
+  @media (prefers-reduced-motion: reduce){
+    .vbig,.vcontrols{transition:none}
+    .vspin{animation-duration:1.6s}
+  }
+  .vbar-bottom{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:8px}
+  .vbtn{
+    min-height:50px;border-radius:12px;padding:6px 8px;
+    font-family:"Cairo",sans-serif;font-weight:800;font-size:.95rem;line-height:1.2;
+    border:1px solid rgba(255,255,255,.24);background:#1d1d1d;color:#fff;
+    display:inline-flex;align-items:center;justify-content:center;gap:7px;
+    transition:background .15s ease,border-color .15s ease,color .15s ease,transform .1s ease;
+  }
+  .vbtn svg{flex:none}
+  .vbtn:active:not(:disabled){transform:scale(.97)}
+  .vbtn:hover:not(:disabled){border-color:var(--yellow);color:var(--yellow)}
+  .vbtn:disabled{opacity:.35;cursor:default}
+  .vbtn.close{border-color:rgba(255,212,0,.65);color:var(--yellow);background:rgba(255,212,0,.07)}
+  .vbtn.close:hover{background:rgba(255,212,0,.16)}
+  .vbtn.next{background:var(--yellow);color:#0a0a0a;border-color:transparent}
+  .vbtn.next:hover:not(:disabled){background:var(--yellow2);color:#0a0a0a}
+  /* Chevrons point outward in LTR; flip them for RTL */
+  [dir="rtl"] .vbtn .chev{transform:scaleX(-1)}
+  @media (max-width:360px){
+    .vbtn{font-size:.88rem;gap:5px;padding-inline:4px}
+    .vbar-bottom{gap:6px;padding:6px}
+  }
+  @media (max-height:500px){
+    .vmodal{padding:4px 4px calc(4px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)))}
+    /* Landscape: keep the bars wide enough for labelled buttons,
+       centre the narrower stage between them */
+    .vmodal-box{width:min(520px,100%);gap:5px}
+    .vbar-top{padding:6px 16px}
+    .vbar-top .series-name{display:none}
+    .vbar-top h3{font-size:.95rem}
+    .vstage{
+      margin-inline:auto;
+      width:min(100%, calc((100dvh - 112px - max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px))) * 9 / 16));
+    }
+    .vbar-bottom{padding:6px}
+    .vbtn{min-height:44px}
+  }
+  @media (prefers-reduced-motion: reduce){.vbtn{transition:none}.vbtn:active:not(:disabled){transform:none}}
+  body.modal-open{overflow:hidden}
+  @media (prefers-reduced-motion: reduce){.vrow{transition:none}}
+
+  /* Quote strip — full yellow industrial band */
+  .strip{
+    position:relative;color:#0a0a0a;text-align:center;padding:60px 0;
+    background:var(--yellow);
+  }
+  .strip::before,.strip::after{content:"";position:absolute;inset-inline:0;height:8px;background:var(--hazard)}
+  .strip::before{top:0}
+  .strip::after{bottom:0}
+  .strip .q{font-family:"Cairo",sans-serif;font-weight:900;font-size:clamp(1.6rem,4.8vw,2.4rem);line-height:1.5;margin:0}
+  .strip .q .amber{background:#0a0a0a;color:var(--yellow);padding:0 .35em;border-radius:6px}
+  .strip p{color:#262626;font-weight:600;margin:12px auto 0;max-width:38em}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:920px){.contact-grid{grid-template-columns:1fr}}
+  .contact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+  .contact-card h3{margin:0 0 4px;font-size:1.15rem;font-weight:800;display:flex;align-items:center;gap:10px;color:#fff}
+  .contact-card h3 svg{fill:var(--yellow)}
+  .contact-card .hint{color:var(--muted);font-size:.92rem;margin:0 0 16px}
+  .phone-row{display:flex;align-items:center;gap:10px;padding:12px 0;border-top:1px dashed var(--line)}
+  .phone-row:first-of-type{border-top:none}
+  .phone-num{font-family:"Cairo",sans-serif;font-weight:900;color:var(--yellow);font-size:clamp(.95rem,4.4vw,1.12rem);direction:ltr;letter-spacing:.01em;flex:1;text-align:right;white-space:nowrap}
+  .icon-btn{
+    flex:none;width:44px;height:44px;border-radius:9px;display:grid;place-items:center;text-decoration:none;
+    border:1px solid #383838;background:#1c1c1c;color:#fff;
+  }
+  .icon-btn.wa{background:rgba(37,211,102,.14);color:#3ddc84;border-color:rgba(37,211,102,.45)}
+  .icon-btn:hover{border-color:var(--yellow);color:var(--yellow)}
+  .icon-btn.wa:hover{border-color:#3ddc84;color:#3ddc84}
+  .linkedin-btn{width:100%;justify-content:center;background:var(--yellow);color:#0a0a0a}
+  .linkedin-btn:hover{background:var(--yellow2)}
+  .copy-note{font-size:.85rem;color:var(--muted);margin-top:10px;direction:ltr;text-align:right}
+
+  footer{position:relative;padding:42px 0 44px;background:#050505;color:var(--muted);text-align:center;font-size:.94rem}
+  footer::before{content:"";position:absolute;inset-inline:0;top:0;height:6px;background:var(--hazard)}
+  footer .fname{font-family:"Cairo",sans-serif;font-weight:900;color:var(--yellow);font-size:1.1rem}
+  footer p{margin:4px 0}
+
+  .toast{
+    position:fixed;inset-inline:0;bottom:calc(22px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+    display:flex;justify-content:center;pointer-events:none;z-index:80;opacity:0;transform:translateY(10px);
+    transition:opacity .25s ease,transform .25s ease;
+  }
+  .toast.show{opacity:1;transform:none}
+  .toast span{background:var(--yellow);color:#0a0a0a;padding:11px 22px;border-radius:8px;font-weight:800;box-shadow:var(--shadow)}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .btn,.svc,.toast{transition:none}
+    .btn:hover,.svc:hover{transform:none}
+  }
+
+  /* Language toggle + LTR */
+  .lang-toggle{display:flex;flex:none;border:1px solid rgba(255,212,0,.6);border-radius:8px;overflow:hidden}
+  .lang-toggle button{
+    background:transparent;border:0;color:#e8e8e8;font-family:"Cairo",sans-serif;font-weight:800;
+    font-size:.9rem;padding:8px 14px;min-height:44px;line-height:1;
+  }
+  .lang-toggle button.active{background:var(--yellow);color:#0a0a0a}
+  .lang-toggle button:not(.active):hover{color:var(--yellow)}
+  [dir="ltr"] .stat .num,[dir="ltr"] .phone-num,[dir="ltr"] .copy-note{text-align:left}
+  html[lang="en"] .svc .en{display:none}
+  @media(max-width:820px){
+    .nav-in{gap:8px}
+    .lang-toggle button{padding:8px 9px}
+    .brand{font-size:1rem;min-width:0}
+    .brand .bolt{width:36px;height:36px}
+    .brand small{font-size:.6rem}
+  }
+
+  /* ===== Desktop / PC ===== */
+  @media (min-width:1024px){
+    .wrap{width:min(1240px,100% - 64px)}
+    .hero-in{padding:84px 0 80px}
+    section{padding:84px 0}
+    .series-grid{grid-template-columns:repeat(2,1fr);gap:24px}
+    .vmodal{padding:24px}
+    .vmodal-box{width:min(460px,100%,calc((100dvh - 190px) * 9 / 16))}
+    .vbtn{min-height:52px}
+  }
+  @media (hover:hover) and (min-width:821px){
+    .vstage:hover .vcontrols{opacity:1;pointer-events:auto}
+    .vstage.controls-hidden:hover{cursor:default}
+  }
+  /* Visitor counter (footer) */
+  .visitor-counter{
+    display:inline-flex;align-items:center;gap:8px;margin-top:14px;
+    padding:7px 16px;border:1px solid rgba(255,212,0,.5);border-radius:999px;
+    background:rgba(255,212,0,.07);color:#e8e8e8;font-weight:700;font-size:.92rem;
+    font-family:"Cairo","IBM Plex Sans Arabic",sans-serif;
+  }
+  .visitor-counter[hidden]{display:none}
+  .visitor-counter svg{color:var(--yellow);flex:none}
+  .visitor-counter .vc-num{color:var(--yellow);font-weight:900;direction:ltr;font-variant-numeric:tabular-nums}
+</style>
+<script data-goatcounter="https://ibrahimhefzi.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
-<p>جارٍ التحويل إلى <a href="https://muse.ai/s/mwq-shkhsy-wslsl-t-lymy-xnxa7ixzxv9yaxbh/E2RRuKunV9bTXbdaQNdJUFUHLroO_W2T3nAHuEibp7g">موقع إبراهيم حفظي</a></p>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="إبراهيم حفظي — الرئيسية">
+      <span class="bolt" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg>
+      </span>
+      <span>إبراهيم حفظي<small>كهرباء LV • تيار خفيف • فايبر</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="أقسام الموقع">
+      <a href="#about">عني</a>
+      <a href="#services">خبراتي وخدماتي</a>
+      <a href="#series">السلاسل التعليمية</a>
+      <a href="#contact">تواصل معايا</a>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="اللغة / Language">
+      <button type="button" data-lang="ar" aria-pressed="false">عربي</button>
+      <button type="button" data-lang="en" class="active" aria-pressed="true">EN</button>
+    </div>
+    <a class="nav-cta" href="https://wa.me/96560927191" target="_blank" rel="noopener">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg>
+      واتساب
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== Hero ===== -->
+  <div class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> خبرة أكتر من 20 سنة — الكويت ومصر</span>
+        <h1>إبراهيم <span class="amber">حفظي</span></h1>
+        <p class="role">مشرف كهرباء جهد منخفض <b>LV ‏220/380 فولت</b> | تيار خفيف | فايبر أوبتك وكاميرات مراقبة</p>
+        <p class="lead">
+          شغل كهرباء عملي من قلب الموقع، وشرح بسيط بالعامية يوصل المعلومة من غير تعقيد.
+          هنا هتلاقي خبرتي وخدماتي، وسلاسل تعليمية في السلامة والكهرباء والكلاسيك كنترول
+          والفايبر والطاقة الشمسية ولوحات التوزيع.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-amber" href="#series">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3" fill="currentColor" stroke="none"/></svg>
+            شوف السلاسل التعليمية
+          </a>
+          <a class="btn btn-ghost" href="#contact">تواصل معايا</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="num">20+</div><div class="lbl">سنة خبرة عملية</div></div>
+          <div class="stat"><div class="num">220/380V</div><div class="lbl">جهد منخفض LV</div></div>
+          <div class="stat"><div class="num">6</div><div class="lbl">سلاسل تعليمية</div></div>
+          <div class="stat"><div class="num">48</div><div class="lbl">فيديو تعليمي متاح الآن</div></div>
+        </div>
+      </div>
+
+      <div class="panel-art" aria-hidden="true">
+        <div class="panel-card">
+          <div class="panel-head">
+            <span class="t">لوحة توزيع — Distribution Board</span>
+            <span class="live">شغّالة</span>
+          </div>
+          <div class="breakers">
+            <div class="breaker"><div class="sw"></div><span>C16</span></div>
+            <div class="breaker"><div class="sw"></div><span>C20</span></div>
+            <div class="breaker"><div class="sw"></div><span>C32</span></div>
+            <div class="breaker"><div class="sw"></div><span>C16</span></div>
+            <div class="breaker off"><div class="sw"></div><span>C10</span></div>
+            <div class="breaker"><div class="sw"></div><span>C25</span></div>
+            <div class="breaker"><div class="sw"></div><span>B16</span></div>
+            <div class="breaker"><div class="sw"></div><span>C20</span></div>
+            <div class="breaker"><div class="sw"></div><span>C40</span></div>
+            <div class="breaker"><div class="sw"></div><span>C16</span></div>
+            <div class="breaker"><div class="sw"></div><span>C32</span></div>
+            <div class="breaker off"><div class="sw"></div><span>C10</span></div>
+          </div>
+          <div class="panel-rows">
+            <div class="prow"><span class="k">الجهد</span><span class="v amber">220 / 380 فولت</span></div>
+            <div class="prow"><span class="k">المجال</span><span class="v">LV • تيار خفيف • فايبر • كاميرات</span></div>
+            <div class="prow"><span class="k">الشغل الحالي</span><span class="v">MEPCO — الكويت</span></div>
+          </div>
+          <div class="panel-quote">«اشتغل صح، وارجع بيتك سالم»</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== About ===== -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">عني</span>
+        <h2>خبرة موقع حقيقية، مش كلام كتب بس</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            أنا <strong>إبراهيم حفظي</strong>، مشرف كهرباء جهد منخفض <strong>LV ‏220/380 فولت</strong>،
+            بخبرة أكتر من <strong>20 سنة</strong> في الشغل العملي بين <strong>الكويت ومصر</strong>،
+            ولسه شغال حاليًا في <strong>MEPCO بالكويت</strong>.
+          </p>
+          <p>
+            مجالي الأساسي الكهرباء منخفضة الجهد والتيار الخفيف، ومعاها الفايبر أوبتك وكاميرات المراقبة،
+            وخبرة في مراكز البيانات. طول السنين دي اتعلمت إن الشغل الصح بيبدأ من السلامة،
+            وبيكمل بفهم كل سلك وقاطع وحمل قبل ما توصل أي حاجة.
+          </p>
+          <p>
+            عشان كده عملت سلاسل تعليمية قصيرة بالعامية المصرية وبالإنجليزية، كل سلسلة 6 دروس مركزة،
+            بتشرح اللي بيقابلك في الموقع فعلًا — من العزل والقفل وتتبع الأعطال،
+            لحد الستار دلتا والسبلايسنج ولوحات التوزيع.
+          </p>
+        </div>
+        <div class="fact-card">
+          <div class="fact">
+            <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg></span>
+            <div><div class="k">المسمى</div><div class="v">مشرف كهرباء جهد منخفض LV ‏220/380 فولت</div></div>
+          </div>
+          <div class="fact">
+            <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></span>
+            <div><div class="k">الشغل الحالي</div><div class="v">MEPCO — الكويت</div></div>
+          </div>
+          <div class="fact">
+            <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+            <div><div class="k">الخبرة</div><div class="v">أكتر من 20 سنة — الكويت ومصر</div></div>
+          </div>
+          <div class="fact">
+            <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg></span>
+            <div><div class="k">المجالات</div><div class="v">كهرباء LV • تيار خفيف • فايبر أوبتك • كاميرات مراقبة • مراكز بيانات</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section id="services" class="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">خبراتي وخدماتي</span>
+        <h2>بشتغل في إيه؟</h2>
+        <p>ست مجالات مترابطة، كلها من شغل الموقع اليومي — تنفيذ وإشراف وتتبع أعطال.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc">
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg></span>
+          <h3>كهرباء جهد منخفض LV</h3>
+          <p>تنفيذ وإشراف على أعمال 220/380 فولت: تمديدات، قواطع وكابلات، توزيع أحمال، وقياس وتتبع أعطال بأمان.</p>
+          <span class="en">LV Electrical 220/380V</span>
+        </article>
+        <article class="svc">
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 17c3-6 13-6 16 0"/><path d="M7 20c2-3.4 8-3.4 10 0"/><circle cx="12" cy="21" r="1" fill="currentColor"/><path d="M2 12c4.5-8.5 15.5-8.5 20 0"/></svg></span>
+          <h3>تيار خفيف</h3>
+          <p>أنظمة التيار الخفيف وربطها وتشغيلها، من التمديد لحد الاختبار والتسليم.</p>
+          <span class="en">Light Current</span>
+        </article>
+        <article class="svc">
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="5" cy="12" r="2.4"/><circle cx="19" cy="6" r="2.4"/><circle cx="19" cy="18" r="2.4"/><path d="M7.2 10.8 16.8 7M7.2 13.2l9.6 3.8"/></svg></span>
+          <h3>فايبر أوبتك</h3>
+          <p>تمديد ولحام (سبلايسنج) وقياس واختبار كابلات الفايبر، سينجل ومالتي مود، وتشخيص أعطال الإشارة.</p>
+          <span class="en">Fiber Optics</span>
+        </article>
+        <article class="svc">
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5 15 5l1.6 5.2L3.6 13.7z"/><path d="M15 5l4-1.4 1.6 5.2L16.6 10.2"/><path d="M9 13l.8 4.5H5.5L4.6 13.6"/><path d="M7.5 21h4"/></svg></span>
+          <h3>كاميرات مراقبة CCTV</h3>
+          <p>تركيب وتوصيل وضبط كاميرات المراقبة وأنظمة التسجيل، وتغطية المكان صح من أول مرة.</p>
+          <span class="en">CCTV Systems</span>
+        </article>
+        <article class="svc">
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M8 7v3M12 7v3M16 7v3M8 14v3M12 14v3M16 14v3"/></svg></span>
+          <h3>لوحات توزيع</h3>
+          <p>تجميع ودريسنج واختبار لوحات التوزيع: قواطع وحمايات وباسبار وتأريض، وتتبع أعطال اللوحة.</p>
+          <span class="en">Distribution Panels</span>
+        </article>
+        <article class="svc">
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg></span>
+          <h3>طاقة شمسية</h3>
+          <p>حساب أحمال واختيار إنفرتر ومنظم شحن وتركيب وتوصيل أنظمة الطاقة الشمسية وصيانتها.</p>
+          <span class="en">Solar Energy</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Series ===== -->
+  <section id="series">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">السلاسل التعليمية</span>
+        <h2>6 سلاسل تعليمية</h2>
+        <p>كل سلسلة 8 فيديوهات قصيرة بالعامية: مقدمة و6 دروس وختام، ولو بدّلت لغة الصفحة للإنجليزية هتشتغل نفس الدروس بالإنجليزية، من الأساسيات لحد الأعطال اللي بتقابلك في الشغل. فيديوهات السلاسل الست كلها متاحة دلوقتي — 48 فيديو، دوس على أي درس عشان يشتغل هنا على طول. أو دوّر على درس بالاسم:</p>
+      </div>
+
+      <div class="series-tools">
+        <div class="search">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+          <input type="search" id="seriesSearch" placeholder="Search: star-delta, splicing, risk assessment…" aria-label="البحث في السلاسل والدروس">
+        </div>
+        <span class="count-note" id="countNote">6 سلاسل — 48 فيديو متاح الآن</span>
+      </div>
+
+      <div class="series-grid" id="seriesGrid">
+
+        <article class="series" data-search="iosh السلامة الخطر والمخاطرة تقييم المخاطر ترتيب التحكم الحوادث النير ميس قياس أداء السلامة مسؤوليات المشرف ثقافة السلامة">
+          <div class="series-top">
+            <span class="series-num">01</span>
+            <span class="ic"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg></span>
+            <h3>السلامة IOSH</h3>
+            <p class="sub">أساسيات السلامة في موقع الشغل</p>
+            <span class="live-badge">الفيديوهات متاحة الآن</span>
+          </div>
+                    <ul class="vlist">
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/iosh/00-intro.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/iosh/00-intro.mp4" data-series="السلامة IOSH" data-title="مقدمة IOSH" aria-label="شغّل فيديو: مقدمة IOSH">
+              <span class="thumb t-iosh" aria-hidden="true"><span class="tnum">1</span><span class="dur">0:39</span></span>
+              <span class="vmeta"><span class="vtitle">مقدمة IOSH</span><span class="vkind">مقدمة السلسلة • فيديو 1 من 8 • مدته 0:39</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/iosh/01-lesson1.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/iosh/01-lesson1.mp4" data-series="السلامة IOSH" data-title="الدرس الأول الخطر والمخاطرة" aria-label="شغّل فيديو: الدرس الأول الخطر والمخاطرة">
+              <span class="thumb t-iosh" aria-hidden="true"><span class="tnum">2</span><span class="dur">0:47</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الأول الخطر والمخاطرة</span><span class="vkind">درس 1 من 6 • فيديو 2 من 8 • مدته 0:47</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/iosh/02-lesson2.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/iosh/02-lesson2.mp4" data-series="السلامة IOSH" data-title="الدرس الثاني تقييم المخاطر" aria-label="شغّل فيديو: الدرس الثاني تقييم المخاطر">
+              <span class="thumb t-iosh" aria-hidden="true"><span class="tnum">3</span><span class="dur">1:01</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الثاني تقييم المخاطر</span><span class="vkind">درس 2 من 6 • فيديو 3 من 8 • مدته 1:01</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/iosh/03-lesson3.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/iosh/03-lesson3.mp4" data-series="السلامة IOSH" data-title="الدرس الثالث ترتيب التحكم" aria-label="شغّل فيديو: الدرس الثالث ترتيب التحكم">
+              <span class="thumb t-iosh" aria-hidden="true"><span class="tnum">4</span><span class="dur">0:59</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الثالث ترتيب التحكم</span><span class="vkind">درس 3 من 6 • فيديو 4 من 8 • مدته 0:59</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/iosh/04-lesson4.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/iosh/04-lesson4.mp4" data-series="السلامة IOSH" data-title="الدرس الرابع الحوادث والنير ميس" aria-label="شغّل فيديو: الدرس الرابع الحوادث والنير ميس">
+              <span class="thumb t-iosh" aria-hidden="true"><span class="tnum">5</span><span class="dur">0:59</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الرابع الحوادث والنير ميس</span><span class="vkind">درس 4 من 6 • فيديو 5 من 8 • مدته 0:59</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/iosh/05-lesson5.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/iosh/05-lesson5.mp4" data-series="السلامة IOSH" data-title="الدرس الخامس قياس أداء السلامة" aria-label="شغّل فيديو: الدرس الخامس قياس أداء السلامة">
+              <span class="thumb t-iosh" aria-hidden="true"><span class="tnum">6</span><span class="dur">0:51</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الخامس قياس أداء السلامة</span><span class="vkind">درس 5 من 6 • فيديو 6 من 8 • مدته 0:51</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/iosh/06-lesson6.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/iosh/06-lesson6.mp4" data-series="السلامة IOSH" data-title="الدرس السادس مسؤوليات المشرف وثقافة السلامة" aria-label="شغّل فيديو: الدرس السادس مسؤوليات المشرف وثقافة السلامة">
+              <span class="thumb t-iosh" aria-hidden="true"><span class="tnum">7</span><span class="dur">0:53</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس السادس مسؤوليات المشرف وثقافة السلامة</span><span class="vkind">درس 6 من 6 • فيديو 7 من 8 • مدته 0:53</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/iosh/07-closing.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/iosh/07-closing.mp4" data-series="السلامة IOSH" data-title="ختام IOSH" aria-label="شغّل فيديو: ختام IOSH">
+              <span class="thumb t-iosh" aria-hidden="true"><span class="tnum">8</span><span class="dur">0:36</span></span>
+              <span class="vmeta"><span class="vtitle">ختام IOSH</span><span class="vkind">ختام السلسلة • فيديو 8 من 8 • مدته 0:36</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+          </ul>
+          <div class="series-foot">
+            <div class="closing"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg> السلامة مش ورق، السلامة حياة</div>
+          </div>
+        </article>
+
+        <article class="series" data-search="كهرباء عملية عزل وقفل قاطع وكابل لوحات ودريسنج قياس أمبير توزيع أحمال تتبع أعطال أخطاء شائعة">
+          <div class="series-top">
+            <span class="series-num">02</span>
+            <span class="ic"><svg width="25" height="25" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg></span>
+            <h3>كهرباء عملية</h3>
+            <p class="sub">شغل الكهرباء اليومي في الموقع</p>
+            <span class="live-badge">الفيديوهات متاحة الآن</span>
+          </div>
+                    <ul class="vlist">
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/electrical/00-intro.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/electrical/00-intro.mp4" data-series="كهرباء عملية" data-title="مقدمة كهرباء عملية" aria-label="شغّل فيديو: مقدمة كهرباء عملية">
+              <span class="thumb t-electrical" aria-hidden="true"><span class="tnum">1</span><span class="dur">0:37</span></span>
+              <span class="vmeta"><span class="vtitle">مقدمة كهرباء عملية</span><span class="vkind">مقدمة السلسلة • فيديو 1 من 8 • مدته 0:37</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/electrical/01-lesson1.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/electrical/01-lesson1.mp4" data-series="كهرباء عملية" data-title="الدرس الأول العزل والقفل" aria-label="شغّل فيديو: الدرس الأول العزل والقفل">
+              <span class="thumb t-electrical" aria-hidden="true"><span class="tnum">2</span><span class="dur">0:50</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الأول العزل والقفل</span><span class="vkind">درس 1 من 6 • فيديو 2 من 8 • مدته 0:50</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/electrical/02-lesson2.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/electrical/02-lesson2.mp4" data-series="كهرباء عملية" data-title="الدرس الثاني القاطع والكابل" aria-label="شغّل فيديو: الدرس الثاني القاطع والكابل">
+              <span class="thumb t-electrical" aria-hidden="true"><span class="tnum">3</span><span class="dur">0:46</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الثاني القاطع والكابل</span><span class="vkind">درس 2 من 6 • فيديو 3 من 8 • مدته 0:46</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/electrical/03-lesson3.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/electrical/03-lesson3.mp4" data-series="كهرباء عملية" data-title="الدرس الثالث اللوحات والدريسنج" aria-label="شغّل فيديو: الدرس الثالث اللوحات والدريسنج">
+              <span class="thumb t-electrical" aria-hidden="true"><span class="tnum">4</span><span class="dur">0:49</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الثالث اللوحات والدريسنج</span><span class="vkind">درس 3 من 6 • فيديو 4 من 8 • مدته 0:49</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/electrical/04-lesson4.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/electrical/04-lesson4.mp4" data-series="كهرباء عملية" data-title="الدرس الرابع قياس الأمبير وتوزيع الأحمال" aria-label="شغّل فيديو: الدرس الرابع قياس الأمبير وتوزيع الأحمال">
+              <span class="thumb t-electrical" aria-hidden="true"><span class="tnum">5</span><span class="dur">0:48</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الرابع قياس الأمبير وتوزيع الأحمال</span><span class="vkind">درس 4 من 6 • فيديو 5 من 8 • مدته 0:48</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/electrical/05-lesson5.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/electrical/05-lesson5.mp4" data-series="كهرباء عملية" data-title="الدرس الخامس تتبع الأعطال" aria-label="شغّل فيديو: الدرس الخامس تتبع الأعطال">
+              <span class="thumb t-electrical" aria-hidden="true"><span class="tnum">6</span><span class="dur">0:48</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الخامس تتبع الأعطال</span><span class="vkind">درس 5 من 6 • فيديو 6 من 8 • مدته 0:48</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/electrical/06-lesson6.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/electrical/06-lesson6.mp4" data-series="كهرباء عملية" data-title="الدرس السادس أخطاء شائعة" aria-label="شغّل فيديو: الدرس السادس أخطاء شائعة">
+              <span class="thumb t-electrical" aria-hidden="true"><span class="tnum">7</span><span class="dur">0:46</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس السادس أخطاء شائعة</span><span class="vkind">درس 6 من 6 • فيديو 7 من 8 • مدته 0:46</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/electrical/07-closing.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/electrical/07-closing.mp4" data-series="كهرباء عملية" data-title="ختام كهرباء عملية" aria-label="شغّل فيديو: ختام كهرباء عملية">
+              <span class="thumb t-electrical" aria-hidden="true"><span class="tnum">8</span><span class="dur">0:30</span></span>
+              <span class="vmeta"><span class="vtitle">ختام كهرباء عملية</span><span class="vkind">ختام السلسلة • فيديو 8 من 8 • مدته 0:30</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+          </ul>
+          <div class="series-foot">
+            <div class="closing"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg> اشتغل صح، وارجع بيتك سالم</div>
+          </div>
+        </article>
+
+        <article class="series" data-search="كلاسيك كنترول لاتش عكس اتجاه إنترلوك ستار دلتا أوفرلود فاز فيلير تايمر عوامة حساسات سوفت ستارتر إنفرتر محرك">
+          <div class="series-top">
+            <span class="series-num">03</span>
+            <span class="ic"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/></svg></span>
+            <h3>كلاسيك كنترول</h3>
+            <p class="sub">دوائر التحكم في المحركات</p>
+            <span class="live-badge">الفيديوهات متاحة الآن</span>
+          </div>
+                    <ul class="vlist">
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/classic/00-intro.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/classic/00-intro.mp4" data-series="كلاسيك كنترول" data-title="مقدمة كلاسيك كنترول" aria-label="شغّل فيديو: مقدمة كلاسيك كنترول">
+              <span class="thumb t-classic" aria-hidden="true"><span class="tnum">1</span><span class="dur">0:35</span></span>
+              <span class="vmeta"><span class="vtitle">مقدمة كلاسيك كنترول</span><span class="vkind">مقدمة السلسلة • فيديو 1 من 8 • مدته 0:35</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/classic/01-lesson1.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/classic/01-lesson1.mp4" data-series="كلاسيك كنترول" data-title="الدرس الأول التشغيل واللاتش" aria-label="شغّل فيديو: الدرس الأول التشغيل واللاتش">
+              <span class="thumb t-classic" aria-hidden="true"><span class="tnum">2</span><span class="dur">0:52</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الأول التشغيل واللاتش</span><span class="vkind">درس 1 من 6 • فيديو 2 من 8 • مدته 0:52</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/classic/02-lesson2.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/classic/02-lesson2.mp4" data-series="كلاسيك كنترول" data-title="الدرس الثاني عكس الاتجاه والإنترلوك" aria-label="شغّل فيديو: الدرس الثاني عكس الاتجاه والإنترلوك">
+              <span class="thumb t-classic" aria-hidden="true"><span class="tnum">3</span><span class="dur">0:44</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الثاني عكس الاتجاه والإنترلوك</span><span class="vkind">درس 2 من 6 • فيديو 3 من 8 • مدته 0:44</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/classic/03-lesson3.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/classic/03-lesson3.mp4" data-series="كلاسيك كنترول" data-title="الدرس الثالث الستار دلتا" aria-label="شغّل فيديو: الدرس الثالث الستار دلتا">
+              <span class="thumb t-classic" aria-hidden="true"><span class="tnum">4</span><span class="dur">0:44</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الثالث الستار دلتا</span><span class="vkind">درس 3 من 6 • فيديو 4 من 8 • مدته 0:44</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/classic/04-lesson4.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/classic/04-lesson4.mp4" data-series="كلاسيك كنترول" data-title="الدرس الرابع الأوفرلود والفاز فيلير" aria-label="شغّل فيديو: الدرس الرابع الأوفرلود والفاز فيلير">
+              <span class="thumb t-classic" aria-hidden="true"><span class="tnum">5</span><span class="dur">0:44</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الرابع الأوفرلود والفاز فيلير</span><span class="vkind">درس 4 من 6 • فيديو 5 من 8 • مدته 0:44</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/classic/05-lesson5.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/classic/05-lesson5.mp4" data-series="كلاسيك كنترول" data-title="الدرس الخامس التايمر والعوامة" aria-label="شغّل فيديو: الدرس الخامس التايمر والعوامة">
+              <span class="thumb t-classic" aria-hidden="true"><span class="tnum">6</span><span class="dur">0:45</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الخامس التايمر والعوامة</span><span class="vkind">درس 5 من 6 • فيديو 6 من 8 • مدته 0:45</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/classic/06-lesson6.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/classic/06-lesson6.mp4" data-series="كلاسيك كنترول" data-title="الدرس السادس السوفت ستارتر والإنفرتر" aria-label="شغّل فيديو: الدرس السادس السوفت ستارتر والإنفرتر">
+              <span class="thumb t-classic" aria-hidden="true"><span class="tnum">7</span><span class="dur">0:46</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس السادس السوفت ستارتر والإنفرتر</span><span class="vkind">درس 6 من 6 • فيديو 7 من 8 • مدته 0:46</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/classic/07-closing.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/classic/07-closing.mp4" data-series="كلاسيك كنترول" data-title="ختام كلاسيك كنترول" aria-label="شغّل فيديو: ختام كلاسيك كنترول">
+              <span class="thumb t-classic" aria-hidden="true"><span class="tnum">8</span><span class="dur">0:30</span></span>
+              <span class="vmeta"><span class="vtitle">ختام كلاسيك كنترول</span><span class="vkind">ختام السلسلة • فيديو 8 من 8 • مدته 0:30</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+          </ul>
+          <div class="series-foot">
+            <div class="closing"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg> اتحكم في المحرك صح، وارجع بيتك سالم</div>
+          </div>
+        </article>
+
+        <article class="series" data-search="فايبر أوبتك يعني إيه فايبر سينجل مالتي مود كونكتورز باتش كورد سبلايسنج قياس اختبار أشهر الأعطال">
+          <div class="series-top">
+            <span class="series-num">04</span>
+            <span class="ic"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="5" cy="12" r="2.4"/><circle cx="19" cy="6" r="2.4"/><circle cx="19" cy="18" r="2.4"/><path d="M7.2 10.8 16.8 7M7.2 13.2l9.6 3.8"/></svg></span>
+            <h3>فايبر أوبتك</h3>
+            <p class="sub">الألياف الضوئية من الصفر</p>
+            <span class="live-badge">الفيديوهات متاحة الآن</span>
+          </div>
+                    <ul class="vlist">
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/fiber/00-intro.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/fiber/00-intro.mp4" data-series="فايبر أوبتك" data-title="مقدمة فايبر أوبتك" aria-label="شغّل فيديو: مقدمة فايبر أوبتك">
+              <span class="thumb t-fiber" aria-hidden="true"><span class="tnum">1</span><span class="dur">0:36</span></span>
+              <span class="vmeta"><span class="vtitle">مقدمة فايبر أوبتك</span><span class="vkind">مقدمة السلسلة • فيديو 1 من 8 • مدته 0:36</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/fiber/01-lesson1.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/fiber/01-lesson1.mp4" data-series="فايبر أوبتك" data-title="الدرس الأول يعني إيه فايبر" aria-label="شغّل فيديو: الدرس الأول يعني إيه فايبر">
+              <span class="thumb t-fiber" aria-hidden="true"><span class="tnum">2</span><span class="dur">0:48</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الأول يعني إيه فايبر</span><span class="vkind">درس 1 من 6 • فيديو 2 من 8 • مدته 0:48</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/fiber/02-lesson2.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/fiber/02-lesson2.mp4" data-series="فايبر أوبتك" data-title="الدرس الثاني سينجل ومالتي مود" aria-label="شغّل فيديو: الدرس الثاني سينجل ومالتي مود">
+              <span class="thumb t-fiber" aria-hidden="true"><span class="tnum">3</span><span class="dur">0:46</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الثاني سينجل ومالتي مود</span><span class="vkind">درس 2 من 6 • فيديو 3 من 8 • مدته 0:46</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/fiber/03-lesson3.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/fiber/03-lesson3.mp4" data-series="فايبر أوبتك" data-title="الدرس الثالث الكونكتورز والباتش كورد" aria-label="شغّل فيديو: الدرس الثالث الكونكتورز والباتش كورد">
+              <span class="thumb t-fiber" aria-hidden="true"><span class="tnum">4</span><span class="dur">0:45</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الثالث الكونكتورز والباتش كورد</span><span class="vkind">درس 3 من 6 • فيديو 4 من 8 • مدته 0:45</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/fiber/04-lesson4.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/fiber/04-lesson4.mp4" data-series="فايبر أوبتك" data-title="الدرس الرابع السبلايسنج" aria-label="شغّل فيديو: الدرس الرابع السبلايسنج">
+              <span class="thumb t-fiber" aria-hidden="true"><span class="tnum">5</span><span class="dur">0:45</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الرابع السبلايسنج</span><span class="vkind">درس 4 من 6 • فيديو 5 من 8 • مدته 0:45</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/fiber/05-lesson5.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/fiber/05-lesson5.mp4" data-series="فايبر أوبتك" data-title="الدرس الخامس القياس واختبار الإشارة" aria-label="شغّل فيديو: الدرس الخامس القياس واختبار الإشارة">
+              <span class="thumb t-fiber" aria-hidden="true"><span class="tnum">6</span><span class="dur">0:44</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الخامس القياس واختبار الإشارة</span><span class="vkind">درس 5 من 6 • فيديو 6 من 8 • مدته 0:44</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/fiber/06-lesson6.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/fiber/06-lesson6.mp4" data-series="فايبر أوبتك" data-title="الدرس السادس أشهر الأعطال" aria-label="شغّل فيديو: الدرس السادس أشهر الأعطال">
+              <span class="thumb t-fiber" aria-hidden="true"><span class="tnum">7</span><span class="dur">0:47</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس السادس أشهر الأعطال</span><span class="vkind">درس 6 من 6 • فيديو 7 من 8 • مدته 0:47</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/fiber/07-closing.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/fiber/07-closing.mp4" data-series="فايبر أوبتك" data-title="ختام فايبر أوبتك" aria-label="شغّل فيديو: ختام فايبر أوبتك">
+              <span class="thumb t-fiber" aria-hidden="true"><span class="tnum">8</span><span class="dur">0:29</span></span>
+              <span class="vmeta"><span class="vtitle">ختام فايبر أوبتك</span><span class="vkind">ختام السلسلة • فيديو 8 من 8 • مدته 0:29</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+          </ul>
+          <div class="series-foot">
+            <div class="closing"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg> وصّل الإشارة صح، من أول مرة</div>
+          </div>
+        </article>
+
+        <article class="series" data-search="الطاقة الشمسية يعني إيه المكونات حساب الأحمال إنفرتر منظم شحن تركيب توصيل أعطال صيانة ألواح بطاريات">
+          <div class="series-top">
+            <span class="series-num">05</span>
+            <span class="ic"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg></span>
+            <h3>الطاقة الشمسية</h3>
+            <p class="sub">نظام شمسي متكامل خطوة بخطوة</p>
+            <span class="live-badge">الفيديوهات متاحة الآن</span>
+          </div>
+                    <ul class="vlist">
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/solar/00-intro.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/solar/00-intro.mp4" data-series="الطاقة الشمسية" data-title="مقدمة الطاقة الشمسية" aria-label="شغّل فيديو: مقدمة الطاقة الشمسية">
+              <span class="thumb t-solar" aria-hidden="true"><span class="tnum">1</span><span class="dur">0:33</span></span>
+              <span class="vmeta"><span class="vtitle">مقدمة الطاقة الشمسية</span><span class="vkind">مقدمة السلسلة • فيديو 1 من 8 • مدته 0:33</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/solar/01-lesson1.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/solar/01-lesson1.mp4" data-series="الطاقة الشمسية" data-title="الدرس الأول يعني إيه طاقة شمسية" aria-label="شغّل فيديو: الدرس الأول يعني إيه طاقة شمسية">
+              <span class="thumb t-solar" aria-hidden="true"><span class="tnum">2</span><span class="dur">0:44</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الأول يعني إيه طاقة شمسية</span><span class="vkind">درس 1 من 6 • فيديو 2 من 8 • مدته 0:44</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/solar/02-lesson2.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/solar/02-lesson2.mp4" data-series="الطاقة الشمسية" data-title="الدرس الثاني مكونات المنظومة" aria-label="شغّل فيديو: الدرس الثاني مكونات المنظومة">
+              <span class="thumb t-solar" aria-hidden="true"><span class="tnum">3</span><span class="dur">0:43</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الثاني مكونات المنظومة</span><span class="vkind">درس 2 من 6 • فيديو 3 من 8 • مدته 0:43</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/solar/03-lesson3.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/solar/03-lesson3.mp4" data-series="الطاقة الشمسية" data-title="الدرس الثالث حساب الأحمال" aria-label="شغّل فيديو: الدرس الثالث حساب الأحمال">
+              <span class="thumb t-solar" aria-hidden="true"><span class="tnum">4</span><span class="dur">0:48</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الثالث حساب الأحمال</span><span class="vkind">درس 3 من 6 • فيديو 4 من 8 • مدته 0:48</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/solar/04-lesson4.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/solar/04-lesson4.mp4" data-series="الطاقة الشمسية" data-title="الدرس الرابع الإنفرتر ومنظم الشحن" aria-label="شغّل فيديو: الدرس الرابع الإنفرتر ومنظم الشحن">
+              <span class="thumb t-solar" aria-hidden="true"><span class="tnum">5</span><span class="dur">0:45</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الرابع الإنفرتر ومنظم الشحن</span><span class="vkind">درس 4 من 6 • فيديو 5 من 8 • مدته 0:45</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/solar/05-lesson5.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/solar/05-lesson5.mp4" data-series="الطاقة الشمسية" data-title="الدرس الخامس التركيب والتوصيل" aria-label="شغّل فيديو: الدرس الخامس التركيب والتوصيل">
+              <span class="thumb t-solar" aria-hidden="true"><span class="tnum">6</span><span class="dur">0:53</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الخامس التركيب والتوصيل</span><span class="vkind">درس 5 من 6 • فيديو 6 من 8 • مدته 0:53</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/solar/06-lesson6.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/solar/06-lesson6.mp4" data-series="الطاقة الشمسية" data-title="الدرس السادس أشهر الأعطال" aria-label="شغّل فيديو: الدرس السادس أشهر الأعطال">
+              <span class="thumb t-solar" aria-hidden="true"><span class="tnum">7</span><span class="dur">0:48</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس السادس أشهر الأعطال</span><span class="vkind">درس 6 من 6 • فيديو 7 من 8 • مدته 0:48</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/solar/07-closing.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/solar/07-closing.mp4" data-series="الطاقة الشمسية" data-title="ختام الطاقة الشمسية" aria-label="شغّل فيديو: ختام الطاقة الشمسية">
+              <span class="thumb t-solar" aria-hidden="true"><span class="tnum">8</span><span class="dur">0:31</span></span>
+              <span class="vmeta"><span class="vtitle">ختام الطاقة الشمسية</span><span class="vkind">ختام السلسلة • فيديو 8 من 8 • مدته 0:31</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+          </ul>
+          <div class="series-foot">
+            <div class="closing"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg> نولّد كهربتنا من الشمس صح</div>
+          </div>
+        </article>
+
+        <article class="series" data-search="لوحات التوزيع الأنواع المكونات القواطع الحمايات الباسبار التأريض التجميع الدريسنج الاختبار الأعطال">
+          <div class="series-top">
+            <span class="series-num">06</span>
+            <span class="ic"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M8 7v3M12 7v3M16 7v3M8 14v3M12 14v3M16 14v3"/></svg></span>
+            <h3>لوحات التوزيع</h3>
+            <p class="sub">من التجميع لحد الاختبار</p>
+            <span class="live-badge">الفيديوهات متاحة الآن</span>
+          </div>
+                    <ul class="vlist">
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/panels/00-intro.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/panels/00-intro.mp4" data-series="لوحات التوزيع" data-title="مقدمة لوحات التوزيع" aria-label="شغّل فيديو: مقدمة لوحات التوزيع">
+              <span class="thumb t-panels" aria-hidden="true"><span class="tnum">1</span><span class="dur">0:31</span></span>
+              <span class="vmeta"><span class="vtitle">مقدمة لوحات التوزيع</span><span class="vkind">مقدمة السلسلة • فيديو 1 من 8 • مدته 0:31</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/panels/01-lesson1.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/panels/01-lesson1.mp4" data-series="لوحات التوزيع" data-title="الدرس الأول يعني إيه لوحة توزيع" aria-label="شغّل فيديو: الدرس الأول يعني إيه لوحة توزيع">
+              <span class="thumb t-panels" aria-hidden="true"><span class="tnum">2</span><span class="dur">0:49</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الأول يعني إيه لوحة توزيع</span><span class="vkind">درس 1 من 6 • فيديو 2 من 8 • مدته 0:49</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/panels/02-lesson2.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/panels/02-lesson2.mp4" data-series="لوحات التوزيع" data-title="الدرس الثاني مكونات اللوحة" aria-label="شغّل فيديو: الدرس الثاني مكونات اللوحة">
+              <span class="thumb t-panels" aria-hidden="true"><span class="tnum">3</span><span class="dur">0:44</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الثاني مكونات اللوحة</span><span class="vkind">درس 2 من 6 • فيديو 3 من 8 • مدته 0:44</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/panels/03-lesson3.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/panels/03-lesson3.mp4" data-series="لوحات التوزيع" data-title="الدرس الثالث القواطع والحمايات" aria-label="شغّل فيديو: الدرس الثالث القواطع والحمايات">
+              <span class="thumb t-panels" aria-hidden="true"><span class="tnum">4</span><span class="dur">0:44</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الثالث القواطع والحمايات</span><span class="vkind">درس 3 من 6 • فيديو 4 من 8 • مدته 0:44</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/panels/04-lesson4.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/panels/04-lesson4.mp4" data-series="لوحات التوزيع" data-title="الدرس الرابع الباسبار والتأريض" aria-label="شغّل فيديو: الدرس الرابع الباسبار والتأريض">
+              <span class="thumb t-panels" aria-hidden="true"><span class="tnum">5</span><span class="dur">0:46</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الرابع الباسبار والتأريض</span><span class="vkind">درس 4 من 6 • فيديو 5 من 8 • مدته 0:46</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/panels/05-lesson5.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/panels/05-lesson5.mp4" data-series="لوحات التوزيع" data-title="الدرس الخامس التجميع والدريسنج" aria-label="شغّل فيديو: الدرس الخامس التجميع والدريسنج">
+              <span class="thumb t-panels" aria-hidden="true"><span class="tnum">6</span><span class="dur">0:46</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس الخامس التجميع والدريسنج</span><span class="vkind">درس 5 من 6 • فيديو 6 من 8 • مدته 0:46</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/panels/06-lesson6.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/panels/06-lesson6.mp4" data-series="لوحات التوزيع" data-title="الدرس السادس الاختبار والأعطال" aria-label="شغّل فيديو: الدرس السادس الاختبار والأعطال">
+              <span class="thumb t-panels" aria-hidden="true"><span class="tnum">7</span><span class="dur">0:43</span></span>
+              <span class="vmeta"><span class="vtitle">الدرس السادس الاختبار والأعطال</span><span class="vkind">درس 6 من 6 • فيديو 7 من 8 • مدته 0:43</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+            <li><button type="button" class="vrow" data-embed="https://ibrahimhefzi.github.io/ar/panels/07-closing.mp4" data-embed-en="https://ibrahimhefzi.github.io/en/panels/07-closing.mp4" data-series="لوحات التوزيع" data-title="ختام لوحات التوزيع" aria-label="شغّل فيديو: ختام لوحات التوزيع">
+              <span class="thumb t-panels" aria-hidden="true"><span class="tnum">8</span><span class="dur">0:28</span></span>
+              <span class="vmeta"><span class="vtitle">ختام لوحات التوزيع</span><span class="vkind">ختام السلسلة • فيديو 8 من 8 • مدته 0:28</span></span>
+              <span class="play"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            </button></li>
+          </ul>
+          <div class="series-foot">
+            <div class="closing"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg> نوزّع الكهرباء صح وبأمان</div>
+          </div>
+        </article>
+
+      </div>
+      <div class="no-results" id="noResults">مفيش سلسلة أو درس بالاسم ده — جرّب كلمة تانية زي «ستار» أو «فايبر».</div>
+    </div>
+  </section>
+
+  <!-- ===== Quote strip ===== -->
+  <div class="strip">
+    <div class="wrap">
+      <p class="q">السلامة مش ورق… <span class="amber">السلامة حياة</span></p>
+      <p>قبل أي شغل: اعزل، اقفل، اتأكد إن مفيش جهد، وبعدين اشتغل. الشغلانة بتخلص، والمهم ترجع بيتك سالم.</p>
+    </div>
+  </div>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">تواصل معايا</span>
+        <h2>عاوز تسأل عن شغل أو درس؟</h2>
+        <p>كلمني واتساب أو تليفون، في الكويت أو مصر.</p>
+      </div>
+      <div class="contact-grid">
+
+        <div class="contact-card">
+          <h3>🇰🇼 الكويت</h3>
+          <p class="hint">واتساب وتليفون</p>
+          <div class="phone-row">
+            <span class="phone-num">+965 6092 7191</span>
+            <a class="icon-btn wa" href="https://wa.me/96560927191" target="_blank" rel="noopener" aria-label="واتساب الكويت ‎+965 6092 7191">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg>
+            </a>
+            <a class="icon-btn" href="tel:+96560927191" aria-label="اتصال بالكويت ‎+965 6092 7191">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.5 2.9.7a2 2 0 0 1 1.6 1.9z"/></svg>
+            </a>
+            <button class="icon-btn copy-btn" type="button" data-copy="+96560927191" aria-label="نسخ رقم الكويت">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3>🇪🇬 مصر</h3>
+          <p class="hint">واتساب وتليفون — رقمين</p>
+          <div class="phone-row">
+            <span class="phone-num">+20 105 544 2442</span>
+            <a class="icon-btn wa" href="https://wa.me/201055442442" target="_blank" rel="noopener" aria-label="واتساب مصر ‎+20 105 544 2442">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg>
+            </a>
+            <a class="icon-btn" href="tel:+201055442442" aria-label="اتصال بمصر ‎+20 105 544 2442">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.5 2.9.7a2 2 0 0 1 1.6 1.9z"/></svg>
+            </a>
+            <button class="icon-btn copy-btn" type="button" data-copy="+201055442442" aria-label="نسخ رقم مصر الأول">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            </button>
+          </div>
+          <div class="phone-row">
+            <span class="phone-num">+20 106 920 1243</span>
+            <a class="icon-btn wa" href="https://wa.me/201069201243" target="_blank" rel="noopener" aria-label="واتساب مصر ‎+20 106 920 1243">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg>
+            </a>
+            <a class="icon-btn" href="tel:+201069201243" aria-label="اتصال بمصر ‎+20 106 920 1243">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.5 2.9.7a2 2 0 0 1 1.6 1.9z"/></svg>
+            </a>
+            <button class="icon-btn copy-btn" type="button" data-copy="+201069201243" aria-label="نسخ رقم مصر الثاني">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3>
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="#0a66c2" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+            LinkedIn
+          </h3>
+          <p class="hint">الملف المهني — خبرتي وشغلي بالتفصيل</p>
+          <a class="btn linkedin-btn" href="https://www.linkedin.com/in/ibrahim-hefzi-931350147/" target="_blank" rel="noopener">افتح ملفي على LinkedIn</a>
+          <p class="copy-note">LV Electrical Supervisor (220/380V) | Light Current | Fiber Optics &amp; CCTV</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="fname">إبراهيم حفظي</p>
+    <p>مشرف كهرباء LV ‏220/380 فولت — الكويت ومصر</p>
+    <p>«اشتغل صح، وارجع بيتك سالم»</p>
+    <p class="visitor-counter" id="visitorCounter" hidden>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+      <span id="visitorLabel">زوار الموقع:</span>
+      <span class="vc-num" id="visitorCount"></span>
+    </p>
+  </div>
+</footer>
+
+<div class="vmodal" id="vmodal" role="dialog" aria-modal="true" aria-labelledby="vmodalTitle" hidden>
+  <div class="vmodal-box">
+    <div class="vbar vbar-top">
+      <div class="series-name" id="vmodalSeries"></div>
+      <h3 id="vmodalTitle"></h3>
+    </div>
+    <div class="vstage" id="vstage">
+      <video id="vplayer" playsinline preload="metadata" aria-label="مشغّل فيديو الدرس"></video>
+      <div class="vspin" id="vspin" hidden aria-hidden="true"></div>
+      <button type="button" class="vbig" id="vbig" aria-label="تشغيل">
+        <svg class="icon-play" width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg>
+        <svg class="icon-pause" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5.5" y="4" width="4.6" height="16" rx="1.2"/><rect x="13.9" y="4" width="4.6" height="16" rx="1.2"/></svg>
+      </button>
+      <div class="verror" id="verror" hidden>
+        <p id="verrorText">الفيديو ما اشتغلش هنا. افتحه مباشرة:</p>
+        <a id="verrorLink" href="#" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg>
+          <span id="verrorLinkText">افتح الفيديو مباشرة</span>
+        </a>
+      </div>
+      <div class="vcontrols" id="vcontrols">
+        <button type="button" class="vc-btn" id="vcPlay" aria-label="تشغيل">
+          <svg class="icon-play" width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg>
+          <svg class="icon-pause" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5.5" y="4" width="4.6" height="16" rx="1.2"/><rect x="13.9" y="4" width="4.6" height="16" rx="1.2"/></svg>
+        </button>
+        <span class="vc-time" id="vcCur">0:00</span>
+        <div class="vseek-wrap">
+          <div class="vseek-track" aria-hidden="true">
+            <div class="vseek-buffered" id="vBuffered"></div>
+            <div class="vseek-played" id="vPlayed"></div>
+          </div>
+          <input type="range" class="vseek" id="vSeek" min="0" max="1000" step="1" value="0" aria-label="تقديم الفيديو">
+        </div>
+        <span class="vc-time" id="vcDur">0:00</span>
+        <button type="button" class="vc-btn" id="vcMute" aria-label="كتم الصوت">
+          <svg class="icon-vol" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.4 5.6a9 9 0 0 1 0 12.8"/></svg>
+          <svg class="icon-muted" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z" fill="currentColor" stroke="none"/><path d="m16 9.5 5 5M21 9.5l-5 5"/></svg>
+        </button>
+        <button type="button" class="vc-btn" id="vcFull" aria-label="ملء الشاشة">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="vbar vbar-bottom">
+      <button type="button" class="vbtn prev" id="vprev">
+        <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg>
+        <span class="vbtn-label">السابق</span>
+      </button>
+      <button type="button" class="vbtn close" id="vclose" aria-label="قفل الفيديو">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+        <span class="vbtn-label">إغلاق</span>
+      </button>
+      <button type="button" class="vbtn next" id="vnext">
+        <span class="vbtn-label">التالي</span>
+        <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="toastText">اتنسخ الرقم ✓</span></div>
+
+<script>
+(function(){
+  var LANG = 'en';
+  // Mobile nav
+  var burger = document.getElementById('burger');
+  var links = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  links.addEventListener('click', function(e){
+    if (e.target.tagName === 'A') {
+      links.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  // Series search
+  var input = document.getElementById('seriesSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.series'));
+  var noResults = document.getElementById('noResults');
+  var countNote = document.getElementById('countNote');
+  function normalize(s){
+    return (s || '').toLowerCase()
+      .replace(/[ً-ٰٟ]/g,'')
+      .replace(/إ|أ|آ/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي')
+      .trim();
+  }
+  input.addEventListener('input', function(){
+    var q = normalize(input.value);
+    var visible = 0;
+    cards.forEach(function(card){
+      var hay = normalize(card.getAttribute('data-search') + ' ' + card.textContent);
+      var show = !q || hay.indexOf(q) !== -1;
+      card.hidden = !show;
+      if (show) visible++;
+    });
+    noResults.classList.toggle('show', visible === 0);
+    countNote.textContent = LANG === 'en'
+      ? (q ? ('Showing ' + visible + ' of 6 series') : '6 series — 48 videos available now')
+      : (q ? ('ظاهر ' + visible + ' من 6 سلاسل') : '6 سلاسل — 48 فيديو متاح الآن');
+  });
+
+  // Custom video player: streams the MP4 straight from GitHub Pages
+  // (ibrahimhefzi.github.io/{ar|en}/{series}/{lesson}.mp4), so no third-party
+  // player UI covers the video — only our own slim black/yellow controls,
+  // which auto-hide.
+  var vmodal = document.getElementById('vmodal');
+  var vstage = document.getElementById('vstage');
+  var vplayer = document.getElementById('vplayer');
+  var vTitle = document.getElementById('vmodalTitle');
+  var vSeries = document.getElementById('vmodalSeries');
+  var vPrev = document.getElementById('vprev');
+  var vNext = document.getElementById('vnext');
+  var vClose = document.getElementById('vclose');
+  var vBig = document.getElementById('vbig');
+  var vSpin = document.getElementById('vspin');
+  var vError = document.getElementById('verror');
+  var vErrorLink = document.getElementById('verrorLink');
+  var vcPlay = document.getElementById('vcPlay');
+  var vcMute = document.getElementById('vcMute');
+  var vcFull = document.getElementById('vcFull');
+  var vcCur = document.getElementById('vcCur');
+  var vcDur = document.getElementById('vcDur');
+  var vSeek = document.getElementById('vSeek');
+  var vPlayed = document.getElementById('vPlayed');
+  var vBuffered = document.getElementById('vBuffered');
+  var allRows = Array.prototype.slice.call(document.querySelectorAll('.vrow[data-embed]'));
+  var currentIdx = -1;
+  var lastFocus = null;
+  var hideTimer = null;
+  var scrubbing = false;
+  var resumeAt = 0;
+  var videoCounted = false;
+  var SERIES_SLUGS = ['iosh','electrical','classic','fiber','solar','panels'];
+  var LESSON_SLUGS = ['00-intro','01-lesson1','02-lesson2','03-lesson3','04-lesson4','05-lesson5','06-lesson6','07-closing'];
+  // GoatCounter: one event per video open, on first actual play, so the
+  // dashboard shows which series/lessons visitors watch most.
+  function countVideoPlay(){
+    if (videoCounted || currentIdx < 0) return;
+    videoCounted = true;
+    var path = 'video-' + LANG + '-' + SERIES_SLUGS[Math.floor(currentIdx / 8)] + '-' + LESSON_SLUGS[currentIdx % 8];
+    var title = allRows[currentIdx].getAttribute('data-title') || path;
+    var attempts = 0;
+    (function send(){
+      if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+        try { window.goatcounter.count({path: path, title: title, event: true}); } catch (err) {}
+      } else if (++attempts <= 20) {
+        setTimeout(send, 250);
+      }
+    })();
+  }
+
+  function fmtTime(s){
+    if (!isFinite(s) || s < 0) s = 0;
+    s = Math.floor(s);
+    return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2);
+  }
+  function playLabel(){
+    var playing = !vplayer.paused && !vplayer.ended;
+    var label = LANG === 'en' ? (playing ? 'Pause' : 'Play') : (playing ? 'إيقاف مؤقت' : 'تشغيل');
+    vBig.setAttribute('aria-label', label);
+    vcPlay.setAttribute('aria-label', label);
+  }
+  function showControls(){
+    vstage.classList.remove('controls-hidden');
+    clearTimeout(hideTimer);
+    if (!vplayer.paused && !vplayer.ended) {
+      hideTimer = setTimeout(function(){
+        if (!vplayer.paused && !vplayer.ended && !scrubbing) {
+          vstage.classList.add('controls-hidden');
+        }
+      }, 2500);
+    }
+  }
+  function syncPlayerUI(){
+    vstage.classList.toggle('is-playing', !vplayer.paused && !vplayer.ended);
+    vstage.classList.toggle('is-muted', vplayer.muted || vplayer.volume === 0);
+    playLabel();
+    var dur = vplayer.duration;
+    vcDur.textContent = fmtTime(dur);
+    if (!scrubbing) {
+      vcCur.textContent = fmtTime(vplayer.currentTime);
+      var pct = (isFinite(dur) && dur > 0) ? (vplayer.currentTime / dur) * 100 : 0;
+      vSeek.value = Math.round(pct * 10);
+      vPlayed.style.width = pct + '%';
+    }
+    try {
+      var buf = vplayer.buffered;
+      var end = buf.length ? buf.end(buf.length - 1) : 0;
+      vBuffered.style.width = (isFinite(dur) && dur > 0) ? Math.min(100, (end / dur) * 100) + '%' : '0%';
+    } catch (err) {}
+  }
+  function togglePlay(){
+    if (vplayer.paused || vplayer.ended) {
+      var p = vplayer.play();
+      if (p && p.catch) p.catch(function(){});
+    } else {
+      vplayer.pause();
+    }
+    showControls();
+  }
+  function tryPlay(){
+    var p = vplayer.play();
+    if (p && p.catch) p.catch(function(){ showControls(); syncPlayerUI(); });
+  }
+
+  function openVideo(idx, preserveTime){
+    resumeAt = (preserveTime && idx === currentIdx) ? vplayer.currentTime : 0;
+    currentIdx = idx;
+    var btn = allRows[idx];
+    vSeries.textContent = btn.getAttribute('data-series');
+    vTitle.textContent = btn.getAttribute('data-title');
+    vplayer.setAttribute('aria-label', btn.getAttribute('data-title'));
+    vPrev.disabled = idx <= 0;
+    vNext.disabled = idx >= allRows.length - 1;
+    if (!vmodal.classList.contains('open')) {
+      lastFocus = document.activeElement;
+      vmodal.hidden = false;
+      requestAnimationFrame(function(){ vmodal.classList.add('open'); });
+      document.body.classList.add('modal-open');
+      vClose.focus();
+    }
+    var src = btn.getAttribute('data-embed');
+    if (!preserveTime) videoCounted = false;
+    vError.hidden = true;
+    vstage.classList.remove('has-error');
+    vSpin.hidden = false;
+    vSeek.value = 0;
+    vPlayed.style.width = '0%';
+    vBuffered.style.width = '0%';
+    vcCur.textContent = '0:00';
+    vcDur.textContent = '0:00';
+    if (src) {
+      vErrorLink.href = src;
+      vplayer.src = src;
+    } else {
+      vErrorLink.href = '#';
+      vplayer.removeAttribute('src');
+      vSpin.hidden = true;
+      vError.hidden = false;
+      vstage.classList.add('has-error');
+    }
+    showControls();
+    syncPlayerUI();
+    if (src) tryPlay();
+  }
+  function closeVideo(){
+    clearTimeout(hideTimer);
+    vplayer.pause();
+    vplayer.removeAttribute('src');
+    try { vplayer.load(); } catch (err) {}
+    vSpin.hidden = true;
+    vError.hidden = true;
+    vstage.classList.remove('controls-hidden', 'is-playing', 'has-error');
+    vmodal.classList.remove('open');
+    vmodal.hidden = true;
+    document.body.classList.remove('modal-open');
+    currentIdx = -1;
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  allRows.forEach(function(btn, idx){
+    btn.addEventListener('click', function(){ openVideo(idx); });
+  });
+  vPrev.addEventListener('click', function(){
+    if (currentIdx > 0) openVideo(currentIdx - 1);
+  });
+  vNext.addEventListener('click', function(){
+    if (currentIdx < allRows.length - 1) openVideo(currentIdx + 1);
+  });
+  vClose.addEventListener('click', closeVideo);
+  vmodal.addEventListener('click', function(e){
+    if (e.target === vmodal) closeVideo();
+  });
+
+  // Player controls
+  vBig.addEventListener('click', function(e){ e.stopPropagation(); togglePlay(); });
+  vcPlay.addEventListener('click', togglePlay);
+  vplayer.addEventListener('click', function(){
+    // Tap on the video: bring the controls back if hidden,
+    // otherwise toggle play/pause.
+    if (vstage.classList.contains('controls-hidden')) showControls();
+    else togglePlay();
+  });
+  vstage.addEventListener('mousemove', function(){
+    if (!vplayer.paused) showControls();
+  });
+  vstage.addEventListener('mouseenter', function(){ showControls(); });
+  document.getElementById('vcontrols').addEventListener('click', function(e){
+    e.stopPropagation();
+    showControls();
+  });
+  vcMute.addEventListener('click', function(){
+    vplayer.muted = !vplayer.muted;
+    syncPlayerUI();
+    showControls();
+  });
+  vcFull.addEventListener('click', function(){
+    showControls();
+    if (document.fullscreenElement) {
+      if (document.exitFullscreen) document.exitFullscreen();
+    } else if (vstage.requestFullscreen) {
+      var p = vstage.requestFullscreen();
+      if (p && p.catch) p.catch(function(){});
+    } else if (vplayer.webkitEnterFullscreen) {
+      vplayer.webkitEnterFullscreen();
+    }
+  });
+  vSeek.addEventListener('pointerdown', function(){ scrubbing = true; showControls(); });
+  vSeek.addEventListener('input', function(){
+    scrubbing = true;
+    var dur = vplayer.duration;
+    if (isFinite(dur) && dur > 0) {
+      var t = (Number(vSeek.value) / 1000) * dur;
+      vcCur.textContent = fmtTime(t);
+      vPlayed.style.width = (Number(vSeek.value) / 10) + '%';
+    }
+    showControls();
+  });
+  vSeek.addEventListener('change', function(){
+    var dur = vplayer.duration;
+    if (isFinite(dur) && dur > 0) {
+      vplayer.currentTime = (Number(vSeek.value) / 1000) * dur;
+    }
+    scrubbing = false;
+    syncPlayerUI();
+    showControls();
+  });
+  ['play', 'pause', 'ended', 'timeupdate', 'durationchange', 'loadedmetadata', 'progress', 'volumechange', 'seeked'].forEach(function(ev){
+    vplayer.addEventListener(ev, function(){
+      syncPlayerUI();
+      if (ev === 'play' || ev === 'pause' || ev === 'ended') showControls();
+    });
+  });
+  vplayer.addEventListener('loadedmetadata', function(){
+    vSpin.hidden = true;
+    if (resumeAt > 0 && resumeAt < vplayer.duration) {
+      vplayer.currentTime = resumeAt;
+    }
+    resumeAt = 0;
+    syncPlayerUI();
+  });
+  vplayer.addEventListener('waiting', function(){ vSpin.hidden = false; });
+  vplayer.addEventListener('playing', function(){ vSpin.hidden = true; countVideoPlay(); });
+  vplayer.addEventListener('canplay', function(){ vSpin.hidden = true; });
+  vplayer.addEventListener('error', function(){
+    if (currentIdx < 0 || !vmodal.classList.contains('open')) return;
+    if (!vplayer.getAttribute('src')) return;
+    vSpin.hidden = true;
+    vError.hidden = false;
+    vstage.classList.add('has-error');
+    showControls();
+    syncPlayerUI();
+  }, true);
+
+  document.addEventListener('keydown', function(e){
+    if (!vmodal.classList.contains('open')) return;
+    if (e.key === 'Escape') { closeVideo(); return; }
+    var tag = e.target && e.target.tagName;
+    if (tag === 'INPUT' && e.target !== vSeek) return;
+    if (e.key === ' ' || e.key === 'Spacebar') {
+      e.preventDefault();
+      togglePlay();
+    } else if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      e.preventDefault();
+      var delta = e.key === 'ArrowRight' ? 5 : -5;
+      var dur = vplayer.duration;
+      var t = vplayer.currentTime + delta;
+      if (isFinite(dur) && dur > 0) t = Math.min(dur, Math.max(0, t));
+      else t = Math.max(0, t);
+      vplayer.currentTime = t;
+      syncPlayerUI();
+      showControls();
+    }
+  });
+
+  // Copy phone numbers
+  var toast = document.getElementById('toast');
+  var toastText = document.getElementById('toastText');
+  var toastTimer = null;
+  function showToast(msg){
+    toastText.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.getAttribute('data-copy');
+      function done(){ showToast((LANG === 'en' ? 'Number copied: ' : 'اتنسخ الرقم: ') + num); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(num).then(done, function(){ showToast(num); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = num; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch(e){ showToast(num); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // Visitor counter in the footer (GoatCounter total). Hidden if the
+  // counter endpoint is blocked or not enabled in GoatCounter settings.
+  (function loadVisitorCount(){
+    var box = document.getElementById('visitorCounter');
+    var num = document.getElementById('visitorCount');
+    if (!box || !num || !window.fetch) return;
+    fetch('https://ibrahimhefzi.goatcounter.com/counter/TOTAL.json')
+      .then(function(r){ if (!r.ok) throw new Error('counter'); return r.json(); })
+      .then(function(d){
+        var v = d && (d.count != null ? d.count : d.count_unique);
+        if (v == null || v === '') return;
+        num.textContent = String(v);
+        box.hidden = false;
+      })
+      .catch(function(){ box.hidden = true; });
+  })();
+
+  // ===== Bilingual AR / EN =====
+  var SERIES_EN = ['IOSH Safety','Practical Electrical','Classic Control','Fiber Optics','Solar Energy','Distribution Panels'];
+  var LESSONS_EN = [
+    'IOSH Introduction','Lesson 1: Hazard and Risk','Lesson 2: Risk Assessment','Lesson 3: Hierarchy of Control','Lesson 4: Accidents and Near Misses','Lesson 5: Measuring Safety Performance','Lesson 6: Supervisor Responsibilities and Safety Culture','IOSH Closing',
+    'Practical Electrical Introduction','Lesson 1: Isolation and Lockout','Lesson 2: Breakers and Cables','Lesson 3: Panels and Dressing','Lesson 4: Measuring Current and Load Distribution','Lesson 5: Fault Tracing','Lesson 6: Common Mistakes','Practical Electrical Closing',
+    'Classic Control Introduction','Lesson 1: Start Circuit and Latching','Lesson 2: Direction Reversal and Interlocking','Lesson 3: Star-Delta','Lesson 4: Overload and Phase Failure','Lesson 5: Timers and Float Switches','Lesson 6: Soft Starters and Inverters (VFD)','Classic Control Closing',
+    'Fiber Optics Introduction','Lesson 1: What Is Fiber?','Lesson 2: Single-Mode and Multi-Mode','Lesson 3: Connectors and Patch Cords','Lesson 4: Splicing','Lesson 5: Measurement and Signal Testing','Lesson 6: Common Faults','Fiber Optics Closing',
+    'Solar Energy Introduction','Lesson 1: What Is Solar Energy?','Lesson 2: System Components','Lesson 3: Load Calculation','Lesson 4: Inverters and Charge Controllers','Lesson 5: Installation and Wiring','Lesson 6: Common Faults','Solar Energy Closing',
+    'Distribution Panels Introduction','Lesson 1: What Is a Distribution Panel?','Lesson 2: Panel Components','Lesson 3: Breakers and Protection','Lesson 4: Busbars and Earthing','Lesson 5: Assembly and Dressing','Lesson 6: Testing and Faults','Distribution Panels Closing'
+  ];
+  var EN_DUR = ['0:41','0:46','1:00','1:04','0:56','0:56','1:00','0:44','0:37','0:53','0:49','0:48','0:45','0:50','0:50','0:34','0:34','0:56','0:51','0:49','0:51','0:46','0:44','0:30','0:33','0:44','0:46','0:49','0:42','0:43','0:48','0:27','0:34','0:44','0:42','0:53','0:46','0:53','0:52','0:31','0:31','0:53','0:48','0:52','0:43','0:46','0:48','0:30'];
+  var SEARCH_EN = [
+    'iosh safety hazard risk assessment hierarchy of control accidents near miss performance supervisor culture',
+    'practical electrical isolation lockout breaker cable panel dressing current load distribution fault tracing common mistakes',
+    'classic control latch latching interlock star delta overload phase failure timer float switch sensor soft starter inverter vfd motor',
+    'fiber optics single mode multi mode connector patch cord splicing measurement signal testing faults',
+    'solar energy components load calculation inverter charge controller installation wiring faults panels batteries',
+    'distribution panels types components breakers protection busbar earthing assembly dressing testing faults'
+  ];
+  cards.forEach(function(card, i){
+    card.setAttribute('data-search', (card.getAttribute('data-search') || '') + ' ' + SEARCH_EN[i]);
+  });
+
+  function q(s){ return document.querySelector(s); }
+  function qa(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); }
+  var entries = [];
+  function E(el, en){ if (el) entries.push({el: el, ar: el.innerHTML, en: en}); }
+  function ET(el, en){
+    if (!el) return;
+    var nodes = [];
+    (function walk(n){
+      for (var i = 0; i < n.childNodes.length; i++){
+        var c = n.childNodes[i];
+        if (c.nodeType === 3 && c.nodeValue.trim()) nodes.push(c);
+        else if (c.nodeType === 1) walk(c);
+      }
+    })(el);
+    entries.push({nodes: nodes, ar: nodes.map(function(n){ return n.nodeValue; }), en: en});
+  }
+
+  // Header + hero
+  ET(q('.brand > span:last-child'), ['Ibrahim Hefzi', 'LV Electrical • Light Current • Fiber']);
+  ['About','Expertise & Services','Learning Series','Contact'].forEach(function(t, i){ E(qa('.nav-links a')[i], t); });
+  ET(q('.nav-cta'), ['WhatsApp']);
+  ET(q('.eyebrow'), [' 20+ years of experience — Kuwait & Egypt']);
+  ET(q('.hero h1'), ['Ibrahim ', 'Hefzi']);
+  ET(q('.hero .role'), ['LV Electrical Supervisor ', '220/380V', ' | Light Current | Fiber Optics & CCTV']);
+  E(q('.hero p.lead'), 'Hands-on electrical work from the heart of the site, explained simply without overcomplication. Here you will find my experience and services, plus learning series on safety, electrical work, classic control, fiber optics, solar energy, and distribution panels.');
+  ET(q('.btn-amber'), ['Watch the learning series']);
+  E(q('.btn-ghost'), 'Contact me');
+  ['Years of hands-on experience','Low voltage (LV)','Learning series','Video lessons available now'].forEach(function(t, i){ E(qa('.stat .lbl')[i], t); });
+  E(q('.panel-head .t'), 'Distribution Board');
+  E(q('.panel-head .live'), 'ON');
+  ['Voltage','Field','Current job'].forEach(function(t, i){ E(qa('.prow .k')[i], t); });
+  ['220 / 380 V','LV • Light Current • Fiber • CCTV','MEPCO — Kuwait'].forEach(function(t, i){ E(qa('.prow .v')[i], t); });
+  E(q('.panel-quote'), '“Work right, and go home safe”');
+
+  // Section heads
+  ['About','Expertise & Services','Learning Series','Contact'].forEach(function(t, i){ E(qa('.sec-head .tag')[i], t); });
+  ['Real site experience, not just textbook talk','What do I work on?','6 Learning Series','Questions about a job or a lesson?'].forEach(function(t, i){ E(qa('.sec-head h2')[i], t); });
+  E(qa('.sec-head p')[0], 'Six connected fields, all from day-to-day site work — installation, supervision, and fault tracing.');
+  E(qa('.sec-head p')[1], 'Each series has 8 short videos in English: an intro, 6 lessons, and a closing — from the basics to the faults you meet at work. Switch the page to Arabic and the same lessons play in Egyptian Arabic. All 48 videos are available now — tap any lesson to watch it right here. Or search for a lesson by name:');
+  E(qa('.sec-head p')[2], 'Message me on WhatsApp or call — in Kuwait or Egypt.');
+
+  // About
+  var aboutP = qa('.about-text p');
+  E(aboutP[0], 'I am <strong>Ibrahim Hefzi</strong>, an LV electrical supervisor (<strong>220/380V</strong>) with over <strong>20 years</strong> of hands-on experience in <strong>Kuwait and Egypt</strong>, currently working at <strong>MEPCO in Kuwait</strong>.');
+  E(aboutP[1], 'My core field is low-voltage electrical and light-current systems, along with fiber optics and CCTV, and I have data-centre experience. Over the years I have learned that doing the job right starts with safety, and continues with understanding every wire, breaker, and load before connecting anything.');
+  E(aboutP[2], 'That is why I made short learning series in English and Egyptian Arabic — each with 6 focused lessons covering what you actually face on site, from isolation and lockout and fault tracing to star-delta, splicing, and distribution panels.');
+  ['Title','Current job','Experience','Fields'].forEach(function(t, i){ E(qa('.fact .k')[i], t); });
+  ['LV Electrical Supervisor, 220/380V','MEPCO — Kuwait','20+ years — Kuwait & Egypt','LV Electrical • Light Current • Fiber Optics • CCTV • Data Centres'].forEach(function(t, i){ E(qa('.fact .v')[i], t); });
+
+  // Services
+  var svcH = ['LV Electrical','Light Current','Fiber Optics','CCTV Systems','Distribution Panels','Solar Energy'];
+  var svcP = [
+    'Installation and supervision of 220/380V work: wiring, breakers and cables, load distribution, measurement, and safe fault tracing.',
+    'Light-current systems: installation, connection, and commissioning, from cabling to testing and handover.',
+    'Installing, splicing, measuring, and testing fiber-optic cables — single-mode and multi-mode — and diagnosing signal faults.',
+    'Installing, wiring, and configuring CCTV cameras and recording systems, with proper coverage from the first time.',
+    'Assembling, dressing, and testing distribution panels: breakers, protection, busbars, earthing, and panel fault tracing.',
+    'Load calculations, inverter and charge-controller selection, installation, wiring, and maintenance of solar systems.'
+  ];
+  svcH.forEach(function(t, i){ E(qa('.svc h3')[i], t); E(qa('.svc p')[i], svcP[i]); });
+
+  // Series heads + closings
+  var seriesSub = ['Safety basics on site','Everyday electrical work on site','Motor control circuits','Optical fiber from scratch','A complete solar system, step by step','From assembly to testing'];
+  var seriesClosing = ['Safety is not paperwork — safety is life','Work right, and go home safe','Control the motor right, and go home safe','Connect the signal right, first time','Generate our electricity from the sun, the right way','Distribute electricity safely and correctly'];
+  SERIES_EN.forEach(function(t, i){
+    E(qa('.series-top h3')[i], t);
+    E(qa('.series-top .sub')[i], seriesSub[i]);
+    ET(qa('.closing')[i], [' ' + seriesClosing[i]]);
+  });
+  qa('.live-badge').forEach(function(el){ E(el, 'English videos available now'); });
+  E(noResults, 'No series or lesson with that name — try another word like “star” or “fiber”.');
+
+  // Quote strip
+  ET(q('.strip .q'), ['Safety is not paperwork… ', 'safety is life']);
+  E(q('.strip p:not(.q)'), 'Before any job: isolate, lock out, verify there is no voltage, then start work. The job will get done — what matters is going home safe.');
+
+  // Contact + footer + player + toast
+  E(qa('.contact-card h3')[0], '🇰🇼 Kuwait');
+  E(qa('.contact-card h3')[1], '🇪🇬 Egypt');
+  ['WhatsApp and phone','WhatsApp and phone — two numbers','My professional profile — my experience and work in detail'].forEach(function(t, i){ E(qa('.contact-card .hint')[i], t); });
+  E(q('.linkedin-btn'), 'Open my LinkedIn profile');
+  ['Ibrahim Hefzi','LV Electrical Supervisor, 220/380V — Kuwait & Egypt','“Work right, and go home safe”'].forEach(function(t, i){ E(qa('footer p')[i], t); });
+  E(q('#vprev .vbtn-label'), 'Previous');
+  E(q('#vclose .vbtn-label'), 'Close');
+  E(q('#vnext .vbtn-label'), 'Next');
+  E(q('#verrorText'), 'This video did not play here. Open it directly:');
+  E(q('#verrorLinkText'), 'Open the video directly');
+  E(toastText, 'Number copied ✓');
+
+  // Aria labels (lesson rows handled separately below)
+  var ARIA_EN = [
+    ['واتساب الكويت','WhatsApp Kuwait'],['اتصال بالكويت','Call Kuwait'],['نسخ رقم الكويت','Copy Kuwait number'],
+    ['واتساب مصر','WhatsApp Egypt'],['اتصال بمصر','Call Egypt'],
+    ['نسخ رقم مصر الأول','Copy first Egypt number'],['نسخ رقم مصر الثاني','Copy second Egypt number'],
+    ['إبراهيم حفظي — الرئيسية','Ibrahim Hefzi — Home'],['فتح القائمة','Open menu'],
+    ['أقسام الموقع','Site sections'],['البحث في السلاسل والدروس','Search series and lessons'],
+    ['قفل الفيديو','Close video'],['تشغيل','Play'],['إيقاف مؤقت','Pause'],
+    ['كتم الصوت','Mute'],['ملء الشاشة','Fullscreen'],['تقديم الفيديو','Seek'],
+    ['مشغّل فيديو الدرس','Lesson video player']
+  ];
+  var ariaEls = qa('[aria-label]').filter(function(el){ return !el.classList.contains('vrow'); })
+    .map(function(el){
+      var ar = el.getAttribute('aria-label'), en = ar;
+      ARIA_EN.forEach(function(pair){ en = en.split(pair[0]).join(pair[1]); });
+      return {el: el, ar: ar, en: en};
+    });
+
+  // Lesson rows
+  var lessonData = allRows.map(function(btn, idx){
+    var pos = idx % 8;
+    var kindEl = btn.querySelector('.vkind');
+    var durMatch = kindEl.textContent.match(/\d+:\d+/);
+    var dur = durMatch ? durMatch[0] : '';
+    var kindEn = (pos === 0 ? 'Series introduction' : pos === 7 ? 'Series closing' : 'Lesson ' + pos + ' of 6')
+      + ' • Video ' + (pos + 1) + ' of 8 • Duration ' + EN_DUR[idx];
+    return {
+      btn: btn,
+      titleEl: btn.querySelector('.vtitle'),
+      kindEl: kindEl,
+      arTitle: btn.getAttribute('data-title'),
+      arSeries: btn.getAttribute('data-series'),
+      arKind: kindEl.innerHTML,
+      arAria: btn.getAttribute('aria-label'),
+      durEl: btn.querySelector('.dur'),
+      arDur: dur,
+      enDur: EN_DUR[idx],
+      arEmbed: btn.getAttribute('data-embed'),
+      enEmbed: btn.getAttribute('data-embed-en'),
+      enTitle: LESSONS_EN[idx],
+      enSeries: SERIES_EN[Math.floor(idx / 8)],
+      enKind: kindEn
+    };
+  });
+
+  var metaDesc = document.querySelector('meta[name="description"]');
+  var arTitleTag = 'إبراهيم حفظي — كهرباء LV وسلاسل تعليمية';
+  var arDesc = 'إبراهيم حفظي — مشرف كهرباء جهد منخفض LV 220/380 فولت، تيار خفيف، فايبر أوبتك وكاميرات مراقبة. سلاسل تعليمية عملية في الكهرباء والسلامة.';
+  var arPlaceholder = 'دوّر: ستار دلتا، سبلايسنج، تقييم مخاطر…';
+
+  function applyLang(lang){
+    LANG = lang;
+    var en = lang === 'en';
+    document.documentElement.lang = en ? 'en' : 'ar';
+    document.documentElement.dir = en ? 'ltr' : 'rtl';
+    document.title = en ? 'Ibrahim Hefzi — LV Electrical & Learning Series' : arTitleTag;
+    if (metaDesc) metaDesc.setAttribute('content', en
+      ? 'Ibrahim Hefzi — LV electrical supervisor (220/380V), light current, fiber optics and CCTV. Practical learning series on electrical work and safety.'
+      : arDesc);
+    entries.forEach(function(e){
+      if (e.nodes) e.nodes.forEach(function(n, i){ n.nodeValue = en ? e.en[i] : e.ar[i]; });
+      else e.el.innerHTML = en ? e.en : e.ar;
+    });
+    ariaEls.forEach(function(a){ a.el.setAttribute('aria-label', en ? a.en : a.ar); });
+    lessonData.forEach(function(d){
+      d.titleEl.textContent = en ? d.enTitle : d.arTitle;
+      d.kindEl.innerHTML = en ? d.enKind : d.arKind;
+      d.btn.setAttribute('data-title', en ? d.enTitle : d.arTitle);
+      d.btn.setAttribute('data-series', en ? d.enSeries : d.arSeries);
+      d.btn.setAttribute('aria-label', en ? 'Play video: ' + d.enTitle : d.arAria);
+      d.btn.setAttribute('data-embed', en ? d.enEmbed : d.arEmbed);
+      if (d.durEl) d.durEl.textContent = en ? d.enDur : d.arDur;
+    });
+    input.setAttribute('placeholder', en ? 'Search: star-delta, splicing, risk assessment…' : arPlaceholder);
+    if (currentIdx < 0) vplayer.setAttribute('aria-label', en ? 'Lesson video player' : 'مشغّل فيديو الدرس');
+    playLabel();
+    var vLabel = document.getElementById('visitorLabel');
+    if (vLabel) vLabel.textContent = en ? 'Site visitors:' : 'زوار الموقع:';
+    qa('.lang-toggle button').forEach(function(b){
+      var active = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    if (currentIdx >= 0 && vmodal.classList.contains('open')) openVideo(currentIdx, true);
+    try { localStorage.setItem('ibrahim-lang', lang); } catch (err) {}
+    input.dispatchEvent(new Event('input'));
+  }
+  qa('.lang-toggle button').forEach(function(b){
+    b.addEventListener('click', function(){ applyLang(b.getAttribute('data-lang')); });
+  });
+  var savedLang = null;
+  try { savedLang = localStorage.getItem('ibrahim-lang'); } catch (err) {}
+  applyLang(savedLang === 'ar' ? 'ar' : 'en');
+})();
+</script>
 </body>
 </html>
