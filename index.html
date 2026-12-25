@@ -60,6 +60,10 @@
     padding:10px 14px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center;
   }
   .nav-links a:hover{background:var(--yellow-soft);color:var(--yellow)}
+  @media(max-width:1120px) and (min-width:821px){
+    .nav-links a{padding:10px 8px;font-size:.9rem}
+    .nav-in{gap:10px}
+  }
   .nav-cta{
     text-decoration:none;font-weight:800;font-size:.92rem;white-space:nowrap;
     background:var(--green);color:#06280f;padding:10px 18px;border-radius:8px;min-height:44px;
@@ -466,6 +470,115 @@
   body.modal-open{overflow:hidden}
   @media (prefers-reduced-motion: reduce){.vrow{transition:none}}
 
+  /* Certificates & experience */
+  .certs{
+    background:
+      radial-gradient(760px 380px at 85% -10%, rgba(255,212,0,.08), transparent 60%),
+      var(--bg2);
+    border-block:1px solid var(--line);
+  }
+  .cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  @media(max-width:700px){.cert-grid{grid-template-columns:1fr}}
+  .cert-card{
+    position:relative;background:var(--card);border:1px solid #2a2a2a;border-radius:16px;
+    overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+    transition:border-color .18s ease,transform .18s ease;
+  }
+  .cert-card:hover{border-color:rgba(255,212,0,.75);transform:translateY(-3px)}
+  .cert-open{
+    position:relative;display:block;width:100%;padding:0;border:0;background:#101010;
+    aspect-ratio:16/10;overflow:hidden;text-align:start;
+  }
+  .cert-open img{
+    width:100%;height:100%;display:block;object-fit:cover;object-position:top center;
+    transition:transform .35s ease;
+  }
+  .cert-card:hover .cert-open img{transform:scale(1.03)}
+  .cert-open::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.55));
+  }
+  .cert-badge{
+    position:absolute;top:14px;inset-inline-start:14px;z-index:2;
+    background:var(--yellow);color:#0a0a0a;font-family:"Cairo",sans-serif;font-weight:800;
+    font-size:.8rem;padding:3px 12px;border-radius:5px;box-shadow:0 6px 18px rgba(0,0,0,.45);
+  }
+  .cert-view{
+    position:absolute;bottom:14px;inset-inline-end:14px;z-index:2;
+    display:inline-flex;align-items:center;gap:7px;
+    background:rgba(10,10,10,.82);color:var(--yellow);border:1px solid rgba(255,212,0,.65);
+    font-family:"Cairo",sans-serif;font-weight:800;font-size:.84rem;
+    padding:6px 14px;border-radius:999px;backdrop-filter:blur(6px);
+  }
+  .cert-body{position:relative;padding:20px 22px 22px;flex:1}
+  .cert-year{
+    position:absolute;inset-inline-end:16px;top:6px;font-family:"Cairo",sans-serif;font-weight:900;
+    font-size:2.6rem;line-height:1;color:rgba(255,212,0,.14);direction:ltr;pointer-events:none;
+  }
+  .cert-body h3{margin:0 0 5px;font-size:1.22rem;font-weight:900;color:#fff;line-height:1.45;max-width:88%}
+  .cert-org{margin:0;color:var(--yellow);font-weight:800;font-size:1rem}
+  .cert-meta{display:grid;gap:7px;margin-top:15px;padding-top:15px;border-top:1px dashed var(--line)}
+  .cert-meta .row{display:flex;align-items:center;gap:10px;color:var(--muted);font-weight:600;font-size:.95rem}
+  .cert-meta svg{flex:none;color:var(--yellow)}
+  .cert-meta .dates{direction:ltr;unicode-bidi:embed;font-variant-numeric:tabular-nums}
+  [dir="rtl"] .cert-meta .dates{text-align:right}
+
+  /* Certificate lightbox */
+  .clight{
+    position:fixed;inset:0;z-index:110;display:none;
+    background:rgba(0,0,0,.96);backdrop-filter:blur(6px);
+    align-items:center;justify-content:center;
+    padding:14px 14px calc(14px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  }
+  .clight.open{display:flex}
+  .clight-box{
+    width:min(980px,100%);max-height:100%;display:flex;flex-direction:column;gap:10px;
+  }
+  .clight-bar{
+    display:flex;align-items:center;gap:12px;
+    background:rgba(16,16,16,.92);border:1px solid rgba(255,212,0,.55);
+    border-radius:14px;padding:9px 10px 9px 18px;
+  }
+  [dir="rtl"] .clight-bar{padding:9px 18px 9px 10px}
+  .clight-cap{flex:1;min-width:0}
+  .clight-cap .t{
+    font-family:"Cairo",sans-serif;font-weight:900;color:#fff;line-height:1.4;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .clight-cap .s{
+    color:var(--yellow);font-weight:700;font-size:.86rem;line-height:1.4;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .clight-btn{
+    flex:none;min-height:46px;border-radius:11px;padding:6px 16px;
+    font-family:"Cairo",sans-serif;font-weight:800;font-size:.92rem;
+    border:1px solid rgba(255,255,255,.24);background:#1d1d1d;color:#fff;
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  }
+  .clight-btn:hover{border-color:var(--yellow);color:var(--yellow)}
+  .clight-btn.close{border-color:rgba(255,212,0,.65);color:var(--yellow);background:rgba(255,212,0,.07)}
+  [dir="rtl"] .clight-btn .chev{transform:scaleX(-1)}
+  .clight-stage{
+    position:relative;border:2px solid var(--yellow);border-radius:14px;overflow:hidden;
+    background:#101010;box-shadow:0 24px 60px rgba(0,0,0,.6);
+    display:grid;place-items:center;min-height:0;
+  }
+  .clight-stage img{
+    display:block;max-width:100%;max-height:calc(100dvh - 170px - max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+    width:auto;height:auto;object-fit:contain;background:#fff;
+  }
+  .clight-nav{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:560px){
+    .clight-cap .t{font-size:.95rem}
+    .clight-btn{padding-inline:10px}
+    .cert-body h3{max-width:100%}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .cert-card,.cert-open img{transition:none}
+    .cert-card:hover{transform:none}
+    .cert-card:hover .cert-open img{transform:none}
+  }
+
   /* Quote strip — full yellow industrial band */
   .strip{
     position:relative;color:#0a0a0a;text-align:center;padding:60px 0;
@@ -578,6 +691,7 @@
       <a href="#about">عني</a>
       <a href="#services">خبراتي وخدماتي</a>
       <a href="#series">السلاسل التعليمية</a>
+      <a href="#certificates">الشهادات</a>
       <a href="#contact">تواصل معايا</a>
     </nav>
     <div class="lang-toggle" role="group" aria-label="اللغة / Language">
@@ -1101,6 +1215,84 @@
     </div>
   </section>
 
+  <!-- ===== Certificates & Experience ===== -->
+  <section id="certificates" class="certs">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">الشهادات والخبرة</span>
+        <h2>شهادات خبرة وكورسات موثقة</h2>
+        <p>أربع شهادات من مشواري — من فندق ياسمينا بدهب سنة 2004 لحد كورس الإطفاء مع MEPCO في الكويت. دوس على أي شهادة عشان تشوفها بحجمها الكامل.</p>
+      </div>
+      <div class="cert-grid">
+
+        <article class="cert-card">
+          <button type="button" class="cert-open" aria-label="عرض شهادة: دورة أساسيات الإطفاء والوقاية من الحرائق">
+            <img src="https://ibrahimhefzi.github.io/certs/mepco-fire-course.jpg" alt="شهادة دورة أساسيات الإطفاء والوقاية من الحرائق من MEPCO" data-alt-en="Fire Fighting and Prevention Basics Course certificate from MEPCO" loading="lazy" decoding="async">
+            <span class="cert-badge">كورس تدريبي</span>
+            <span class="cert-view"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg><span class="cert-view-label">عرض الشهادة</span></span>
+          </button>
+          <div class="cert-body">
+            <span class="cert-year" aria-hidden="true">2025</span>
+            <h3>دورة أساسيات الإطفاء والوقاية من الحرائق</h3>
+            <p class="cert-org">MEPCO بالتعاون مع Jade Bird</p>
+            <div class="cert-meta">
+              <span class="row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="cert-dates">9 أبريل 2025</span></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="cert-card">
+          <button type="button" class="cert-open" aria-label="عرض شهادة: مشرف فني في سلطان تيليكوم">
+            <img src="https://ibrahimhefzi.github.io/certs/sultan-telecom.jpg" alt="شهادة خبرة مشرف فني من سلطان تيليكوم بالكويت" data-alt-en="Technical Supervisor experience certificate from Sultan Telecom, Kuwait" loading="lazy" decoding="async">
+            <span class="cert-badge">شهادة خبرة</span>
+            <span class="cert-view"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg><span class="cert-view-label">عرض الشهادة</span></span>
+          </button>
+          <div class="cert-body">
+            <span class="cert-year" aria-hidden="true">2017</span>
+            <h3>مشرف فني</h3>
+            <p class="cert-org">سلطان تيليكوم — الكويت</p>
+            <div class="cert-meta">
+              <span class="row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="cert-dates">من <span class="dates">01/04/2017</span> — الشهادة بتاريخ <span class="dates">01/03/2024</span></span></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="cert-card">
+          <button type="button" class="cert-open" aria-label="عرض شهادة: كهربائي في شركة كاظمة للمشاريع الهندسية">
+            <img src="https://ibrahimhefzi.github.io/certs/kazema.jpg" alt="شهادة خبرة كهربائي من شركة كاظمة للمشاريع الهندسية بالكويت" data-alt-en="Electrician experience certificate from Kazema Engineering Projects, Kuwait" loading="lazy" decoding="async">
+            <span class="cert-badge">شهادة خبرة</span>
+            <span class="cert-view"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg><span class="cert-view-label">عرض الشهادة</span></span>
+          </button>
+          <div class="cert-body">
+            <span class="cert-year" aria-hidden="true">2014</span>
+            <h3>كهربائي</h3>
+            <p class="cert-org">شركة كاظمة للمشاريع الهندسية — الكويت</p>
+            <div class="cert-meta">
+              <span class="row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="cert-dates"><span class="dates">11/06/2014 – 31/03/2017</span></span></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="cert-card">
+          <button type="button" class="cert-open" aria-label="عرض شهادة: قسم الصيانة الكهربائية في فندق ياسمينا">
+            <img src="https://ibrahimhefzi.github.io/certs/yasmina-hotel.jpg" alt="شهادة خبرة قسم الصيانة الكهربائية من فندق ياسمينا بدهب" data-alt-en="Electrical Maintenance Department experience certificate from Yasmina Hotel, Dahab" loading="lazy" decoding="async">
+            <span class="cert-badge">شهادة خبرة</span>
+            <span class="cert-view"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg><span class="cert-view-label">عرض الشهادة</span></span>
+          </button>
+          <div class="cert-body">
+            <span class="cert-year" aria-hidden="true">2004</span>
+            <h3>قسم الصيانة الكهربائية</h3>
+            <p class="cert-org">فندق ياسمينا — دهب، مصر</p>
+            <div class="cert-meta">
+              <span class="row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="cert-dates"><span class="dates">01/02/2004 – 01/09/2012</span></span></span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
   <!-- ===== Quote strip ===== -->
   <div class="strip">
     <div class="wrap">
@@ -1249,6 +1441,34 @@
       <button type="button" class="vbtn next" id="vnext">
         <span class="vbtn-label">التالي</span>
         <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="clight" id="clight" role="dialog" aria-modal="true" aria-labelledby="clightTitle" hidden>
+  <div class="clight-box">
+    <div class="clight-bar">
+      <div class="clight-cap">
+        <div class="t" id="clightTitle"></div>
+        <div class="s" id="clightSub"></div>
+      </div>
+      <button type="button" class="clight-btn close" id="clightClose" aria-label="إغلاق الشهادة">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+        <span class="clight-close-label">إغلاق</span>
+      </button>
+    </div>
+    <div class="clight-stage">
+      <img id="clightImg" alt="">
+    </div>
+    <div class="clight-nav">
+      <button type="button" class="clight-btn" id="clightPrev" aria-label="الشهادة السابقة">
+        <svg class="chev" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg>
+        <span class="clight-prev-label">السابقة</span>
+      </button>
+      <button type="button" class="clight-btn" id="clightNext" aria-label="الشهادة التالية">
+        <span class="clight-next-label">التالية</span>
+        <svg class="chev" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 5 7 7-7 7"/></svg>
       </button>
     </div>
   </div>
@@ -1601,6 +1821,58 @@
     });
   });
 
+  // Certificate lightbox
+  var certCards = Array.prototype.slice.call(document.querySelectorAll('.cert-card'));
+  var clight = document.getElementById('clight');
+  var clightImg = document.getElementById('clightImg');
+  var clightTitle = document.getElementById('clightTitle');
+  var clightSub = document.getElementById('clightSub');
+  var certIdx = -1;
+  var certReturnFocus = null;
+  function showCert(idx){
+    certIdx = (idx + certCards.length) % certCards.length;
+    var card = certCards[certIdx];
+    var img = card.querySelector('.cert-open img');
+    clightImg.src = img.src;
+    clightImg.alt = img.alt;
+    clightTitle.textContent = card.querySelector('h3').textContent;
+    clightSub.textContent = card.querySelector('.cert-org').textContent
+      + ' • ' + card.querySelector('.cert-dates').textContent.trim();
+  }
+  function openCert(idx, opener){
+    certReturnFocus = opener || null;
+    showCert(idx);
+    clight.hidden = false;
+    clight.classList.add('open');
+    document.body.classList.add('modal-open');
+    document.getElementById('clightClose').focus();
+  }
+  function closeCert(){
+    clight.classList.remove('open');
+    clight.hidden = true;
+    document.body.classList.remove('modal-open');
+    clightImg.removeAttribute('src');
+    certIdx = -1;
+    if (certReturnFocus) certReturnFocus.focus();
+  }
+  certCards.forEach(function(card, i){
+    card.querySelector('.cert-open').addEventListener('click', function(){
+      openCert(i, this);
+    });
+  });
+  document.getElementById('clightClose').addEventListener('click', closeCert);
+  document.getElementById('clightPrev').addEventListener('click', function(){ showCert(certIdx - 1); });
+  document.getElementById('clightNext').addEventListener('click', function(){ showCert(certIdx + 1); });
+  clight.addEventListener('click', function(e){
+    if (e.target === clight) closeCert();
+  });
+  document.addEventListener('keydown', function(e){
+    if (!clight.classList.contains('open')) return;
+    if (e.key === 'Escape') closeCert();
+    else if (e.key === 'ArrowLeft') showCert(certIdx + (LANG === 'en' ? -1 : 1));
+    else if (e.key === 'ArrowRight') showCert(certIdx + (LANG === 'en' ? 1 : -1));
+  });
+
   // Visitor counter in the footer (GoatCounter total). Hidden if the
   // counter endpoint is blocked or not enabled in GoatCounter settings.
   (function loadVisitorCount(){
@@ -1660,7 +1932,7 @@
 
   // Header + hero
   ET(q('.brand > span:last-child'), ['Ibrahim Hefzi', 'LV Electrical • Light Current • Fiber']);
-  ['About','Expertise & Services','Learning Series','Contact'].forEach(function(t, i){ E(qa('.nav-links a')[i], t); });
+  ['About','Expertise & Services','Learning Series','Certificates','Contact'].forEach(function(t, i){ E(qa('.nav-links a')[i], t); });
   ET(q('.nav-cta'), ['WhatsApp']);
   ET(q('.eyebrow'), [' 20+ years of experience — Kuwait & Egypt']);
   ET(q('.hero h1'), ['Ibrahim ', 'Hefzi']);
@@ -1676,11 +1948,12 @@
   E(q('.panel-quote'), '“Work right, and go home safe”');
 
   // Section heads
-  ['About','Expertise & Services','Learning Series','Contact'].forEach(function(t, i){ E(qa('.sec-head .tag')[i], t); });
-  ['Real site experience, not just textbook talk','What do I work on?','6 Learning Series','Questions about a job or a lesson?'].forEach(function(t, i){ E(qa('.sec-head h2')[i], t); });
+  ['About','Expertise & Services','Learning Series','Certificates & Experience','Contact'].forEach(function(t, i){ E(qa('.sec-head .tag')[i], t); });
+  ['Real site experience, not just textbook talk','What do I work on?','6 Learning Series','Documented experience & training','Questions about a job or a lesson?'].forEach(function(t, i){ E(qa('.sec-head h2')[i], t); });
   E(qa('.sec-head p')[0], 'Six connected fields, all from day-to-day site work — installation, supervision, and fault tracing.');
   E(qa('.sec-head p')[1], 'Each series has 8 short videos in English: an intro, 6 lessons, and a closing — from the basics to the faults you meet at work. Switch the page to Arabic and the same lessons play in Egyptian Arabic. All 48 videos are available now — tap any lesson to watch it right here. Or search for a lesson by name:');
-  E(qa('.sec-head p')[2], 'Message me on WhatsApp or call — in Kuwait or Egypt.');
+  E(qa('.sec-head p')[2], 'Four certificates from my journey — from Yasmina Hotel in Dahab in 2004 to the fire-fighting course with MEPCO in Kuwait. Tap any certificate to view it full size.');
+  E(qa('.sec-head p')[3], 'Message me on WhatsApp or call — in Kuwait or Egypt.');
 
   // About
   var aboutP = qa('.about-text p');
@@ -1713,6 +1986,27 @@
   qa('.live-badge').forEach(function(el){ E(el, 'English videos available now'); });
   E(noResults, 'No series or lesson with that name — try another word like “star” or “fiber”.');
 
+  // Certificates & experience
+  var certBadgeEn = ['Training course','Experience certificate','Experience certificate','Experience certificate'];
+  var certTitleEn = ['Fire Fighting & Prevention Basics Course','Technical Supervisor','Electrician','Electrical Maintenance Department'];
+  var certOrgEn = ['MEPCO with Jade Bird','Sultan Telecom — Kuwait','Kazema Engineering Projects — Kuwait','Yasmina Hotel — Dahab, Egypt'];
+  var certDatesEn = [
+    '9 April 2025',
+    'Since <span class="dates">01/04/2017</span> — certificate dated <span class="dates">01/03/2024</span>',
+    '<span class="dates">11/06/2014 – 31/03/2017</span>',
+    '<span class="dates">01/02/2004 – 01/09/2012</span>'
+  ];
+  certBadgeEn.forEach(function(t, i){
+    E(qa('.cert-badge')[i], t);
+    E(qa('.cert-view-label')[i], 'View certificate');
+    E(qa('.cert-body h3')[i], certTitleEn[i]);
+    E(qa('.cert-org')[i], certOrgEn[i]);
+    E(qa('.cert-dates')[i], certDatesEn[i]);
+  });
+  E(q('.clight-close-label'), 'Close');
+  E(q('.clight-prev-label'), 'Previous');
+  E(q('.clight-next-label'), 'Next');
+
   // Quote strip
   ET(q('.strip .q'), ['Safety is not paperwork… ', 'safety is life']);
   E(q('.strip p:not(.q)'), 'Before any job: isolate, lock out, verify there is no voltage, then start work. The job will get done — what matters is going home safe.');
@@ -1739,14 +2033,30 @@
     ['أقسام الموقع','Site sections'],['البحث في السلاسل والدروس','Search series and lessons'],
     ['قفل الفيديو','Close video'],['تشغيل','Play'],['إيقاف مؤقت','Pause'],
     ['كتم الصوت','Mute'],['ملء الشاشة','Fullscreen'],['تقديم الفيديو','Seek'],
-    ['مشغّل فيديو الدرس','Lesson video player']
+    ['مشغّل فيديو الدرس','Lesson video player'],
+    ['إغلاق الشهادة','Close certificate'],['الشهادة السابقة','Previous certificate'],
+    ['الشهادة التالية','Next certificate']
   ];
-  var ariaEls = qa('[aria-label]').filter(function(el){ return !el.classList.contains('vrow'); })
+  var ariaEls = qa('[aria-label]').filter(function(el){
+      return !el.classList.contains('vrow') && !el.classList.contains('cert-open');
+    })
     .map(function(el){
       var ar = el.getAttribute('aria-label'), en = ar;
       ARIA_EN.forEach(function(pair){ en = en.split(pair[0]).join(pair[1]); });
       return {el: el, ar: ar, en: en};
     });
+
+  // Certificate buttons / image alt text
+  var certData = certCards.map(function(card){
+    var btn = card.querySelector('.cert-open');
+    var img = btn.querySelector('img');
+    return {
+      btn: btn, img: img,
+      arAria: btn.getAttribute('aria-label'),
+      arAlt: img.getAttribute('alt'),
+      enAlt: img.getAttribute('data-alt-en')
+    };
+  });
 
   // Lesson rows
   var lessonData = allRows.map(function(btn, idx){
@@ -1794,6 +2104,11 @@
       else e.el.innerHTML = en ? e.en : e.ar;
     });
     ariaEls.forEach(function(a){ a.el.setAttribute('aria-label', en ? a.en : a.ar); });
+    certData.forEach(function(d, i){
+      d.btn.setAttribute('aria-label', en ? 'View certificate: ' + certTitleEn[i] : d.arAria);
+      d.img.setAttribute('alt', en ? d.enAlt : d.arAlt);
+    });
+    if (certIdx >= 0 && clight.classList.contains('open')) showCert(certIdx);
     lessonData.forEach(function(d){
       d.titleEl.textContent = en ? d.enTitle : d.arTitle;
       d.kindEl.innerHTML = en ? d.enKind : d.arKind;
