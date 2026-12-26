@@ -935,6 +935,48 @@
     border-radius:11px;padding:11px 15px;color:#DCEBFA;font-size:.95rem}
   .law-ex b{color:var(--yellow)}
   .law-ex .ltr{direction:ltr;unicode-bidi:embed;font-weight:700}
+
+  /* Electrical calculators + reviews */
+  .ecalc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;align-items:start}
+  @media(max-width:900px){.ecalc-grid{grid-template-columns:1fr}}
+  .ecalc-card .calc-result .big{font-size:clamp(2.1rem,6vw,2.9rem)}
+  .ecalc-card .fld{margin-bottom:0}
+  .ecalc-card .chip-row{margin-bottom:16px}
+  .verdict{font-weight:800}
+  .verdict.ok{color:#3ddc84}
+  .verdict.warn{color:#FFC531}
+  .verdict.bad{color:#FF7A7A}
+  .stars{display:flex;gap:6px;direction:ltr;justify-content:flex-start}
+  [dir="rtl"] .stars{justify-content:flex-end}
+  .star-btn{
+    width:52px;height:52px;border-radius:12px;display:grid;place-items:center;
+    background:rgba(3,32,74,.5);border:1px solid rgba(0,207,255,.45);
+    color:#3D648F;font-size:1.7rem;line-height:1;padding:0;
+    transition:color .15s ease,border-color .15s ease,transform .1s ease;
+  }
+  .star-btn:hover{border-color:#FFC531;color:#FFC531}
+  .star-btn:active{transform:scale(.94)}
+  .star-btn.on{color:#FFC531;border-color:rgba(255,197,49,.75);
+    box-shadow:0 0 16px rgba(255,197,49,.25), inset 0 0 12px rgba(255,197,49,.12)}
+  .review-empty{
+    text-align:center;padding:38px 24px;margin-bottom:22px;
+    background:linear-gradient(160deg,rgba(7,40,92,.62),rgba(3,19,44,.94));
+    border:1px dashed rgba(0,207,255,.6);border-radius:16px;
+  }
+  .review-empty .empty-stars{font-size:2rem;letter-spacing:.18em;color:#3D648F;direction:ltr;line-height:1.2}
+  .review-empty h3{margin:10px 0 6px;font-size:1.3rem;font-weight:900;color:#fff}
+  .review-empty p{margin:0 auto;color:var(--muted);max-width:38em}
+  @media (prefers-reduced-motion: reduce){.star-btn{transition:none}.star-btn:active{transform:none}}
+
+  /* Two-tier desktop header: brand + language on top, page links below,
+     so all 12 pages and the language toggle stay reachable */
+  @media(min-width:821px){
+    .nav-in{flex-wrap:wrap;row-gap:2px;padding-top:10px;min-height:0}
+    .nav-links{order:3;flex-basis:100%;flex-wrap:wrap;justify-content:center;margin-inline-start:0}
+    .nav-links a{padding:9px 11px;min-height:42px}
+    .lang-toggle{margin-inline-start:auto}
+    .nav-cta{order:2}
+  }
 </style>
 <script data-goatcounter="https://ibrahimhefzi.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -959,6 +1001,8 @@
       <a href="#calculator">الحاسبة</a>
       <a href="#faq">الأسئلة</a>
       <a href="#laws">القوانين</a>
+      <a href="#ecalc">حاسبات كهرباء</a>
+      <a href="#reviews">آراء العملاء</a>
       <a href="#contact">تواصل</a>
     </nav>
     <div class="lang-toggle" role="group" aria-label="اللغة / Language">
@@ -1085,6 +1129,18 @@
           <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
           <h3 data-en="Electrical Laws">قوانين الكهرباء</h3>
           <p data-en="The main formulas you need on site: Ohm, power, three-phase current, voltage drop, breakers, motors, and power factor — with examples.">أهم القوانين اللي تحتاجها في الموقع: أوم والقدرة وتيار الثلاثي وفقد الجهد والقواطع والمحركات ومعامل القدرة، بأمثلة.</p>
+          <span class="go">افتح الصفحة <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span>
+        </a>
+        <a class="page-card" href="#ecalc">
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg></span>
+          <h3 data-en="Electrical Calculators">حاسبات الكهرباء</h3>
+          <p data-en="Current from kW, cable and breaker sizing, voltage drop, motor HP/kW, and energy cost — quick numbers for the site.">التيار من الكيلووات، واختيار الكابل والقاطع، وفقد الجهد، وحصان المحرك، وتكلفة الاستهلاك — أرقام سريعة للموقع.</p>
+          <span class="go">افتح الصفحة <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span>
+        </a>
+        <a class="page-card" href="#reviews">
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5z"/></svg></span>
+          <h3 data-en="Customer Reviews">آراء العملاء</h3>
+          <p data-en="Worked with me before? Rate the job and send your review on WhatsApp — it may be published here.">اشتغلت معايا قبل كده؟ قيّم الشغل وابعت رأيك واتساب، وممكن يتنشر هنا.</p>
           <span class="go">افتح الصفحة <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span>
         </a>
       </div>
@@ -2070,6 +2126,262 @@
     </div>
   </section>
 
+  <!-- ===== Electrical calculators ===== -->
+  <section id="ecalc" class="page" hidden>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag" data-en="Electrical Calculators">حاسبات الكهرباء</span>
+        <h2 data-en="Quick numbers for the site">أرقام سريعة للموقع</h2>
+        <p data-en="Five calculators that apply the &lt;a href='#laws' style='color:var(--yellow);font-weight:800'&gt;electrical laws&lt;/a&gt; for you: current, cable and breaker, voltage drop, motors, and energy cost. Results update as you type.">خمس حاسبات بتطبّق <a href="#laws" style="color:var(--yellow);font-weight:800">قوانين الكهرباء</a> مكانك: التيار، والكابل والقاطع، وفقد الجهد، والمحركات، وتكلفة الاستهلاك. النتيجة بتتحدث وانت بتكتب.</p>
+      </div>
+      <div class="ecalc-grid">
+
+        <form class="tool-card ecalc-card" id="ecForm" novalidate>
+          <h3 data-en="1) Current from kW">1) التيار من الكيلووات</h3>
+          <div class="chip-row" role="radiogroup" aria-label="نوع التغذية">
+            <label class="chip-opt"><input type="radio" name="ecPhase" value="1"><span data-en="Single-phase">أحادي الطور</span></label>
+            <label class="chip-opt"><input type="radio" name="ecPhase" value="3" checked><span data-en="Three-phase">ثلاثي الطور</span></label>
+          </div>
+          <div class="calc-fields">
+            <div class="fld">
+              <label for="ecKw" data-en="Power (kW)">القدرة (kW)</label>
+              <input type="number" id="ecKw" min="0" step="0.1" value="15" inputmode="decimal">
+            </div>
+            <div class="fld">
+              <label for="ecVolt" data-en="Voltage (V)">الجهد (V)</label>
+              <input type="number" id="ecVolt" min="1" step="1" value="380" inputmode="decimal">
+            </div>
+            <div class="fld">
+              <label for="ecPf" data-en="Power factor (PF)">معامل القدرة (PF)</label>
+              <input type="number" id="ecPf" min="0.1" max="1" step="0.01" value="0.85" inputmode="decimal">
+              <div class="hint" data-en="1 for heaters, about 0.8–0.9 for motors.">1 للسخانات، وحوالي 0.8–0.9 للمحركات.</div>
+            </div>
+          </div>
+          <div class="calc-result">
+            <div class="big" id="ecCurrent">—</div>
+            <div data-en="load current">تيار الحمل</div>
+          </div>
+          <p class="calc-note" id="ecFormula" dir="ltr" style="text-align:center"></p>
+        </form>
+
+        <form class="tool-card ecalc-card" id="cbForm" novalidate>
+          <h3 data-en="2) Cable &amp; Breaker Suggestion">2) اختيار الكابل والقاطع</h3>
+          <div class="calc-fields">
+            <div class="fld">
+              <label for="cbCurrent" data-en="Load current (A)">تيار الحمل (A)</label>
+              <input type="number" id="cbCurrent" min="0" step="0.1" value="26.8" inputmode="decimal">
+              <div class="hint" data-en="Take it from calculator 1, or measure it with a clamp meter.">خده من الحاسبة الأولى، أو قيسه بالكلامب ميتر.</div>
+            </div>
+          </div>
+          <div class="calc-rows">
+            <div class="prow"><span class="k" data-en="Design current (× 1.25)">تيار التصميم (× 1.25)</span><span class="v" id="cbDesign">—</span></div>
+            <div class="prow"><span class="k" data-en="Breaker (MCB)">القاطع (MCB)</span><span class="v amber" id="cbBreaker">—</span></div>
+            <div class="prow"><span class="k" data-en="Copper cable (approx.)">كابل نحاس (تقريبي)</span><span class="v amber" id="cbCable">—</span></div>
+          </div>
+          <p class="calc-note" data-en="Guide only: cable ampacity depends on the installation method, ambient temperature, and grouping. Always confirm with the cable manufacturer tables and local code, and check voltage drop below for long runs.">دليل تقريبي بس: سعة الكابل بتتوقف على طريقة التركيب وحرارة المكان وتجميع الكابلات. دايمًا أكّد من جداول الشركة المصنعة والكود المحلي، وراجع فقد الجهد تحت للمسافات الطويلة.</p>
+        </form>
+
+        <form class="tool-card ecalc-card" id="vdForm" novalidate>
+          <h3 data-en="3) Voltage Drop">3) فقد الجهد في الكابل</h3>
+          <div class="chip-row" role="radiogroup" aria-label="نوع التغذية">
+            <label class="chip-opt"><input type="radio" name="vdPhase" value="1"><span data-en="Single-phase">أحادي الطور</span></label>
+            <label class="chip-opt"><input type="radio" name="vdPhase" value="3" checked><span data-en="Three-phase">ثلاثي الطور</span></label>
+          </div>
+          <div class="calc-fields">
+            <div class="fld">
+              <label for="vdCurrent" data-en="Current (A)">التيار (A)</label>
+              <input type="number" id="vdCurrent" min="0" step="0.1" value="26.8" inputmode="decimal">
+            </div>
+            <div class="fld">
+              <label for="vdLength" data-en="Cable length (m)">طول الكابل (متر)</label>
+              <input type="number" id="vdLength" min="0" step="1" value="50" inputmode="decimal">
+              <div class="hint" data-en="One-way length, from panel to load.">طول اتجاه واحد، من اللوحة للحمل.</div>
+            </div>
+            <div class="fld">
+              <label for="vdSize" data-en="Cable size (mm²)">مقطع الكابل (مم²)</label>
+              <select id="vdSize">
+                <option value="1.5">1.5 mm²</option>
+                <option value="2.5">2.5 mm²</option>
+                <option value="4">4 mm²</option>
+                <option value="6">6 mm²</option>
+                <option value="10" selected>10 mm²</option>
+                <option value="16">16 mm²</option>
+                <option value="25">25 mm²</option>
+                <option value="35">35 mm²</option>
+                <option value="50">50 mm²</option>
+                <option value="70">70 mm²</option>
+                <option value="95">95 mm²</option>
+                <option value="120">120 mm²</option>
+              </select>
+            </div>
+            <div class="fld">
+              <label for="vdVolt" data-en="Supply voltage (V)">جهد التغذية (V)</label>
+              <input type="number" id="vdVolt" min="1" step="1" value="380" inputmode="decimal">
+            </div>
+          </div>
+          <div class="calc-rows">
+            <div class="prow"><span class="k" data-en="Voltage drop">فقد الجهد</span><span class="v amber" id="vdDrop">—</span></div>
+            <div class="prow"><span class="k" data-en="Drop percentage">نسبة الفقد</span><span class="v amber" id="vdPct">—</span></div>
+            <div class="prow"><span class="k" data-en="Verdict">الحكم</span><span class="v verdict" id="vdVerdict">—</span></div>
+          </div>
+          <p class="calc-note" data-en="Copper cable, ρ ≈ 0.0175. Aim for a drop within about 3%, and never above 5% — increase the cable size if it is higher.">كابل نحاس، ρ ≈ 0.0175. خلي الفقد في حدود 3% ومتعديش 5% أبدًا — كبّر مقطع الكابل لو النسبة أعلى.</p>
+        </form>
+
+        <form class="tool-card ecalc-card" id="moForm" novalidate>
+          <h3 data-en="4) Motor HP / kW &amp; Current">4) المحرك: حصان / كيلووات وتيار</h3>
+          <div class="calc-fields">
+            <div class="fld">
+              <label for="moValue" data-en="Motor power">قدرة المحرك</label>
+              <input type="number" id="moValue" min="0" step="0.1" value="10" inputmode="decimal">
+            </div>
+            <div class="fld">
+              <label for="moUnit" data-en="Unit">الوحدة</label>
+              <select id="moUnit">
+                <option value="hp" selected data-en="Horsepower (HP)">حصان (HP)</option>
+                <option value="kw" data-en="Kilowatt (kW)">كيلووات (kW)</option>
+              </select>
+            </div>
+            <div class="fld">
+              <label for="moPf" data-en="Power factor (PF)">معامل القدرة (PF)</label>
+              <input type="number" id="moPf" min="0.1" max="1" step="0.01" value="0.85" inputmode="decimal">
+            </div>
+            <div class="fld">
+              <label for="moEff" data-en="Efficiency (η)">الكفاءة (η)</label>
+              <input type="number" id="moEff" min="0.1" max="1" step="0.01" value="0.90" inputmode="decimal">
+            </div>
+          </div>
+          <div class="calc-rows">
+            <div class="prow"><span class="k" data-en="Converted power">القدرة المحوّلة</span><span class="v amber" id="moConverted">—</span></div>
+            <div class="prow"><span class="k" data-en="Approx. current at 380V">التيار التقريبي على 380 فولت</span><span class="v amber" id="moCurrent">—</span></div>
+          </div>
+          <p class="calc-note" data-en="1 HP = 0.746 kW. The current is an estimate for a three-phase 380V motor — the nameplate current is always the reference for protection settings.">الحصان = 0.746 كيلووات. التيار تقديري لمحرك ثلاثي 380 فولت، وتيار لوحة البيانات هو المرجع دايمًا لضبط الحمايات.</p>
+        </form>
+
+        <form class="tool-card ecalc-card" id="enForm" novalidate>
+          <h3 data-en="5) Energy &amp; Cost">5) الاستهلاك والتكلفة</h3>
+          <div class="calc-fields">
+            <div class="fld">
+              <label for="enKw" data-en="Load power (kW)">قدرة الحمل (kW)</label>
+              <input type="number" id="enKw" min="0" step="0.1" value="2" inputmode="decimal">
+            </div>
+            <div class="fld">
+              <label for="enHours" data-en="Hours per day">ساعات التشغيل في اليوم</label>
+              <input type="number" id="enHours" min="0" max="24" step="0.5" value="5" inputmode="decimal">
+            </div>
+            <div class="fld">
+              <label for="enDays" data-en="Days">عدد الأيام</label>
+              <input type="number" id="enDays" min="0" step="1" value="30" inputmode="numeric">
+            </div>
+            <div class="fld">
+              <label for="enPrice" data-en="Price per kWh">سعر الكيلووات ساعة</label>
+              <input type="number" id="enPrice" min="0" step="0.001" value="1" inputmode="decimal">
+              <div class="hint" data-en="Enter your tariff price, in your currency.">دخّل سعر التعريفة عندك، بعملتك.</div>
+            </div>
+          </div>
+          <div class="calc-rows">
+            <div class="prow"><span class="k" data-en="Energy per day">الاستهلاك في اليوم</span><span class="v" id="enPerDay">—</span></div>
+            <div class="prow"><span class="k" data-en="Total energy">إجمالي الاستهلاك</span><span class="v amber" id="enKwh">—</span></div>
+            <div class="prow"><span class="k" data-en="Total cost">إجمالي التكلفة</span><span class="v amber" id="enCost">—</span></div>
+          </div>
+          <p class="calc-note" data-en="kWh = kW × hours — that is what the meter counts. Real cost depends on your tariff slabs and any fixed charges.">الكيلووات ساعة = الكيلووات × الساعات، وده اللي بيعدّه العداد. التكلفة الفعلية بتتوقف على شرائح التعريفة وأي رسوم ثابتة.</p>
+        </form>
+
+      </div>
+      <p style="margin:26px 0 0;text-align:center">
+        <a class="btn btn-amber" href="#laws" data-en="See the formulas behind these calculators">شوف القوانين اللي ورا الحاسبات دي</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== Customer reviews ===== -->
+  <section id="reviews" class="page" hidden>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag" data-en="Customer Reviews">آراء العملاء</span>
+        <h2 data-en="Your review matters">رأيك يهمني</h2>
+        <p data-en="If I have done electrical, CCTV, fiber, or network work for you, tell me how it went. Send your review on WhatsApp below — with your permission it may be published on this page with your first name and area.">لو عملت لك شغل كهرباء أو كاميرات أو فايبر أو شبكات، قولي الشغل كان عامل إزاي. ابعت رأيك واتساب من تحت، وبإذنك ممكن يتنشر في الصفحة دي باسمك الأول ومنطقتك.</p>
+      </div>
+
+      <div class="review-empty">
+        <div class="empty-stars" aria-hidden="true">☆☆☆☆☆</div>
+        <h3 data-en="No reviews published yet">لسه مفيش آراء منشورة</h3>
+        <p data-en="This page is new, and I would rather leave it empty than fill it with made-up reviews. The first real review here could be yours.">الصفحة دي جديدة، وأفضّل أسيبها فاضية على إني أملاها بآراء مش حقيقية. أول رأي حقيقي هنا ممكن يكون رأيك انت.</p>
+      </div>
+
+      <div class="svc-grid" style="margin-bottom:22px">
+        <div class="svc">
+          <h3 data-en="What was the job?">الشغل كان إيه؟</h3>
+          <p data-en="The service and the area — for example: CCTV installation, Hawally.">الخدمة والمنطقة — مثال: تركيب كاميرات مراقبة، حولي.</p>
+        </div>
+        <div class="svc">
+          <h3 data-en="How did it go?">الشغل مشي إزاي؟</h3>
+          <p data-en="Punctuality, clean work, clear explanation, and whether the problem was solved.">الالتزام بالموعد، ونظافة الشغل، ووضوح الشرح، والمشكلة اتحلت ولا لأ.</p>
+        </div>
+        <div class="svc">
+          <h3 data-en="Would you call again?">هتكلمني تاني؟</h3>
+          <p data-en="A star rating and one honest sentence help the next customer more than anything.">تقييم بالنجوم وجملة واحدة صادقة بيساعدوا العميل اللي بعدك أكتر من أي حاجة.</p>
+        </div>
+      </div>
+
+      <div class="tool-grid">
+        <form class="tool-card" id="rvForm" novalidate>
+          <div class="fld">
+            <span class="fld-lbl" data-en="Your rating">تقييمك</span>
+            <div class="stars" role="radiogroup" aria-label="التقييم بالنجوم">
+              <button type="button" class="star-btn" data-v="1" aria-label="نجمة واحدة">★</button>
+              <button type="button" class="star-btn" data-v="2" aria-label="نجمتان">★</button>
+              <button type="button" class="star-btn" data-v="3" aria-label="ثلاث نجوم">★</button>
+              <button type="button" class="star-btn" data-v="4" aria-label="أربع نجوم">★</button>
+              <button type="button" class="star-btn" data-v="5" aria-label="خمس نجوم">★</button>
+            </div>
+          </div>
+          <div class="fld">
+            <span class="fld-lbl" data-en="Which service?">الخدمة كانت إيه؟</span>
+            <div class="chip-row" role="radiogroup" aria-label="الخدمة">
+              <label class="chip-opt"><input type="radio" name="rvService" value="electrical" checked><span data-en="LV Electrical">كهرباء LV</span></label>
+              <label class="chip-opt"><input type="radio" name="rvService" value="cctv"><span data-en="CCTV Cameras">كاميرات مراقبة</span></label>
+              <label class="chip-opt"><input type="radio" name="rvService" value="fiber"><span data-en="Fiber Optics">فايبر أوبتك</span></label>
+              <label class="chip-opt"><input type="radio" name="rvService" value="network"><span data-en="Network Cabling">شبكات وكابلنج</span></label>
+              <label class="chip-opt"><input type="radio" name="rvService" value="other"><span data-en="Other">حاجة تانية</span></label>
+            </div>
+          </div>
+          <div class="fld">
+            <label for="rvText" data-en="Your review">رأيك</label>
+            <textarea id="rvText" placeholder="اكتب رأيك بصراحة: الشغل كان إيه، وإيه اللي عجبك أو اللي محتاج يتحسن…"
+              data-ar-ph="اكتب رأيك بصراحة: الشغل كان إيه، وإيه اللي عجبك أو اللي محتاج يتحسن…"
+              data-en-ph="Write honestly: what the job was, what you liked, or what could be better…"></textarea>
+          </div>
+          <div class="calc-fields">
+            <div class="fld">
+              <label for="rvName" data-en="Your first name (optional)">اسمك الأول (اختياري)</label>
+              <input type="text" id="rvName" autocomplete="given-name" placeholder="مثال: أحمد"
+                data-ar-ph="مثال: أحمد" data-en-ph="e.g. Ahmed">
+            </div>
+            <div class="fld">
+              <label for="rvArea" data-en="Area (optional)">المنطقة (اختياري)</label>
+              <input type="text" id="rvArea" autocomplete="address-level2" placeholder="مثال: حولي"
+                data-ar-ph="مثال: حولي" data-en-ph="e.g. Hawally">
+            </div>
+          </div>
+          <div class="wa-send" style="margin-top:18px">
+            <a class="btn btn-green" id="rvWaKw" href="https://wa.me/96560927191" target="_blank" rel="noopener">
+              <span data-en="Send review on WhatsApp — Kuwait">ابعت رأيك واتساب — الكويت</span> <small>+965 6092 7191</small>
+            </a>
+            <a class="btn btn-green" id="rvWaEg" href="https://wa.me/201055442442" target="_blank" rel="noopener">
+              <span data-en="Send review on WhatsApp — Egypt">ابعت رأيك واتساب — مصر</span> <small>+20 105 544 2442</small>
+            </a>
+          </div>
+        </form>
+        <div class="tool-card">
+          <h3 data-en="Your message">رسالتك</h3>
+          <div class="msg-preview" id="rvPreview" aria-live="polite"></div>
+          <p class="calc-note" data-en="This is exactly what will open in WhatsApp, ready to send. Nothing is stored on this site, and nothing is published without your permission.">دي الرسالة اللي هتتفتح في الواتساب جاهزة للإرسال. مفيش أي بيانات بتتحفظ على الموقع، ومفيش حاجة بتتنشر من غير إذنك.</p>
+          <p style="margin:18px 0 0"><a class="btn btn-ghost" href="#certificates" data-en="See my certificates &amp; experience">شوف شهاداتي وخبرتي</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer>
@@ -2197,7 +2509,7 @@
   // ===== Multi-page routing: each section is its own page (#home, #about, …).
   // Hash URLs keep working when shared, and the browser back button moves
   // between pages. Unknown/empty hash = home page.
-  var PAGES = ['home','about','services','series','certificates','request','calculator','faq','laws','contact'];
+  var PAGES = ['home','about','services','series','certificates','request','calculator','faq','laws','ecalc','reviews','contact'];
   var PAGE_TITLES = {
     home:         {ar:'إبراهيم حفظي — كهرباء LV وسلاسل تعليمية', en:'Ibrahim Hefzi — LV Electrical & Learning Series'},
     about:        {ar:'عني — إبراهيم حفظي', en:'About — Ibrahim Hefzi'},
@@ -2208,6 +2520,8 @@
     calculator:   {ar:'حاسبة تخزين الكاميرات — إبراهيم حفظي', en:'CCTV Storage Calculator — Ibrahim Hefzi'},
     faq:          {ar:'الأسئلة الشائعة — إبراهيم حفظي', en:'FAQ — Ibrahim Hefzi'},
     laws:         {ar:'قوانين الكهرباء — إبراهيم حفظي', en:'Electrical Laws — Ibrahim Hefzi'},
+    ecalc:        {ar:'حاسبات الكهرباء — إبراهيم حفظي', en:'Electrical Calculators — Ibrahim Hefzi'},
+    reviews:      {ar:'آراء العملاء — إبراهيم حفظي', en:'Customer Reviews — Ibrahim Hefzi'},
     contact:      {ar:'تواصل معايا — إبراهيم حفظي', en:'Contact — Ibrahim Hefzi'}
   };
   var currentPage = 'home';
@@ -2731,6 +3045,178 @@
   updateRequest();
   updateCalc();
 
+  // ===== Electrical calculators =====
+  function val(id){
+    var n = parseFloat(document.getElementById(id).value);
+    return isFinite(n) ? n : 0;
+  }
+  function phaseOf(name){
+    var r = document.querySelector('input[name="' + name + '"]:checked');
+    return r && r.value === '3' ? 3 : 1;
+  }
+  var BREAKER_SIZES = [6,10,16,20,25,32,40,50,63,80,100,125,160,200,250,315,400];
+  // Approx. ampacity (A) of PVC copper cable in conduit, 30°C — guide only
+  var CABLE_TABLE = [
+    [1.5,13],[2.5,18],[4,24],[6,31],[10,42],[16,56],[25,73],[35,89],
+    [50,108],[70,136],[95,164],[120,188],[150,216],[185,245],[240,286]
+  ];
+  function updateEcalc(){
+    var en = LANG === 'en';
+    // 1) Current from kW
+    var ph = phaseOf('ecPhase');
+    var kw = Math.max(0, val('ecKw'));
+    var volt = Math.max(1, val('ecVolt'));
+    var pf = Math.min(1, Math.max(0.1, val('ecPf') || 1));
+    var amps = ph === 3
+      ? kw * 1000 / (Math.sqrt(3) * volt * pf)
+      : kw * 1000 / (volt * pf);
+    document.getElementById('ecCurrent').innerHTML = fmt(amps, 1) + ' <small>A</small>';
+    document.getElementById('ecFormula').textContent = ph === 3
+      ? 'I = P ÷ (√3 × V × PF) = ' + fmt(kw * 1000, 0) + ' ÷ (1.732 × ' + fmt(volt, 0) + ' × ' + pf + ')'
+      : 'I = P ÷ (V × PF) = ' + fmt(kw * 1000, 0) + ' ÷ (' + fmt(volt, 0) + ' × ' + pf + ')';
+
+    // 2) Cable & breaker suggestion
+    var load = Math.max(0, val('cbCurrent'));
+    var design = load * 1.25;
+    var breaker = null, cable = null, i;
+    for (i = 0; i < BREAKER_SIZES.length; i++){
+      if (BREAKER_SIZES[i] >= design){ breaker = BREAKER_SIZES[i]; break; }
+    }
+    if (breaker !== null){
+      for (i = 0; i < CABLE_TABLE.length; i++){
+        if (CABLE_TABLE[i][1] >= breaker){ cable = CABLE_TABLE[i]; break; }
+      }
+    }
+    document.getElementById('cbDesign').textContent = fmt(design, 1) + ' A';
+    document.getElementById('cbBreaker').textContent = breaker === null
+      ? (en ? 'Above 400A — special design' : 'أكبر من 400 أمبير — تصميم خاص')
+      : breaker + ' A';
+    document.getElementById('cbCable').textContent = cable === null
+      ? (en ? 'Parallel runs / busbar — special design' : 'كابلات متوازية أو باسبار — تصميم خاص')
+      : cable[0] + ' mm² (' + (en ? 'ampacity ≈ ' : 'سعته ≈ ') + cable[1] + ' A)';
+
+    // 3) Voltage drop (copper, ρ = 0.0175)
+    var vph = phaseOf('vdPhase');
+    var vi = Math.max(0, val('vdCurrent'));
+    var len = Math.max(0, val('vdLength'));
+    var size = Math.max(0.5, val('vdSize'));
+    var vvolt = Math.max(1, val('vdVolt'));
+    var drop = (vph === 3 ? Math.sqrt(3) : 2) * vi * len * 0.0175 / size;
+    var pct = drop / vvolt * 100;
+    document.getElementById('vdDrop').textContent = fmt(drop, 2) + ' V';
+    document.getElementById('vdPct').textContent = fmt(pct, 2) + ' %';
+    var verdict = document.getElementById('vdVerdict');
+    if (pct <= 3){
+      verdict.className = 'v verdict ok';
+      verdict.textContent = en ? 'Good (≤ 3%)' : 'ممتاز (≤ 3%)';
+    } else if (pct <= 5){
+      verdict.className = 'v verdict warn';
+      verdict.textContent = en ? 'Acceptable (≤ 5%)' : 'مقبول (≤ 5%)';
+    } else {
+      verdict.className = 'v verdict bad';
+      verdict.textContent = en ? 'Too high — increase cable size' : 'عالي — كبّر مقطع الكابل';
+    }
+
+    // 4) Motor HP / kW & current at 380V three-phase
+    var moVal = Math.max(0, val('moValue'));
+    var moUnit = document.getElementById('moUnit').value;
+    var moPf = Math.min(1, Math.max(0.1, val('moPf') || 1));
+    var moEff = Math.min(1, Math.max(0.1, val('moEff') || 1));
+    var moKw = moUnit === 'hp' ? moVal * 0.746 : moVal;
+    document.getElementById('moConverted').textContent = moUnit === 'hp'
+      ? fmt(moKw, 2) + ' kW'
+      : fmt(moKw / 0.746, 2) + ' HP';
+    document.getElementById('moCurrent').textContent =
+      fmt(moKw * 1000 / (Math.sqrt(3) * 380 * moPf * moEff), 1) + ' A';
+
+    // 5) Energy & cost
+    var enKw = Math.max(0, val('enKw'));
+    var enHours = Math.min(24, Math.max(0, val('enHours')));
+    var enDays = Math.max(0, val('enDays'));
+    var enPrice = Math.max(0, val('enPrice'));
+    var perDay = enKw * enHours;
+    var totalKwh = perDay * enDays;
+    document.getElementById('enPerDay').textContent = fmt(perDay, 1) + ' kWh';
+    document.getElementById('enKwh').textContent = fmt(totalKwh, totalKwh < 10 ? 1 : 0) + ' kWh';
+    document.getElementById('enCost').textContent = fmt(totalKwh * enPrice, 2);
+  }
+  ['ecKw','ecVolt','ecPf','cbCurrent','vdCurrent','vdLength','vdVolt',
+   'moValue','moPf','moEff','enKw','enHours','enDays','enPrice'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', updateEcalc);
+  });
+  ['vdSize','moUnit'].forEach(function(id){
+    document.getElementById(id).addEventListener('change', updateEcalc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="ecPhase"]'), function(r){
+    r.addEventListener('change', function(){
+      document.getElementById('ecVolt').value = r.value === '3' ? 380 : 220;
+      updateEcalc();
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="vdPhase"]'), function(r){
+    r.addEventListener('change', function(){
+      document.getElementById('vdVolt').value = r.value === '3' ? 380 : 220;
+      updateEcalc();
+    });
+  });
+  ['ecForm','cbForm','vdForm','moForm','enForm'].forEach(function(id){
+    document.getElementById(id).addEventListener('submit', function(e){ e.preventDefault(); });
+  });
+  updateEcalc();
+
+  // ===== Customer review -> WhatsApp =====
+  var rvRating = 0;
+  var starBtns = Array.prototype.slice.call(document.querySelectorAll('.star-btn'));
+  function paintStars(){
+    starBtns.forEach(function(b){
+      var on = parseInt(b.getAttribute('data-v'), 10) <= rvRating;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-checked', parseInt(b.getAttribute('data-v'), 10) === rvRating ? 'true' : 'false');
+    });
+  }
+  starBtns.forEach(function(b){
+    b.setAttribute('role', 'radio');
+    b.setAttribute('aria-checked', 'false');
+    b.addEventListener('click', function(){
+      rvRating = parseInt(b.getAttribute('data-v'), 10);
+      paintStars();
+      updateReview();
+    });
+  });
+  function reviewMessage(){
+    var en = LANG === 'en';
+    var r = document.querySelector('input[name="rvService"]:checked');
+    var service = SVC_LABELS[r ? r.value : 'electrical'][en ? 'en' : 'ar'];
+    var text = document.getElementById('rvText').value.trim();
+    var name = document.getElementById('rvName').value.trim();
+    var area = document.getElementById('rvArea').value.trim();
+    var lines = [en ? 'Hello Ibrahim, here is my review of your work:' : 'السلام عليكم إبراهيم، ده رأيي في شغلك:'];
+    lines.push((en ? 'Service: ' : 'الخدمة: ') + service);
+    if (rvRating > 0){
+      var stars = '';
+      for (var i = 1; i <= 5; i++) stars += i <= rvRating ? '★' : '☆';
+      lines.push((en ? 'Rating: ' : 'التقييم: ') + stars + ' (' + rvRating + '/5)');
+    }
+    if (text) lines.push((en ? 'Review: ' : 'الرأي: ') + text);
+    if (name) lines.push((en ? 'Name: ' : 'الاسم: ') + name);
+    if (area) lines.push((en ? 'Area: ' : 'المنطقة: ') + area);
+    return lines.join('\n');
+  }
+  function updateReview(){
+    var msg = reviewMessage();
+    document.getElementById('rvPreview').textContent = msg;
+    document.getElementById('rvWaKw').href = 'https://wa.me/96560927191?text=' + encodeURIComponent(msg);
+    document.getElementById('rvWaEg').href = 'https://wa.me/201055442442?text=' + encodeURIComponent(msg);
+  }
+  ['rvText','rvName','rvArea'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', updateReview);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="rvService"]'), function(r){
+    r.addEventListener('change', updateReview);
+  });
+  document.getElementById('rvForm').addEventListener('submit', function(e){ e.preventDefault(); });
+  updateReview();
+
   // ===== Bilingual AR / EN =====
   var SERIES_EN = ['IOSH Safety','Practical Electrical','Classic Control','Fiber Optics','Solar Energy','Distribution Panels','CCTV Cameras','Network Cabling'];
   var LESSONS_EN = [
@@ -2780,7 +3266,7 @@
 
   // Header + hero
   ET(q('.brand > span:last-child'), ['Ibrahim Hefzi', 'LV Electrical • Light Current • Fiber']);
-  ['Home','About','Services','Series','Certificates','Request','Calculator','FAQ','Laws','Contact'].forEach(function(t, i){ E(qa('.nav-links a')[i], t); });
+  ['Home','About','Services','Series','Certificates','Request','Calculator','FAQ','Laws','Elec. Calculators','Reviews','Contact'].forEach(function(t, i){ E(qa('.nav-links a')[i], t); });
   ET(q('.nav-cta'), ['WhatsApp']);
   ET(q('.eyebrow'), [' 20+ years of experience — Kuwait & Egypt']);
   ET(q('.hero h1'), ['Ibrahim ', 'Hefzi']);
@@ -2895,7 +3381,10 @@
     ['كتم الصوت','Mute'],['ملء الشاشة','Fullscreen'],['تقديم الفيديو','Seek'],
     ['مشغّل فيديو الدرس','Lesson video player'],
     ['إغلاق الشهادة','Close certificate'],['الشهادة السابقة','Previous certificate'],
-    ['الشهادة التالية','Next certificate']
+    ['الشهادة التالية','Next certificate'],
+    ['نجمة واحدة','One star'],['نجمتان','Two stars'],['ثلاث نجوم','Three stars'],
+    ['أربع نجوم','Four stars'],['خمس نجوم','Five stars'],
+    ['التقييم بالنجوم','Star rating'],['نوع التغذية','Supply type']
   ];
   var ariaEls = qa('[aria-label]').filter(function(el){
       return !el.classList.contains('vrow') && !el.classList.contains('cert-open');
@@ -2985,6 +3474,8 @@
     });
     updateRequest();
     updateCalc();
+    updateEcalc();
+    updateReview();
     if (currentIdx < 0) vplayer.setAttribute('aria-label', en ? 'Lesson video player' : 'مشغّل فيديو الدرس');
     playLabel();
     var vLabel = document.getElementById('visitorLabel');
