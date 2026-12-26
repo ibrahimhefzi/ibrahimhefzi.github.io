@@ -855,6 +855,86 @@
   [dir="rtl"] .page-card .go svg{transform:scaleX(-1)}
   [dir="rtl"] .page-card:hover .go svg{transform:scaleX(-1) translateX(4px)}
   @media (prefers-reduced-motion: reduce){.page-card,.page-card .go svg{transition:none}.page-card:hover{transform:none}}
+
+  /* ===== Request / Calculator / FAQ ===== */
+  @media(max-width:1400px) and (min-width:821px){
+    .nav-links a{padding:10px 7px;font-size:.88rem}
+    .nav-in{gap:9px}
+  }
+  @media(max-width:1560px) and (min-width:821px){.nav-cta{display:none}}
+  .tool-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;align-items:start}
+  @media(max-width:900px){.tool-grid{grid-template-columns:1fr}}
+  .tool-card{background:linear-gradient(160deg,rgba(7,40,92,.62),rgba(3,19,44,.94));
+    border:1px solid rgba(0,207,255,.34);border-radius:16px;padding:26px;
+    box-shadow:inset 0 0 24px rgba(0,120,255,.07),0 18px 40px rgba(0,0,0,.42)}
+  @media(max-width:560px){.tool-card{padding:20px}}
+  .tool-card h3{margin:0 0 14px;font-size:1.2rem;font-weight:900;color:var(--yellow)}
+  .fld{margin-bottom:18px}
+  .fld>label,.fld>.fld-lbl{display:block;font-weight:800;margin-bottom:8px;color:#fff}
+  .fld input[type=text],.fld input[type=number],.fld select,.fld textarea{
+    width:100%;min-height:52px;border-radius:11px;border:1px solid rgba(0,207,255,.4);
+    background:rgba(3,20,47,.92);color:#fff;padding:11px 15px;font:inherit;font-size:1rem}
+  .fld textarea{min-height:104px;resize:vertical;line-height:1.7}
+  .fld input::placeholder,.fld textarea::placeholder{color:#7FA3C8}
+  .fld input:focus,.fld select:focus,.fld textarea:focus{outline:2px solid var(--yellow);outline-offset:1px;border-color:var(--yellow)}
+  .fld .hint{color:var(--muted);font-size:.88rem;margin-top:6px}
+  .chip-row{display:flex;flex-wrap:wrap;gap:9px}
+  .chip-opt{position:relative}
+  .chip-opt input{position:absolute;opacity:0;inset:0;cursor:pointer}
+  .chip-opt span{display:inline-flex;align-items:center;min-height:48px;padding:9px 18px;border-radius:999px;
+    border:1px solid rgba(0,207,255,.5);background:rgba(3,32,74,.5);font-weight:800;color:#DCEBFA;
+    font-family:"Cairo","IBM Plex Sans Arabic",sans-serif;transition:background .15s,border-color .15s,color .15s}
+  .chip-opt:hover span{border-color:var(--yellow);color:var(--yellow)}
+  .chip-opt input:checked+span{background:linear-gradient(180deg,#2AD9FF,#00A8E8);color:#02102A;border-color:transparent;
+    box-shadow:0 8px 22px rgba(0,180,255,.35)}
+  .chip-opt input:focus-visible+span{outline:2px solid var(--yellow);outline-offset:2px}
+  .wa-send{display:grid;gap:11px;margin-top:4px}
+  .wa-send .btn{justify-content:center;width:100%}
+  .wa-send .btn small{font-weight:700;opacity:.85;direction:ltr}
+  .msg-preview{white-space:pre-wrap;word-break:break-word;background:rgba(2,16,42,.75);
+    border:1px dashed rgba(0,207,255,.55);border-radius:12px;padding:15px 17px;color:#DCEBFA;
+    font-size:.97rem;line-height:1.8;min-height:120px}
+  .calc-fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:560px){.calc-fields{grid-template-columns:1fr}}
+  .calc-fields .fld{margin-bottom:0}
+  .calc-result{text-align:center;padding:8px 0 2px}
+  .calc-result .big{font-family:"Cairo",sans-serif;font-weight:900;font-size:clamp(2.6rem,8vw,3.6rem);
+    line-height:1.15;color:var(--yellow);direction:ltr;text-shadow:0 0 22px rgba(0,207,255,.5)}
+  .calc-result .big small{font-size:1.3rem}
+  .calc-rows{display:grid;gap:9px;margin-top:16px;text-align:start}
+  .calc-note{color:var(--muted);font-size:.9rem;margin:16px 0 0}
+  .faq-list{display:grid;gap:12px;max-width:880px}
+  .faq-item{background:linear-gradient(160deg,rgba(7,40,92,.62),rgba(3,19,44,.94));
+    border:1px solid rgba(0,207,255,.34);border-radius:14px;overflow:hidden}
+  .faq-item summary{list-style:none;cursor:pointer;padding:17px 20px;font-weight:800;font-size:1.05rem;
+    font-family:"Cairo","IBM Plex Sans Arabic",sans-serif;display:flex;gap:12px;align-items:center;min-height:56px}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary::after{content:"+";margin-inline-start:auto;flex:none;width:32px;height:32px;border-radius:50%;
+    display:grid;place-items:center;border:1.5px solid rgba(0,207,255,.7);color:var(--yellow);
+    font-size:1.25rem;line-height:1;transition:transform .2s ease}
+  .faq-item[open] summary{color:var(--yellow)}
+  .faq-item[open] summary::after{transform:rotate(45deg)}
+  .faq-item .faq-a{padding:0 20px 19px;color:var(--muted)}
+  .faq-item .faq-a p{margin:0}
+  .faq-item .faq-a a{color:var(--yellow);font-weight:800}
+  @media (prefers-reduced-motion: reduce){.faq-item summary::after,.chip-opt span{transition:none}}
+  /* Electrical laws */
+  .law-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  @media(max-width:860px){.law-grid{grid-template-columns:1fr}}
+  .law-card{background:linear-gradient(160deg,rgba(7,40,92,.62),rgba(3,19,44,.94));
+    border:1px solid rgba(0,207,255,.34);border-radius:16px;padding:24px;
+    box-shadow:inset 0 0 24px rgba(0,120,255,.07),0 18px 40px rgba(0,0,0,.42)}
+  .law-card h3{margin:0 0 12px;font-size:1.18rem;font-weight:900;color:var(--yellow)}
+  .formula{direction:ltr;text-align:center;background:rgba(2,16,42,.8);
+    border:1px solid rgba(0,207,255,.55);border-radius:12px;padding:13px 12px;
+    font-family:"Cairo",sans-serif;font-weight:900;font-size:1.12rem;color:#fff;
+    box-shadow:inset 0 0 18px rgba(0,140,255,.12);margin-bottom:13px;overflow-wrap:anywhere}
+  .formula .hl{color:var(--yellow)}
+  .law-card p{margin:0 0 10px;color:var(--muted);font-size:.97rem}
+  .law-ex{background:rgba(0,80,160,.22);border:1px dashed rgba(0,207,255,.5);
+    border-radius:11px;padding:11px 15px;color:#DCEBFA;font-size:.95rem}
+  .law-ex b{color:var(--yellow)}
+  .law-ex .ltr{direction:ltr;unicode-bidi:embed;font-weight:700}
 </style>
 <script data-goatcounter="https://ibrahimhefzi.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -872,10 +952,14 @@
     <nav class="nav-links" id="navLinks" aria-label="صفحات الموقع">
       <a href="#home">الرئيسية</a>
       <a href="#about">عني</a>
-      <a href="#services">خبراتي وخدماتي</a>
-      <a href="#series">السلاسل التعليمية</a>
+      <a href="#services">خدماتي</a>
+      <a href="#series">السلاسل</a>
       <a href="#certificates">الشهادات</a>
-      <a href="#contact">تواصل معايا</a>
+      <a href="#request">اطلب خدمة</a>
+      <a href="#calculator">الحاسبة</a>
+      <a href="#faq">الأسئلة</a>
+      <a href="#laws">القوانين</a>
+      <a href="#contact">تواصل</a>
     </nav>
     <div class="lang-toggle" role="group" aria-label="اللغة / Language">
       <button type="button" data-lang="ar" aria-pressed="false">عربي</button>
@@ -977,6 +1061,30 @@
           <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.5 2.9.7a2 2 0 0 1 1.6 1.9z"/></svg></span>
           <h3>تواصل معايا</h3>
           <p>واتساب وتليفون في الكويت ومصر، وملفي المهني على LinkedIn.</p>
+          <span class="go">افتح الصفحة <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span>
+        </a>
+        <a class="page-card" href="#request">
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg></span>
+          <h3 data-en="Request a Service">اطلب خدمة</h3>
+          <p data-en="Pick the service, write your name, area, and details — and send it to me on WhatsApp in Kuwait or Egypt.">اختار الخدمة واكتب اسمك ومنطقتك وتفاصيل الشغل، وابعتها لي واتساب في الكويت أو مصر.</p>
+          <span class="go">افتح الصفحة <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span>
+        </a>
+        <a class="page-card" href="#calculator">
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></svg></span>
+          <h3 data-en="CCTV Storage Calculator">حاسبة تخزين الكاميرات</h3>
+          <p data-en="How many terabytes do your cameras need? Enter the count, quality, and days — get the size and the right hard drive.">كاميراتك محتاجة كام تيرا؟ دخّل العدد والجودة وعدد الأيام، واعرف الحجم والهارد المناسب.</p>
+          <span class="go">افتح الصفحة <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span>
+        </a>
+        <a class="page-card" href="#faq">
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.5 9.2A2.6 2.6 0 1 1 12 12.2V14"/><path d="M12 17.5h.01"/></svg></span>
+          <h3 data-en="FAQ">الأسئلة الشائعة</h3>
+          <p data-en="Answers about areas, pricing, CCTV storage, IP vs HD cameras, fiber, and the learning series.">إجابات عن مناطق الشغل والتسعير وتخزين الكاميرات والفرق بين IP وHD والفايبر والسلاسل.</p>
+          <span class="go">افتح الصفحة <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span>
+        </a>
+        <a class="page-card" href="#laws">
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+          <h3 data-en="Electrical Laws">قوانين الكهرباء</h3>
+          <p data-en="The main formulas you need on site: Ohm, power, three-phase current, voltage drop, breakers, motors, and power factor — with examples.">أهم القوانين اللي تحتاجها في الموقع: أوم والقدرة وتيار الثلاثي وفقد الجهد والقواطع والمحركات ومعامل القدرة، بأمثلة.</p>
           <span class="go">افتح الصفحة <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span>
         </a>
       </div>
@@ -1706,6 +1814,262 @@
     </div>
   </section>
 
+  <!-- ===== Request a service ===== -->
+  <section id="request" class="page" hidden>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag" data-en="Request a Service">اطلب خدمة</span>
+        <h2 data-en="Tell me what you need — on WhatsApp">قولي محتاج إيه، على الواتساب</h2>
+        <p data-en="Pick the service and write your details. The message is composed for you — just tap the Kuwait or Egypt button and send it.">اختار الخدمة واكتب بياناتك، والرسالة هتتجهز لوحدها — دوس زرار الكويت أو مصر وابعتها على طول.</p>
+      </div>
+      <div class="tool-grid">
+        <form class="tool-card" id="reqForm" novalidate>
+          <div class="fld">
+            <span class="fld-lbl" data-en="What service do you need?">محتاج خدمة إيه؟</span>
+            <div class="chip-row" role="radiogroup" aria-label="الخدمة">
+              <label class="chip-opt"><input type="radio" name="reqService" value="electrical" checked><span data-en="LV Electrical">كهرباء LV</span></label>
+              <label class="chip-opt"><input type="radio" name="reqService" value="cctv"><span data-en="CCTV Cameras">كاميرات مراقبة</span></label>
+              <label class="chip-opt"><input type="radio" name="reqService" value="fiber"><span data-en="Fiber Optics">فايبر أوبتك</span></label>
+              <label class="chip-opt"><input type="radio" name="reqService" value="network"><span data-en="Network Cabling">شبكات وكابلنج</span></label>
+              <label class="chip-opt"><input type="radio" name="reqService" value="other"><span data-en="Other">حاجة تانية</span></label>
+            </div>
+          </div>
+          <div class="fld">
+            <label for="reqName" data-en="Your name">اسمك</label>
+            <input type="text" id="reqName" autocomplete="name" placeholder="مثال: أحمد محمد"
+              data-ar-ph="مثال: أحمد محمد" data-en-ph="e.g. Ahmed Mohamed">
+          </div>
+          <div class="fld">
+            <label for="reqArea" data-en="Area / city">المنطقة / المدينة</label>
+            <input type="text" id="reqArea" autocomplete="address-level2" placeholder="مثال: حولي — أو مدينة نصر، القاهرة"
+              data-ar-ph="مثال: حولي — أو مدينة نصر، القاهرة" data-en-ph="e.g. Hawally — or Nasr City, Cairo">
+          </div>
+          <div class="fld">
+            <label for="reqDetails" data-en="Job details">تفاصيل الشغل</label>
+            <textarea id="reqDetails" placeholder="اكتب اللي محتاجه: نوع الشغل، عدد النقط أو الكاميرات، وأي تفاصيل تساعدني أجهز لك رد دقيق…"
+              data-ar-ph="اكتب اللي محتاجه: نوع الشغل، عدد النقط أو الكاميرات، وأي تفاصيل تساعدني أجهز لك رد دقيق…"
+              data-en-ph="Describe the job: type of work, number of points or cameras, and anything that helps me give you an accurate reply…"></textarea>
+            <div class="hint" data-en="Photos of the place or panel help a lot — you can attach them in WhatsApp after sending.">صور المكان أو اللوحة بتفرق كتير — تقدر تبعتها في الواتساب بعد الرسالة.</div>
+          </div>
+          <div class="wa-send">
+            <a class="btn btn-green" id="reqWaKw" href="https://wa.me/96560927191" target="_blank" rel="noopener">
+              <span data-en="Send on WhatsApp — Kuwait">ابعت واتساب — الكويت</span> <small>+965 6092 7191</small>
+            </a>
+            <a class="btn btn-green" id="reqWaEg" href="https://wa.me/201055442442" target="_blank" rel="noopener">
+              <span data-en="Send on WhatsApp — Egypt">ابعت واتساب — مصر</span> <small>+20 105 544 2442</small>
+            </a>
+          </div>
+        </form>
+        <div class="tool-card">
+          <h3 data-en="Your message">رسالتك</h3>
+          <div class="msg-preview" id="reqPreview" aria-live="polite"></div>
+          <p class="calc-note" data-en="This is exactly what will open in WhatsApp, ready to send. Nothing is stored on this site.">دي الرسالة اللي هتتفتح في الواتساب جاهزة للإرسال، ومفيش أي بيانات بتتحفظ على الموقع.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CCTV storage calculator ===== -->
+  <section id="calculator" class="page" hidden>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag" data-en="CCTV Storage Calculator">حاسبة تخزين الكاميرات</span>
+        <h2 data-en="How much storage do your cameras need?">كاميراتك محتاجة تخزين قد إيه؟</h2>
+        <p data-en="Enter the camera count, quality, recording hours, and how many days you want to keep — and get the storage size and the right hard drive.">دخّل عدد الكاميرات والجودة وساعات التسجيل وعدد أيام الحفظ، واعرف حجم التخزين والهارد المناسب.</p>
+      </div>
+      <div class="tool-grid">
+        <form class="tool-card" id="calcForm" novalidate>
+          <div class="calc-fields">
+            <div class="fld">
+              <label for="calcCams" data-en="Number of cameras">عدد الكاميرات</label>
+              <input type="number" id="calcCams" min="1" max="256" step="1" value="4" inputmode="numeric">
+            </div>
+            <div class="fld">
+              <label for="calcRes" data-en="Camera quality">جودة الكاميرا</label>
+              <select id="calcRes">
+                <option value="2" data-en="2MP (1080p)">2 ميجا (1080p)</option>
+                <option value="4" selected data-en="4MP">4 ميجا</option>
+                <option value="6" data-en="5MP">5 ميجا</option>
+                <option value="8" data-en="8MP (4K)">8 ميجا (4K)</option>
+              </select>
+            </div>
+            <div class="fld">
+              <label for="calcBitrate" data-en="Bitrate per camera (Mbps)">معدل البيانات لكل كاميرا (Mbps)</label>
+              <input type="number" id="calcBitrate" min="0.1" max="64" step="0.1" value="4" inputmode="decimal">
+              <div class="hint" data-en="Typical H.265 value — edit it if your recorder shows a different bitrate.">قيمة تقريبية لضغط H.265 — عدّلها لو جهاز التسجيل عندك بيبين رقم مختلف.</div>
+            </div>
+            <div class="fld">
+              <label for="calcHours" data-en="Recording hours per day">ساعات التسجيل في اليوم</label>
+              <input type="number" id="calcHours" min="1" max="24" step="1" value="24" inputmode="numeric">
+              <div class="hint" data-en="24 = continuous. Less if you record on motion only.">24 يعني تسجيل متواصل، وأقل لو التسجيل على الحركة بس.</div>
+            </div>
+            <div class="fld">
+              <label for="calcDays" data-en="Days to keep recordings">أيام حفظ التسجيل</label>
+              <input type="number" id="calcDays" min="1" max="365" step="1" value="30" inputmode="numeric">
+            </div>
+          </div>
+        </form>
+        <div class="tool-card">
+          <h3 data-en="Result">النتيجة</h3>
+          <div class="calc-result">
+            <div class="big" id="calcTB">—</div>
+            <div data-en="storage needed">حجم التخزين المطلوب</div>
+          </div>
+          <div class="calc-rows">
+            <div class="prow"><span class="k" data-en="Per day">في اليوم</span><span class="v amber" id="calcPerDay">—</span></div>
+            <div class="prow"><span class="k" data-en="Total bitrate">إجمالي معدل البيانات</span><span class="v" id="calcTotalBitrate">—</span></div>
+            <div class="prow"><span class="k" data-en="Recommended hard drive">الهارد المناسب</span><span class="v amber" id="calcHDD">—</span></div>
+          </div>
+          <p class="calc-note" data-en="Approximate, based on H.265 compression. Motion detection and lower night bitrates can reduce the real size, so the recommended drive includes about 10% headroom.">حساب تقريبي على ضغط H.265. التسجيل على الحركة وانخفاض معدل البيانات بالليل ممكن يقللوا الحجم الفعلي، والهارد المقترح فيه حوالي 10% زيادة احتياطي.</p>
+          <p style="margin:18px 0 0"><a class="btn btn-amber" id="calcToRequest" href="#request" data-en="Request CCTV installation with these numbers">اطلب تركيب كاميرات بالأرقام دي</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" class="page" hidden>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag" data-en="FAQ">الأسئلة الشائعة</span>
+        <h2 data-en="Questions people ask me">أسئلة بتتسأل لي كتير</h2>
+        <p data-en="Quick answers — and if your question is not here, send it on WhatsApp.">إجابات سريعة، ولو سؤالك مش هنا ابعته لي واتساب.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary data-en="Which areas do you work in?">بتشتغل في مناطق إيه؟</summary>
+          <div class="faq-a"><p data-en="Kuwait and Egypt. Send your area with the request and I will confirm availability and timing.">الكويت ومصر. ابعت منطقتك مع طلب الخدمة وهأكد لك الإمكانية والموعد.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary data-en="How do I request a service, and how is the price set?">إزاي أطلب خدمة، والسعر بيتحدد إزاي؟</summary>
+          <div class="faq-a"><p data-en="Use the &lt;a href='#request'&gt;Request a Service&lt;/a&gt; page: pick the service, write your area and details, and send it on WhatsApp. The price depends on the actual work, so photos of the place or panel help me give you an accurate estimate before any visit.">استخدم صفحة <a href="#request">اطلب خدمة</a>: اختار الخدمة واكتب منطقتك وتفاصيل الشغل وابعتها واتساب. السعر بيتحدد حسب الشغل الفعلي، وصور المكان أو اللوحة بتساعدني أديك تقدير دقيق قبل أي زيارة.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary data-en="What electrical work do you do exactly?">شغل الكهرباء اللي بتعمله بالظبط إيه؟</summary>
+          <div class="faq-a"><p data-en="Low-voltage electrical work at 220/380V: wiring, breakers and cables, distribution panels, load distribution, measurement, and safe fault tracing — plus light-current systems. I do not work on high-voltage transmission.">كهرباء جهد منخفض 220/380 فولت: تمديدات وقواطع وكابلات ولوحات توزيع وتوزيع أحمال وقياس وتتبع أعطال بأمان، ومعاها أنظمة التيار الخفيف. مش بشتغل في نقل الجهد العالي.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary data-en="How many days will my CCTV recordings last?">تسجيل الكاميرات هيقعد كام يوم؟</summary>
+          <div class="faq-a"><p data-en="It depends on the camera count, quality (bitrate), recording hours, and hard-drive size. Try the &lt;a href='#calculator'&gt;storage calculator&lt;/a&gt; — and remember motion-only recording lasts much longer than continuous recording.">بيتوقف على عدد الكاميرات والجودة (معدل البيانات) وساعات التسجيل وحجم الهارد. جرّب <a href="#calculator">حاسبة التخزين</a>، وخلي بالك إن التسجيل على الحركة بيقعد أطول بكتير من التسجيل المتواصل.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary data-en="IP cameras or HD cameras — which should I choose?">كاميرات IP ولا HD، أختار إيه؟</summary>
+          <div class="faq-a"><p data-en="IP cameras run over network cable with PoE and are easier to expand and view remotely — best for new installations. HD cameras run over coaxial cable and suit upgrading an existing system. Lesson 5 of the CCTV series compares them in detail.">كاميرات IP بتشتغل بكابل شبكة وPoE وأسهل في التوسع والمشاهدة عن بُعد، وهي الأفضل للتركيبات الجديدة. كاميرات HD بتشتغل بكابل كواكسيال وتناسب تطوير نظام موجود. الدرس الخامس في سلسلة الكاميرات بيقارن بينهم بالتفصيل.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary data-en="Do you splice and test fiber optics?">بتعمل لحام وقياس فايبر أوبتك؟</summary>
+          <div class="faq-a"><p data-en="Yes — installing, splicing, measuring, and testing fiber-optic cables, single-mode and multi-mode, and diagnosing signal faults.">أيوه — تمديد ولحام (سبلايسنج) وقياس واختبار كابلات الفايبر، سينجل ومالتي مود، وتشخيص أعطال الإشارة.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary data-en="Are the learning series free? In which language?">السلاسل التعليمية مجانية؟ وبأي لغة؟</summary>
+          <div class="faq-a"><p data-en="Yes, all 130 videos play right here on the site, in English and Egyptian Arabic. Use the عربي / EN toggle at the top and the lessons switch language with the page.">أيوه، الـ130 فيديو كلهم بيشتغلوا هنا على الموقع، بالإنجليزية وبالعامية المصرية. بدّل من زرار عربي / EN اللي فوق والدروس هتبدّل لغتها مع الصفحة.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary data-en="There is a burning smell or sparks from a panel — what do I do?">فيه ريحة حرق أو شرر من اللوحة، أعمل إيه؟</summary>
+          <div class="faq-a"><p data-en="Do not touch anything with wet hands and do not open the panel. If it is safe, switch off the main breaker, keep people away, and call me or your local emergency number if there is fire. Safety first — always.">ما تلمسش حاجة وإيدك مبلولة وما تفتحش اللوحة. لو آمن، افصل القاطع الرئيسي وبعّد الناس، وكلمني — أو رقم الطوارئ عندك لو فيه حريق. السلامة أولًا دايمًا.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Electrical laws ===== -->
+  <section id="laws" class="page" hidden>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag" data-en="Electrical Laws">قوانين الكهرباء</span>
+        <h2 data-en="The main electrical formulas, with examples">أهم قوانين الكهرباء، بأمثلة</h2>
+        <p data-en="A quick site reference: Ohm’s law, power, three-phase current, voltage drop, cable and breaker sizing, motors, star-delta, and power factor.">مرجع سريع للموقع: قانون أوم والقدرة وتيار الثلاثي وفقد الجهد واختيار الكابل والقاطع والمحركات والستار دلتا ومعامل القدرة.</p>
+      </div>
+      <div class="law-grid">
+
+        <article class="law-card">
+          <h3 data-en="1) Ohm’s Law">1) قانون أوم</h3>
+          <div class="formula">V = I × R &nbsp;•&nbsp; I = V ÷ R &nbsp;•&nbsp; R = V ÷ I</div>
+          <p data-en="V = voltage (volt), I = current (ampere), R = resistance (ohm). The base of almost every electrical calculation.">V الجهد بالفولت، I التيار بالأمبير، R المقاومة بالأوم. ده أساس أغلب حسابات الكهرباء.</p>
+          <div class="law-ex"><b data-en="Example:">مثال:</b> <span class="ltr">220V ÷ 44Ω = 5A</span></div>
+        </article>
+
+        <article class="law-card">
+          <h3 data-en="2) Single-Phase Power &amp; Current">2) قدرة وتيار الأحادي</h3>
+          <div class="formula">P = V × I × PF &nbsp;•&nbsp; I = P ÷ (V × PF)</div>
+          <p data-en="P = active power (watt), PF = power factor. For pure resistive loads (heaters) PF = 1.">P القدرة الفعالة بالوات، PF معامل القدرة. للأحمال الحرارية الصرفة (سخانات) معامل القدرة = 1.</p>
+          <div class="law-ex"><b data-en="Example:">مثال:</b> <span class="ltr">220 × 10 × 0.9 = 1,980W ≈ 2kW</span></div>
+        </article>
+
+        <article class="law-card">
+          <h3 data-en="3) Three-Phase Power &amp; Current">3) قدرة وتيار الثلاثي</h3>
+          <div class="formula">P = √3 × V<sub>L</sub> × I<sub>L</sub> × PF<br>I = P ÷ (√3 × V<sub>L</sub> × PF)</div>
+          <p data-en="V<sub>L</sub> = line voltage (380V), I<sub>L</sub> = line current. This is the formula for motors and three-phase loads.">V<sub>L</sub> جهد الخط (380 فولت)، I<sub>L</sub> تيار الخط. ده قانون المحركات والأحمال الثلاثية.</p>
+          <div class="law-ex"><b data-en="Example:">مثال:</b> <span class="ltr">15,000 ÷ (1.732 × 380 × 0.85) ≈ 26.8A</span></div>
+        </article>
+
+        <article class="law-card">
+          <h3 data-en="4) Energy Consumption">4) استهلاك الطاقة</h3>
+          <div class="formula">kWh = kW × hours</div>
+          <p data-en="Energy (kilowatt-hour) is what the meter counts: power in kilowatts multiplied by running hours.">الطاقة بالكيلووات ساعة هي اللي بيعدّها العداد: القدرة بالكيلووات مضروبة في ساعات التشغيل.</p>
+          <div class="law-ex"><b data-en="Example:">مثال:</b> <span class="ltr">2kW × 5h = 10 kWh</span></div>
+        </article>
+
+        <article class="law-card">
+          <h3 data-en="5) Voltage Drop">5) فقد الجهد في الكابل</h3>
+          <div class="formula">Single: ΔV = 2 × I × L × ρ ÷ A<br>Three-phase: ΔV = √3 × I × L × ρ ÷ A</div>
+          <p data-en="L = cable length (m), A = cross-section (mm²), ρ for copper ≈ 0.0175. Keep the drop within about 3–5% of the supply voltage.">L طول الكابل بالمتر، A مساحة المقطع مم²، وρ للنحاس ≈ 0.0175. خلي الفقد في حدود 3–5% من جهد التغذية.</p>
+          <div class="law-ex"><b data-en="Example:">مثال:</b> <span class="ltr">2 × 20 × 30 × 0.0175 ÷ 4 = 5.25V ≈ 2.4%</span></div>
+        </article>
+
+        <article class="law-card">
+          <h3 data-en="6) Cable &amp; Breaker Sizing Basics">6) أساسيات اختيار الكابل والقاطع</h3>
+          <div class="formula">I<sub>b</sub> ≤ I<sub>n</sub> ≤ I<sub>z</sub></div>
+          <p data-en="Load current (I<sub>b</sub>) ≤ breaker rating (I<sub>n</sub>) ≤ cable ampacity (I<sub>z</sub>). The breaker protects the cable first — always check ampacity tables for the installation method and temperature.">تيار الحمل I<sub>b</sub> ≤ تيار القاطع I<sub>n</sub> ≤ سعة الكابل I<sub>z</sub>. القاطع بيحمي الكابل قبل أي حاجة، ودايمًا راجع جداول السعة حسب طريقة التركيب والحرارة.</p>
+          <div class="law-ex"><b data-en="Example:">مثال:</b> <span data-en="18A load → 20A breaker → cable ampacity at least 20A.">حمل 18 أمبير ← قاطع 20 أمبير ← كابل سعته 20 أمبير على الأقل.</span></div>
+        </article>
+
+        <article class="law-card">
+          <h3 data-en="7) Motors: HP, kW &amp; Current">7) المحركات: حصان وكيلووات وتيار</h3>
+          <div class="formula">kW = HP × 0.746 &nbsp;•&nbsp; HP = kW ÷ 0.746</div>
+          <p data-en="Quick check at 380V three-phase: motor current ≈ 2A per kW. It is only a rough check — the nameplate current is the reference.">فحص سريع على 380 فولت ثلاثي: تيار المحرك ≈ 2 أمبير لكل كيلووات. ده تقريب بس، والمرجع دايمًا تيار لوحة بيانات المحرك.</p>
+          <div class="law-ex"><b data-en="Example:">مثال:</b> <span class="ltr">10HP × 0.746 = 7.46kW ≈ 15A</span></div>
+        </article>
+
+        <article class="law-card">
+          <h3 data-en="8) Star-Delta Starting">8) بدء الستار دلتا</h3>
+          <div class="formula">V<sub>star</sub> = V<sub>L</sub> ÷ √3 &nbsp;•&nbsp; I<sub>star</sub> ≈ ⅓ I<sub>DOL</sub></div>
+          <p data-en="In star, each winding sees 380 ÷ 1.732 ≈ 220V, so starting current and torque drop to about one third of direct-on-line starting. Then it switches to delta for full power.">في الستار كل ملف بياخد 380 ÷ 1.732 ≈ 220 فولت، فتيار وعزم البدء بينزلوا لحوالي تلت البدء المباشر، وبعدين بيحوّل دلتا للقدرة الكاملة.</p>
+          <div class="law-ex"><b data-en="Example:">مثال:</b> <span data-en="DOL start 90A → star start ≈ 30A.">بدء مباشر 90 أمبير ← بدء ستار ≈ 30 أمبير.</span></div>
+        </article>
+
+        <article class="law-card">
+          <h3 data-en="9) Power Factor &amp; Capacitors">9) معامل القدرة والمكثفات</h3>
+          <div class="formula">PF = P ÷ S &nbsp;•&nbsp; S = √(P² + Q²)<br>Q<sub>c</sub> = P × (tanφ₁ − tanφ₂)</div>
+          <p data-en="P = active power (kW), Q = reactive power (kvar), S = apparent power (kVA). Capacitors supply Q<sub>c</sub> to raise PF and reduce current.">P القدرة الفعالة kW، Q القدرة غير الفعالة kvar، S القدرة الظاهرية kVA. المكثفات بتعوّض Q<sub>c</sub> عشان ترفع معامل القدرة وتقلل التيار.</p>
+          <div class="law-ex"><b data-en="Example:">مثال:</b> <span data-en="10kW from PF 0.7 to 0.95 needs Q<sub>c</sub> ≈ 6.9 kvar.">حمل 10kW من معامل 0.7 إلى 0.95 محتاج مكثفات ≈ 6.9 kvar.</span></div>
+        </article>
+
+        <article class="law-card">
+          <h3 data-en="10) Resistors: Series &amp; Parallel">10) المقاومات: توالي وتوازي</h3>
+          <div class="formula">Series: R = R₁ + R₂<br>Parallel: 1/R = 1/R₁ + 1/R₂</div>
+          <p data-en="Series resistances add up. In parallel the total is always smaller than the smallest resistor — two equal resistors give half the value.">التوالي بيتجمع على طول. وفي التوازي الناتج دايمًا أصغر من أصغر مقاومة، ومقاومتين متساويتين بيدّوا النص.</p>
+          <div class="law-ex"><b data-en="Example:">مثال:</b> <span class="ltr">10Ω + 10Ω = 20Ω &nbsp;•&nbsp; 10Ω ∥ 10Ω = 5Ω</span></div>
+        </article>
+
+        <article class="law-card">
+          <h3 data-en="11) Earthing &amp; RCD">11) التأريض وقاطع التسرب RCD</h3>
+          <div class="formula">RCD 30mA = personnel protection</div>
+          <p data-en="Good earthing gives fault current a low-resistance path so protection trips fast. A 30mA RCD protects people from electric shock; 100–300mA types are for fire/equipment protection. Always test earth resistance and the RCD trip.">التأريض الكويس بيدي تيار العطل مسار مقاومته قليلة عشان الحماية تفصل بسرعة. RCD ‏30mA لحماية الأشخاص من الصعق، و100–300mA لحماية الحريق والمعدات. ودايمًا اختبر مقاومة الأرض وفصل الـRCD.</p>
+          <div class="law-ex"><b data-en="Remember:">افتكر:</b> <span data-en="Isolate, lock out, verify no voltage — then work.">اعزل، اقفل، اتأكد إن مفيش جهد — وبعدين اشتغل.</span></div>
+        </article>
+
+        <article class="law-card">
+          <h3 data-en="12) CCTV Storage">12) تخزين كاميرات المراقبة</h3>
+          <div class="formula">TB = bitrate × 3600 × hours × days × cams ÷ 8 ÷ 10⁶</div>
+          <p data-en="Bitrate in Mbps per camera. Or skip the maths — use the &lt;a href='#calculator' style='color:var(--yellow);font-weight:800'&gt;storage calculator&lt;/a&gt; on this site.">معدل البيانات Mbps لكل كاميرا. أو بلاش حسابات واستخدم <a href="#calculator" style="color:var(--yellow);font-weight:800">حاسبة التخزين</a> اللي في الموقع.</p>
+          <div class="law-ex"><b data-en="Example:">مثال:</b> <span class="ltr">4 cams × 4Mbps × 24h × 30d ≈ 5.2 TB</span></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer>
@@ -1833,13 +2197,17 @@
   // ===== Multi-page routing: each section is its own page (#home, #about, …).
   // Hash URLs keep working when shared, and the browser back button moves
   // between pages. Unknown/empty hash = home page.
-  var PAGES = ['home','about','services','series','certificates','contact'];
+  var PAGES = ['home','about','services','series','certificates','request','calculator','faq','laws','contact'];
   var PAGE_TITLES = {
     home:         {ar:'إبراهيم حفظي — كهرباء LV وسلاسل تعليمية', en:'Ibrahim Hefzi — LV Electrical & Learning Series'},
     about:        {ar:'عني — إبراهيم حفظي', en:'About — Ibrahim Hefzi'},
     services:     {ar:'خبراتي وخدماتي — إبراهيم حفظي', en:'Expertise & Services — Ibrahim Hefzi'},
     series:       {ar:'السلاسل التعليمية — إبراهيم حفظي', en:'Learning Series — Ibrahim Hefzi'},
     certificates: {ar:'الشهادات والخبرة — إبراهيم حفظي', en:'Certificates & Experience — Ibrahim Hefzi'},
+    request:      {ar:'اطلب خدمة — إبراهيم حفظي', en:'Request a Service — Ibrahim Hefzi'},
+    calculator:   {ar:'حاسبة تخزين الكاميرات — إبراهيم حفظي', en:'CCTV Storage Calculator — Ibrahim Hefzi'},
+    faq:          {ar:'الأسئلة الشائعة — إبراهيم حفظي', en:'FAQ — Ibrahim Hefzi'},
+    laws:         {ar:'قوانين الكهرباء — إبراهيم حفظي', en:'Electrical Laws — Ibrahim Hefzi'},
     contact:      {ar:'تواصل معايا — إبراهيم حفظي', en:'Contact — Ibrahim Hefzi'}
   };
   var currentPage = 'home';
@@ -2279,6 +2647,90 @@
       .catch(function(){ box.hidden = true; });
   })();
 
+
+  // ===== Request a service (WhatsApp) + CCTV storage calculator =====
+  var SVC_LABELS = {
+    electrical: {ar:'كهرباء جهد منخفض LV', en:'LV Electrical'},
+    cctv:       {ar:'كاميرات مراقبة CCTV', en:'CCTV Cameras'},
+    fiber:      {ar:'فايبر أوبتك', en:'Fiber Optics'},
+    network:    {ar:'شبكات وكابلنج', en:'Network Cabling'},
+    other:      {ar:'خدمة أخرى', en:'Other service'}
+  };
+  function reqService(){
+    var r = document.querySelector('input[name="reqService"]:checked');
+    return r ? r.value : 'electrical';
+  }
+  function requestMessage(){
+    var en = LANG === 'en';
+    var name = document.getElementById('reqName').value.trim();
+    var area = document.getElementById('reqArea').value.trim();
+    var details = document.getElementById('reqDetails').value.trim();
+    var lines = [en ? 'Hello Ibrahim, I would like to request a service:' : 'السلام عليكم إبراهيم، عاوز أطلب خدمة:'];
+    lines.push((en ? 'Service: ' : 'الخدمة: ') + SVC_LABELS[reqService()][en ? 'en' : 'ar']);
+    if (name) lines.push((en ? 'Name: ' : 'الاسم: ') + name);
+    if (area) lines.push((en ? 'Area: ' : 'المنطقة: ') + area);
+    if (details) lines.push((en ? 'Details: ' : 'التفاصيل: ') + details);
+    return lines.join('\n');
+  }
+  function updateRequest(){
+    var msg = requestMessage();
+    document.getElementById('reqPreview').textContent = msg;
+    document.getElementById('reqWaKw').href = 'https://wa.me/96560927191?text=' + encodeURIComponent(msg);
+    document.getElementById('reqWaEg').href = 'https://wa.me/201055442442?text=' + encodeURIComponent(msg);
+  }
+  ['reqName','reqArea','reqDetails'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', updateRequest);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="reqService"]'), function(r){
+    r.addEventListener('change', updateRequest);
+  });
+  document.getElementById('reqForm').addEventListener('submit', function(e){ e.preventDefault(); });
+
+  var HDD_SIZES = [1,2,3,4,6,8,10,12,14,16,18,20];
+  function calcNumbers(){
+    var cams = Math.max(1, Math.min(256, parseFloat(document.getElementById('calcCams').value) || 0));
+    var bitrate = Math.max(0, parseFloat(document.getElementById('calcBitrate').value) || 0);
+    var hours = Math.max(0, Math.min(24, parseFloat(document.getElementById('calcHours').value) || 0));
+    var days = Math.max(0, parseFloat(document.getElementById('calcDays').value) || 0);
+    var gbPerDay = bitrate * 3600 * hours * cams / 8 / 1000;
+    return {cams:cams, bitrate:bitrate, hours:hours, days:days,
+            gbPerDay:gbPerDay, tb:gbPerDay * days / 1000};
+  }
+  function fmt(n, d){ return n.toLocaleString('en-US', {minimumFractionDigits:d, maximumFractionDigits:d}); }
+  function recommendedHDD(tb){
+    var need = tb * 1.1;
+    for (var i = 0; i < HDD_SIZES.length; i++) if (HDD_SIZES[i] >= need) return HDD_SIZES[i] + ' TB';
+    return Math.ceil(need / 16) + ' × 16 TB';
+  }
+  function updateCalc(){
+    var c = calcNumbers();
+    var en = LANG === 'en';
+    document.getElementById('calcTB').innerHTML = fmt(c.tb, c.tb < 1 ? 2 : 1) + ' <small>TB</small>';
+    document.getElementById('calcPerDay').textContent = fmt(c.gbPerDay, c.gbPerDay < 10 ? 1 : 0) + ' GB' + (en ? '/day' : '/يوم');
+    document.getElementById('calcTotalBitrate').textContent = fmt(c.bitrate * c.cams, 0) + ' Mbps';
+    document.getElementById('calcHDD').textContent = recommendedHDD(c.tb);
+  }
+  document.getElementById('calcRes').addEventListener('change', function(){
+    document.getElementById('calcBitrate').value = this.value;
+    updateCalc();
+  });
+  ['calcCams','calcBitrate','calcHours','calcDays'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', updateCalc);
+  });
+  document.getElementById('calcForm').addEventListener('submit', function(e){ e.preventDefault(); });
+  document.getElementById('calcToRequest').addEventListener('click', function(){
+    var c = calcNumbers();
+    var en = LANG === 'en';
+    var radio = document.querySelector('input[name="reqService"][value="cctv"]');
+    if (radio) radio.checked = true;
+    document.getElementById('reqDetails').value = en
+      ? 'CCTV system: ' + c.cams + ' cameras, ' + c.bitrate + ' Mbps each, ' + c.hours + ' h/day, keep ' + c.days + ' days. Storage needed ≈ ' + fmt(c.tb, 1) + ' TB, recommended drive ' + recommendedHDD(c.tb) + '.'
+      : 'نظام كاميرات: ' + c.cams + ' كاميرا، ' + c.bitrate + ' Mbps للكاميرا، ' + c.hours + ' ساعة/يوم، حفظ ' + c.days + ' يوم. التخزين المطلوب ≈ ' + fmt(c.tb, 1) + ' TB، والهارد المناسب ' + recommendedHDD(c.tb) + '.';
+    updateRequest();
+  });
+  updateRequest();
+  updateCalc();
+
   // ===== Bilingual AR / EN =====
   var SERIES_EN = ['IOSH Safety','Practical Electrical','Classic Control','Fiber Optics','Solar Energy','Distribution Panels','CCTV Cameras','Network Cabling'];
   var LESSONS_EN = [
@@ -2323,9 +2775,12 @@
     entries.push({nodes: nodes, ar: nodes.map(function(n){ return n.nodeValue; }), en: en});
   }
 
+  // New pages: any element carrying data-en swaps with the language
+  qa('[data-en]').forEach(function(el){ E(el, el.getAttribute('data-en')); });
+
   // Header + hero
   ET(q('.brand > span:last-child'), ['Ibrahim Hefzi', 'LV Electrical • Light Current • Fiber']);
-  ['Home','About','Expertise & Services','Learning Series','Certificates','Contact'].forEach(function(t, i){ E(qa('.nav-links a')[i], t); });
+  ['Home','About','Services','Series','Certificates','Request','Calculator','FAQ','Laws','Contact'].forEach(function(t, i){ E(qa('.nav-links a')[i], t); });
   ET(q('.nav-cta'), ['WhatsApp']);
   ET(q('.eyebrow'), [' 20+ years of experience — Kuwait & Egypt']);
   ET(q('.hero h1'), ['Ibrahim ', 'Hefzi']);
@@ -2525,6 +2980,11 @@
       if (d.durEl) d.durEl.textContent = en ? d.enDur : d.arDur;
     });
     input.setAttribute('placeholder', en ? 'Search: star-delta, splicing, risk assessment…' : arPlaceholder);
+    qa('[data-en-ph]').forEach(function(el){
+      el.setAttribute('placeholder', en ? el.getAttribute('data-en-ph') : el.getAttribute('data-ar-ph'));
+    });
+    updateRequest();
+    updateCalc();
     if (currentIdx < 0) vplayer.setAttribute('aria-label', en ? 'Lesson video player' : 'مشغّل فيديو الدرس');
     playLabel();
     var vLabel = document.getElementById('visitorLabel');
